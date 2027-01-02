@@ -227,6 +227,8 @@ class AppStore extends ChangeNotifier {
     List<Word>? builtin,
   }) async {
     final f = factory ?? databaseFactory;
+    // Dosya adı ve tablo sabittir: değişirse güncelleyen herkesin ilerlemesi kaybolur.
+    // Yeni alanlar JSON'a varsayılan değerle eklenir (test/upgrade_test.dart).
     final db = await f.openDatabase(
       path ?? p.join(await f.getDatabasesPath(), 'aralik.db'),
       options: OpenDatabaseOptions(
@@ -239,11 +241,23 @@ class AppStore extends ChangeNotifier {
     );
     final s = AppStore._(db, builtin ?? await _loadDeck(), now ?? DateTime.now);
     for (final r in await db.query('kv')) {
-      (s._rows[r['kind'] as String] ??= {})[r['id'] as String] =
-          jsonDecode(r['json'] as String) as Map<String, dynamic>;
+      _guard(() {
+        (s._rows[r['kind'] as String] ??= {})[r['id'] as String] =
+            jsonDecode(r['json'] as String) as Map<String, dynamic>;
+      });
     }
     s._rebuild();
     return s;
+  }
+
+  /// Okunamayan tek bir kayıt uygulamanın açılmasını engellemesin. Kayıt silinmez,
+  /// yalnızca atlanır.
+  static void _guard(void Function() read) {
+    try {
+      read();
+    } catch (e) {
+      debugPrint('Kayıt okunamadı: ${e.runtimeType}');
+    }
   }
 
   static Future<List<Word>> _loadDeck() async {
@@ -265,14 +279,16 @@ class AppStore extends ChangeNotifier {
     words
       ..clear()
       ..addEntries(builtin.map((w) => MapEntry(w.id, w)));
-    _live('word').forEach((id, j) => words[id] = Word.fromJson(id, j));
+    _live('word').forEach(
+      (id, j) => _guard(() => words[id] = Word.fromJson(id, j)),
+    );
     cards.clear();
     _live('card').forEach((id, j) {
-      if (words.containsKey(id)) cards[id] = CardState.fromJson(id, j);
+      if (!words.containsKey(id)) return;
+      _guard(() => cards[id] = CardState.fromJson(id, j));
     });
-    days
-      ..clear()
-      ..addAll(_live('day').map((k, v) => MapEntry(k, DayLog(v))));
+    days.clear();
+    _live('day').forEach((k, v) => _guard(() => days[k] = DayLog(v)));
   }
 
   Map<String, Map<String, dynamic>> _live(String kind) => {

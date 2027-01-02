@@ -1,14 +1,61 @@
+![Kelime Defteri](docs/kapak.png)
+
 # Kelime Defteri
 
-Türkçe konuşanlar için İngilizce kelime ezberi ve günlük çalışma uygulaması (Flutter, iOS ve Android). Hesap, reklam ve izleme yoktur; veriler yalnızca cihazda durur.
+Türkçe konuşanlar için İngilizce kelime ve günlük çalışma uygulaması. Ücretsiz; hesap, reklam ve izleme yok.
+
+### [⬇ Android için indir (APK)](https://github.com/harunefeunver/kelime-defteri/releases/latest/download/kelime-defteri.apk)
+
+Android 7.0 ve üzeri, yaklaşık 58 MB. [Bütün sürümler](https://github.com/harunefeunver/kelime-defteri/releases)
+
+## Nasıl çalışır?
+
+Her gün önce tekrarı gelen kelimeleri, sonra birkaç yeni kelimeyi görürsün. Cümleyi okur, anlamı hatırlamaya çalışır, cevabı açar ve ne kadar zorlandığını seçersin. Bildiğin kelime gittikçe daha seyrek, unuttuğun kelime daha sık sorulur.
+
+<table>
+<tr>
+<td width="25%"><img src="docs/bugun.png" alt="Bugün ekranı: tekrar sayısı ve günlük rutin"></td>
+<td width="25%"><img src="docs/kart.png" alt="Kelime kartı: örnek cümle, anlam, okunuş ve sonraki tekrarlar"></td>
+<td width="25%"><img src="docs/defter.png" alt="Hata defteri: yanlış cümleler ve doğruları"></td>
+<td width="25%"><img src="docs/ilerleme.png" alt="İlerleme ekranı: haftalık süre ve öğrenilen kelimeler"></td>
+</tr>
+<tr>
+<td valign="top"><b>Bugün</b><br>1 ya da 2 saatlik günlük plan.</td>
+<td valign="top"><b>Kartlar</b><br>Cümle, anlam, okunuş ve sıradaki tekrarlar.</td>
+<td valign="top"><b>Defter</b><br>En sık yaptığın hata haftanın konusu olur.</td>
+<td valign="top"><b>İlerleme</b><br>Haftalık süre ve kalıcı kelimeler.</td>
+</tr>
+</table>
+
+## Neler var?
+
+- **7.645 kelime:** A1'den C2'ye, hepsi Türkçe anlamlı ve örnek cümleli.
+- **Kısa seviye testi:** Nereden başlayacağını bilmiyorsan uygulama önerir.
+- **Kendi kelimelerin:** Tek tek ya da liste halinde ekle, önce onlar sorulsun.
+- **Sesli okuma:** Telefonunun kendi sesiyle, İngiliz ya da Amerikan aksanıyla.
+- **Konuşma ve yazma:** Aynı konuyu 4, 3 ve 2 dakikada anlatıp kaydet; kısa yazılar yaz.
+- **Günlük hatırlatma:** Saatini sen seç.
+- **Yedek:** Kayıtlarını dosya olarak al, başka telefonda birleştir.
 
 ## Kurulum
 
-### [APK'yı indir](https://github.com/harunefeunver/kelime-defteri/releases/latest/download/kelime-defteri.apk)
+1. Telefonundan [APK'yı indir](https://github.com/harunefeunver/kelime-defteri/releases/latest/download/kelime-defteri.apk).
+2. İnen dosyayı aç. Telefon izin isterse tarayıcın için "Bu kaynaktan izin ver" seçeneğini aç.
+3. Kur'a dokun. Play Protect uyarısı çıkabilir, çünkü uygulama Play Store'dan gelmiyor.
 
-Android 7.0 ve üzeri, yaklaşık 58 MB. İnen dosyayı aç; telefon izin isterse tarayıcın için "Bu kaynaktan izin ver" seçeneğini aç ve Kur'a dokun. Play Protect uyarısı çıkabilir, çünkü uygulama Play Store'dan gelmiyor.
+### Güncelleme
 
-2.0.0, 1.0.2'nin üstüne kurulur, ama 1.x kayıtları ve yedekleri yeni sürüme aktarılmaz. Sonraki güncellemelerde yeni APK'yı eskisini silmeden üstüne kur, kayıtların korunur.
+Yeni APK'yı **eskisini silmeden** üstüne kur; 2.0.0 ve sonrasındaki ilerlemen korunur. Uygulamayı silmen gerekirse önce Ayarlar'dan yedek al.
+
+1.0.2'den geçiyorsan uygulama baştan başlar, çünkü 2.0 yeniden yazıldı ve eski kayıtları okumaz.
+
+## Gizlilik
+
+Uygulamanın sunucusu yoktur, kayıtların bize ya da başkasına gönderilmez. Telefonunda Android yedeklemesi açıksa kayıtlar kendi Google hesabına yedeklenebilir. Mikrofon yalnızca konuşma egzersizini kaydederken kullanılır.
+
+Sorun ya da önerin varsa [Issues](https://github.com/harunefeunver/kelime-defteri/issues) bölümüne yaz.
+
+---
 
 ## Kaynaktan derleme
 
@@ -16,7 +63,9 @@ Android 7.0 ve üzeri, yaklaşık 58 MB. İnen dosyayı aç; telefon izin isters
     flutter test
     flutter build apk --release
 
-Android kimliği `com.harun.kelime`. İmza için `android/key.properties` dosyasına `storeFile`, `storePassword`, `keyAlias`, `keyPassword` yaz; bu dosya ve anahtar depoya girmez. Dosya yoksa APK hata ayıklama anahtarıyla imzalanır ve Releases'taki sürümün üstüne kurulamaz.
+Android kimliği `com.harun.kelime`. İmza için `android/key.properties` dosyasına `storeFile`, `storePassword`, `keyAlias`, `keyPassword` yaz; bu dosya ve anahtar depoya girmez. Dosya yoksa APK hata ayıklama anahtarıyla imzalanır ve yayımlanan sürümün üstüne kurulamaz.
+
+Yeni sürüm için `pubspec.yaml` içindeki sürüm kodunu artır ve `tool/release.sh` çalıştır. Betik testleri, imzayı, uygulama kimliğini ve sürüm kodunu denetler; biri tutmazsa durur.
 
 iOS: `ios/Runner.xcworkspace` dosyasını Xcode'da aç, Runner > Signing & Capabilities altında takımını seç, sonra `flutter build ipa --release`.
 
@@ -26,7 +75,8 @@ iOS: `ios/Runner.xcworkspace` dosyasını Xcode'da aç, Runner > Signing & Capab
 - `lib/core/plan.dart`: seviyeler, aşamalar, günlük bloklar, kaynaklar
 - `lib/core/store.dart`: durum, SQLite ve yedek birleştirme
 - `lib/screens/placement.dart`: kısa seviye testi
-- `flutter test`: testler
+- `test/upgrade_test.dart`: yayımlanmış sürümlerin kayıtlarının yeni kodla açıldığını denetler
+- `tool/demo.dart`: ekran görüntüleri için örnek kayıtlı uygulama
 
 ## Deste
 
