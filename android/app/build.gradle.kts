@@ -39,7 +39,7 @@ android {
             create("release") {
                 keyAlias = keys.getProperty("keyAlias")
                 keyPassword = keys.getProperty("keyPassword")
-                storeFile = file(keys.getProperty("storeFile"))
+                storeFile = rootProject.file(keys.getProperty("storeFile"))
                 storePassword = keys.getProperty("storePassword")
             }
         }

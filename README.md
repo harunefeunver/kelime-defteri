@@ -4,9 +4,11 @@ Türkçe konuşanlar için İngilizce kelime ezberi ve günlük çalışma uygul
 
 ## Kurulum
 
-[Releases](https://github.com/harunefeunver/kelime-defteri/releases) sayfasındaki `kelime-defteri.apk` dosyasını Android telefonuna indirip aç. Android 7.0 ve üzeri gerekir.
+### [APK'yı indir](https://github.com/harunefeunver/kelime-defteri/releases/latest/download/kelime-defteri.apk)
 
-Bu depodaki kod 2.0.0 sürümüdür. Releases'ta 2.0.0 görünmüyorsa oradaki APK hâlâ önceki uygulamadır (1.0.2). 1.x kayıtları ve yedekleri 2.0.0'a aktarılamaz.
+Android 7.0 ve üzeri, yaklaşık 58 MB. İnen dosyayı aç; telefon izin isterse tarayıcın için "Bu kaynaktan izin ver" seçeneğini aç ve Kur'a dokun. Play Protect uyarısı çıkabilir, çünkü uygulama Play Store'dan gelmiyor.
+
+2.0.0, 1.0.2'nin üstüne kurulur, ama 1.x kayıtları ve yedekleri yeni sürüme aktarılmaz. Sonraki güncellemelerde yeni APK'yı eskisini silmeden üstüne kur, kayıtların korunur.
 
 ## Kaynaktan derleme
 
