@@ -1,63 +1,68 @@
+import 'package:flutter/services.dart';
 import 'package:flutter/foundation.dart';
-import 'package:hive_ce_flutter/hive_ce_flutter.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'notify.dart';
-import 'store.dart';
-import 'ui/errors.dart';
-import 'ui/guide.dart';
-import 'ui/kit.dart';
-import 'ui/progress.dart';
-import 'ui/settings.dart';
-import 'ui/today.dart';
-import 'ui/words.dart';
+import 'core/store.dart';
+import 'screens/notebook.dart';
+import 'screens/onboarding.dart';
+import 'screens/progress.dart';
+import 'screens/today.dart';
+import 'screens/words.dart';
+import 'ui/common.dart';
+import 'ui/theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  LicenseRegistry.addLicense(() async* {
-    yield const LicenseEntryWithLineBreaks(['Andika', 'Hanken Grotesk'], 'SIL Open Font License 1.1, https://openfontlicense.org');
-    yield const LicenseEntryWithLineBreaks(['ipa-dict'], 'MIT License, https://github.com/open-dict-data/ipa-dict');
-  });
-  await Hive.initFlutter('kelime-defteri');
-  final store = Store();
-  await store.open();
-  runApp(App(store: store));
-  await Notify.init();
-  await Notify.daily(store.reminder, store.reminderMinute);
+  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  await initializeDateFormatting('tr');
+  _registerLicenses();
+  runApp(AralikApp(store: await AppStore.open()));
 }
 
-class App extends StatelessWidget {
-  const App({super.key, required this.store});
-  final Store store;
+/// Deste ve yazı tiplerinin lisansları da lisans sayfasında görünür.
+void _registerLicenses() => LicenseRegistry.addLicense(() async* {
+  const files = {
+    'Kelime Defteri kelime destesi': 'deck',
+    'CMU Pronouncing Dictionary': 'cmudict',
+    'Andika': 'andika',
+    'Gabarito': 'gabarito',
+  };
+  for (final MapEntry(:key, :value) in files.entries) {
+    yield LicenseEntryWithLineBreaks([
+      key,
+    ], await rootBundle.loadString('assets/licenses/$value.txt'));
+  }
+});
+
+class AralikApp extends StatelessWidget {
+  const AralikApp({super.key, required this.store});
+  final AppStore store;
 
   @override
   Widget build(BuildContext context) => StoreScope(
-        store: store,
-        child: Builder(builder: (context) {
-          final s = StoreScope.of(context);
-          return MaterialApp(
-            title: 'Kelime Defteri',
-            debugShowCheckedModeBanner: false,
-            locale: const Locale('tr'),
-            supportedLocales: const [Locale('tr'), Locale('en')],
-            localizationsDelegates: GlobalMaterialLocalizations.delegates,
-            theme: notebookTheme(Brightness.light),
-            darkTheme: notebookTheme(Brightness.dark),
-            themeMode: switch (s.themeMode) { 'light' => ThemeMode.light, 'dark' => ThemeMode.dark, _ => ThemeMode.system },
-            home: s.onboarded ? const Shell() : const WelcomeScreen(),
-          );
-        }),
-      );
+    store: store,
+    child: MaterialApp(
+      title: 'Kelime Defteri',
+      debugShowCheckedModeBanner: false,
+      theme: buildTheme(Brightness.light),
+      darkTheme: buildTheme(Brightness.dark),
+      locale: const Locale('tr'),
+      supportedLocales: const [Locale('tr')],
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      home: const Home(),
+    ),
+  );
 }
 
-class Shell extends StatefulWidget {
-  const Shell({super.key});
+class Home extends StatefulWidget {
+  const Home({super.key});
   @override
-  State<Shell> createState() => _ShellState();
+  State<Home> createState() => _HomeState();
 }
 
-class _ShellState extends State<Shell> with WidgetsBindingObserver {
-  int _tab = 0;
+class _HomeState extends State<Home> with WidgetsBindingObserver {
+  var _tab = 0;
 
   @override
   void initState() {
@@ -71,38 +76,32 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
     super.dispose();
   }
 
-  // Uygulama geceyi arkada geçirdiyse tarih ve kart sayıları yenilensin.
+  /// Gece yarısı geçtiyse ekran yeni güne göre çizilsin.
   @override
-  void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) StoreScope.read(context).set({});
+  void didChangeAppLifecycleState(AppLifecycleState s) {
+    if (s == AppLifecycleState.resumed) setState(() {});
   }
 
   @override
-  Widget build(BuildContext context) => PopScope(
-        canPop: _tab == 0,
-        onPopInvokedWithResult: (did, _) {
-          if (!did) setState(() => _tab = 0);
-        },
-        child: Scaffold(
-          body: IndexedStack(index: _tab, children: [
-            TodayScreen(goTo: (i) => setState(() => _tab = i)),
-            const WordsScreen(), const ErrorsScreen(), const ProgressScreen(), const GuideScreen(),
-          ]),
-          bottomNavigationBar: DecoratedBox(
-            position: DecorationPosition.foreground,
-            decoration: BoxDecoration(border: Border(top: BorderSide(color: Notebook.of(context).line))),
-            child: NavigationBar(
-              selectedIndex: _tab,
-              onDestinationSelected: (i) => setState(() => _tab = i),
-              destinations: const [
-                NavigationDestination(icon: Icon(Icons.today_outlined), selectedIcon: Icon(Icons.today), label: 'Bugün'),
-                NavigationDestination(icon: Icon(Icons.style_outlined), selectedIcon: Icon(Icons.style), label: 'Kelimeler'),
-                NavigationDestination(icon: Icon(Icons.edit_outlined), selectedIcon: Icon(Icons.edit), label: 'Hatalar'),
-                NavigationDestination(icon: Icon(Icons.bar_chart_outlined), selectedIcon: Icon(Icons.bar_chart), label: 'İlerleme'),
-                NavigationDestination(icon: Icon(Icons.map_outlined), selectedIcon: Icon(Icons.map), label: 'Rehber'),
-              ],
-            ),
-          ),
-        ),
-      );
+  Widget build(BuildContext context) {
+    if (!context.store.onboarded) return const OnboardingScreen();
+    return Scaffold(
+      body: switch (_tab) {
+        0 => const TodayScreen(),
+        1 => const WordsScreen(),
+        2 => const NotebookScreen(),
+        _ => const ProgressScreen(),
+      },
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: _tab,
+        onDestinationSelected: (i) => setState(() => _tab = i),
+        destinations: const [
+          NavigationDestination(icon: Icon(Icons.today), label: 'Bugün'),
+          NavigationDestination(icon: Icon(Icons.style), label: 'Kelimeler'),
+          NavigationDestination(icon: Icon(Icons.edit_note), label: 'Defter'),
+          NavigationDestination(icon: Icon(Icons.insights), label: 'İlerleme'),
+        ],
+      ),
+    );
+  }
 }

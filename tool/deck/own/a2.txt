@@ -1,0 +1,93 @@
+accident|n|ˈæksɪdənt|kaza|There was an *accident* on the motorway.
+advice|n|ədˈvaɪs|tavsiye|My teacher gave me some good *advice*.
+afraid|adj|əˈfreɪd|korkmuş|He is *afraid* of dogs.
+agree|v|əˈɡriː|aynı fikirde olmak|I *agree* with you about the price.
+allow|v|əˈlaʊ|izin vermek|They don't *allow* phones in the exam.
+almost|adv|ˈɔːlməʊst|neredeyse|Dinner is *almost* ready.
+already|adv|ɔːlˈredi|zaten, çoktan|I've *already* seen that film.
+although|conj|ɔːlˈðəʊ|-e rağmen|*Although* it was raining, we went out.
+appear|v|əˈpɪə|görünmek, ortaya çıkmak|A man *appeared* at the door.
+argue|v|ˈɑːɡjuː|tartışmak|My brothers *argue* about everything.
+avoid|v|əˈvɔɪd|kaçınmak|Leave early to *avoid* the traffic.
+belong|v|bɪˈlɒŋ|ait olmak|Does this jacket *belong* to you?
+break|v/n|breɪk|kırmak; mola|Be careful, don't *break* the glass.
+careful|adj|ˈkeəfl|dikkatli|Be *careful* on the ice.
+cause|v/n|kɔːz|neden olmak; sebep|Smoking *causes* serious health problems.
+chance|n|tʃɑːns|şans, fırsat|Give me one more *chance*.
+compare|v|kəmˈpeə|karşılaştırmak|*Compare* the prices before you buy.
+complain|v|kəmˈpleɪn|şikâyet etmek|The neighbours *complained* about the noise.
+continue|v|kənˈtɪnjuː|devam etmek|We'll *continue* the lesson after lunch.
+decide|v|dɪˈsaɪd|karar vermek|I can't *decide* what to wear.
+describe|v|dɪˈskraɪb|tarif etmek, betimlemek|Can you *describe* the man you saw?
+disappear|v|ˌdɪsəˈpɪə|kaybolmak|The cat *disappeared* behind the wall.
+discover|v|dɪˈskʌvə|keşfetmek|We *discovered* a small beach by chance.
+earn|v|ɜːn|(para) kazanmak|She *earns* more than her boss.
+either|det/adv|ˈaɪðə|(ikisinden) biri; de (değil)|I don't like it *either*.
+enter|v|ˈentə|girmek|Knock before you *enter* the room.
+even|adv|ˈiːvn|bile, hatta|He didn't *even* say goodbye.
+expect|v|ɪkˈspekt|beklemek, ummak|I didn't *expect* to see you here.
+expensive|adj|ɪkˈspensɪv|pahalı|That hotel is too *expensive* for us.
+explain|v|ɪkˈspleɪn|açıklamak|Could you *explain* the rules again?
+fail|v|feɪl|başarısız olmak, kalmak|He *failed* his driving test twice.
+fall|v|fɔːl|düşmek|Be careful or you'll *fall*.
+famous|adj|ˈfeɪməs|ünlü|The town is *famous* for its cheese.
+fill|v|fɪl|doldurmak|*Fill* the bottle with water.
+fix|v|fɪks|tamir etmek|Can you *fix* my bike?
+follow|v|ˈfɒləʊ|takip etmek|*Follow* this road to the end.
+foreign|adj|ˈfɒrən|yabancı|Learning a *foreign* language takes time.
+grow|v|ɡrəʊ|büyümek; yetiştirmek|Children *grow* so quickly.
+guess|v/n|ɡes|tahmin etmek; tahmin|*Guess* how old he is.
+hide|v|haɪd|saklamak, saklanmak|She *hid* the present under the bed.
+hope|v/n|həʊp|ummak; umut|I *hope* you feel better soon.
+however|adv|haʊˈevə|ancak, yine de|The flat is small; *however*, it is very bright.
+hurt|v|hɜːt|acımak; incitmek|My back *hurts* when I sit too long.
+improve|v|ɪmˈpruːv|geliştirmek, ilerlemek|My listening has *improved* a lot.
+include|v|ɪnˈkluːd|içermek|The price *includes* breakfast.
+instead|adv|ɪnˈsted|onun yerine|There was no tea, so I had coffee *instead*.
+invite|v|ɪnˈvaɪt|davet etmek|They *invited* us to their wedding.
+join|v|dʒɔɪn|katılmak|Would you like to *join* us for lunch?
+kind|adj/n|kaɪnd|nazik; tür|It was *kind* of you to help.
+lend|v|lend|ödünç vermek|Could you *lend* me twenty pounds?
+lie|v/n|laɪ|yalan söylemek; yalan|Don't *lie* to me.
+mean|v|miːn|anlamına gelmek; kastetmek|What does this sign *mean*?
+mind|n/v|maɪnd|akıl; sakıncası olmak|I've changed my *mind* about the trip.
+miss|v|mɪs|kaçırmak; özlemek|Hurry up or we'll *miss* the bus.
+mistake|n|mɪˈsteɪk|hata|Everyone makes *mistakes*.
+necessary|adj|ˈnesəsəri|gerekli|It isn't *necessary* to book a table.
+notice|v/n|ˈnəʊtɪs|fark etmek; duyuru|Did you *notice* her new haircut?
+offer|v/n|ˈɒfə|teklif etmek; teklif|They *offered* him a job in Ankara.
+order|v/n|ˈɔːdə|sipariş etmek; sıra|Are you ready to *order*?
+own|adj/v|əʊn|kendi; sahip olmak|I'd like to have my *own* room.
+pack|v|pæk|paketlemek, bavul hazırlamak|I haven't *packed* my suitcase yet.
+plan|v/n|plæn|planlamak; plan|We're *planning* a trip to Italy.
+polite|adj|pəˈlaɪt|kibar|He was very *polite* on the phone.
+prefer|v|prɪˈfɜː|tercih etmek|I *prefer* tea to coffee.
+prepare|v|prɪˈpeə|hazırlamak|She's *preparing* for her exams.
+promise|v/n|ˈprɒmɪs|söz vermek; söz|You *promised* to help me.
+protect|v|prəˈtekt|korumak|Sunglasses *protect* your eyes.
+prove|v|pruːv|kanıtlamak|Can you *prove* that it's yours?
+reach|v|riːtʃ|ulaşmak|We *reached* the village before dark.
+receive|v|rɪˈsiːv|almak|I *received* your letter yesterday.
+refuse|v|rɪˈfjuːz|reddetmek|He *refused* to answer my question.
+repeat|v|rɪˈpiːt|tekrarlamak|Could you *repeat* that, please?
+save|v|seɪv|kurtarmak; biriktirmek|I'm *saving* money for a new laptop.
+seem|v|siːm|gibi görünmek|You *seem* a little sad today.
+several|det|ˈsevrəl|birkaç|I've been there *several* times.
+share|v|ʃeə|paylaşmak|I *share* a flat with two friends.
+similar|adj|ˈsɪmələ|benzer|Your bag is *similar* to mine.
+since|prep/conj|sɪns|-den beri|I've lived here *since* 2019.
+solve|v|sɒlv|çözmek|We *solved* the problem together.
+steal|v|stiːl|çalmak|Somebody *stole* my bike.
+still|adv|stɪl|hâlâ|Are you *still* waiting?
+suddenly|adv|ˈsʌdənli|aniden|*Suddenly*, all the lights went out.
+suggest|v|səˈdʒest|önermek|I *suggest* taking a taxi.
+through|prep|θruː|içinden, arasından|We walked *through* the park.
+throw|v|θrəʊ|atmak|*Throw* me the ball!
+train|v/n|treɪn|antrenman yapmak; tren|She *trains* three times a week.
+until|prep/conj|ənˈtɪl|-e kadar|The shop is open *until* ten.
+useful|adj|ˈjuːsfl|faydalı|This map is really *useful*.
+visit|v/n|ˈvɪzɪt|ziyaret etmek; ziyaret|We *visited* my uncle last weekend.
+win|v|wɪn|kazanmak|Which team *won* the match?
+without|prep|wɪˈðaʊt|-sız, olmadan|I can't start my day *without* coffee.
+worry|v|ˈwʌri|endişelenmek|Don't *worry*, we have plenty of time.
+yet|adv|jet|henüz|Have you finished your homework *yet*?

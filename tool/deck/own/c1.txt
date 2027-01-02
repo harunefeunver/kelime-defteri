@@ -1,0 +1,60 @@
+adverse|adj|ˈædvɜːs|olumsuz, ters|The match was cancelled due to *adverse* weather.
+albeit|conj|ˌɔːlˈbiːɪt|her ne kadar ... olsa da|He accepted the offer, *albeit* reluctantly.
+alleviate|v|əˈliːvieɪt|hafifletmek|This cream should *alleviate* the pain.
+ambiguous|adj|æmˈbɪɡjuəs|belirsiz, iki anlamlı|The wording of the contract is *ambiguous*.
+arbitrary|adj|ˈɑːbɪtrəri|keyfî, rastgele|The choice of date was completely *arbitrary*.
+articulate|v/adj|ɑːˈtɪkjuleɪt|net ifade etmek; düzgün konuşan|She struggled to *articulate* what was bothering her.
+coherent|adj|kəʊˈhɪərənt|tutarlı, anlaşılır|The essay lacks a *coherent* structure.
+coincide|v|ˌkəʊɪnˈsaɪd|aynı zamana denk gelmek|My visit *coincided* with the festival.
+compelling|adj|kəmˈpelɪŋ|ikna edici, sürükleyici|She made a *compelling* case for change.
+comply|v|kəmˈplaɪ|uymak|All firms must *comply* with the new law.
+comprehensive|adj|ˌkɒmprɪˈhensɪv|kapsamlı|The guide offers *comprehensive* advice for beginners.
+concede|v|kənˈsiːd|kabul etmek, ödün vermek|He *conceded* that she had a point.
+conceive|v|kənˈsiːv|tasarlamak, düşünmek|It is hard to *conceive* of life without electricity.
+contemplate|v|ˈkɒntəmpleɪt|derin düşünmek, tasarlamak|He is *contemplating* early retirement.
+contend|v|kənˈtend|ileri sürmek; mücadele etmek|Critics *contend* that the policy has failed.
+conversely|adv|ˈkɒnvɜːsli|tersine|Demand may rise or, *conversely*, disappear altogether.
+deteriorate|v|dɪˈtɪəriəreɪt|kötüleşmek|Her health *deteriorated* rapidly over the winter.
+discrepancy|n|dɪˈskrepənsi|tutarsızlık, fark|There's a *discrepancy* between the two reports.
+elaborate|v/adj|ɪˈlæbəreɪt|ayrıntılandırmak; ayrıntılı|Could you *elaborate* on that last point?
+elicit|v|ɪˈlɪsɪt|(tepki, bilgi) ortaya çıkarmak|The question *elicited* an angry response.
+endeavour|n/v|ɪnˈdevə|çaba, girişim; gayret etmek|Writing a novel is an ambitious *endeavour*.
+exacerbate|v|ɪɡˈzæsəbeɪt|kötüleştirmek, şiddetlendirmek|The delay only *exacerbated* the problem.
+explicit|adj|ɪkˈsplɪsɪt|açık, net|She gave us *explicit* instructions not to touch it.
+feasible|adj|ˈfiːzəbl|yapılabilir, uygulanabilir|It isn't *feasible* to finish by Monday.
+fluctuate|v|ˈflʌktʃueɪt|dalgalanmak|Petrol prices *fluctuate* from week to week.
+hinder|v|ˈhɪndə|engellemek, geciktirmek|Heavy rain *hindered* the rescue work.
+hypothesis|n|haɪˈpɒθəsɪs|hipotez|The results support our *hypothesis*.
+implicit|adj|ɪmˈplɪsɪt|örtük, dolaylı|There was an *implicit* threat in his words.
+incentive|n|ɪnˈsentɪv|teşvik|Workers have no *incentive* to stay longer.
+inherent|adj|ɪnˈherənt|doğasında olan|There are risks *inherent* in any investment.
+intricate|adj|ˈɪntrɪkət|karmaşık, ince detaylı|The carpet has an *intricate* pattern.
+jeopardize|v|ˈdʒepədaɪz|tehlikeye atmak|One mistake could *jeopardize* the whole project.
+mitigate|v|ˈmɪtɪɡeɪt|hafifletmek, azaltmak|Trees help to *mitigate* the effects of heat.
+nuance|n|ˈnjuːɑːns|nüans, ince fark|Translation often loses the *nuances* of the original.
+obsolete|adj|ˈɒbsəliːt|modası geçmiş, kullanılmayan|The software became *obsolete* within five years.
+ongoing|adj|ˈɒnɡəʊɪŋ|devam eden|There is an *ongoing* debate about remote work.
+paramount|adj|ˈpærəmaʊnt|en önemli|In an operating theatre, hygiene is *paramount*.
+plausible|adj|ˈplɔːzəbl|akla yatkın|His excuse sounded perfectly *plausible*.
+pragmatic|adj|præɡˈmætɪk|pragmatik, gerçekçi|We need a *pragmatic* solution, not a perfect one.
+precede|v|prɪˈsiːd|önce gelmek|A short speech *preceded* the concert.
+prevail|v|prɪˈveɪl|galip gelmek; yaygın olmak|In the end, common sense *prevailed*.
+profound|adj|prəˈfaʊnd|derin|The book had a *profound* effect on me.
+prompt|v/adj|prɒmpt|teşvik etmek, yol açmak; hızlı|What *prompted* you to change careers?
+reconcile|v|ˈrekənsaɪl|uzlaştırmak, bağdaştırmak|It's hard to *reconcile* these two views.
+redundant|adj|rɪˈdʌndənt|gereksiz; işten çıkarılmış|The second paragraph is *redundant*.
+reinforce|v|ˌriːɪnˈfɔːs|pekiştirmek, güçlendirmek|Each review *reinforces* the memory.
+resilient|adj|rɪˈzɪliənt|dirençli, çabuk toparlanan|Children are often more *resilient* than adults.
+rigorous|adj|ˈrɪɡərəs|titiz, sıkı|All toys go through *rigorous* safety tests.
+scrutiny|n|ˈskruːtəni|yakından inceleme|His claims didn't survive close *scrutiny*.
+speculate|v|ˈspekjuleɪt|tahmin yürütmek|I'd rather not *speculate* about the cause.
+spontaneous|adj|spɒnˈteɪniəs|kendiliğinden, anlık|We made a *spontaneous* decision to go to Rome.
+straightforward|adj|ˌstreɪtˈfɔːwəd|basit, açık|Installing the app is quite *straightforward*.
+superficial|adj|ˌsuːpəˈfɪʃl|yüzeysel|The article gives only a *superficial* analysis.
+tentative|adj|ˈtentətɪv|kesin olmayan, geçici|We've made *tentative* plans for July.
+ubiquitous|adj|juːˈbɪkwɪtəs|her yerde bulunan|Smartphones are now *ubiquitous*.
+unprecedented|adj|ʌnˈpresɪdentɪd|eşi görülmemiş|The storm caused *unprecedented* flooding.
+verify|v|ˈverɪfaɪ|doğrulamak|Please *verify* your email address.
+viable|adj|ˈvaɪəbl|uygulanabilir, sürdürülebilir|Is solar power a *viable* option here?
+warrant|v|ˈwɒrənt|gerektirmek, haklı kılmak|The issue doesn't *warrant* a full meeting.
+yield|v/n|jiːld|(sonuç) vermek; verim|The experiment *yielded* some surprising results.

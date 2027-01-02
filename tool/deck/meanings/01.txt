@@ -1,0 +1,571 @@
+about|yaklaşık; hakkında|This book is *about* animals.
+above|üstünde, yukarısında|The lamp is *above* the table.
+action|eylem, hareket|We need *action*, not words.
+activity|etkinlik|Swimming is my favourite *activity*.
+actor|oyuncu, aktör|
+add|eklemek|Please *add* some salt to the soup.
+address|adres|What is your *address*?
+after|-den sonra|I go home *after* school.
+afternoon|öğleden sonra|
+again|tekrar, yine|
+age|yaş|We are the same *age*.
+ago|önce|
+airplane|uçak|
+airport|havaalanı|
+album|albüm|
+all|bütün, hepsi|*All* the children are here.
+all right|iyi, tamam|Are you *all right*?
+alone|yalnız, tek başına|
+along|boyunca|We walked *along* the river.
+also|ayrıca, de/da|
+always|her zaman, daima|
+an|bir (ünlü sesten önce)|
+and|ve|I have a cat *and* a dog.
+angry|kızgın, öfkeli|My father is *angry* with me.
+animal|hayvan|
+another|başka bir, bir tane daha|
+any|hiç, herhangi bir|Do you have *any* questions?
+anybody|kimse, herhangi biri|Is *anybody* at home?
+anyone|kimse, herhangi biri|Does *anyone* know the answer?
+anything|bir şey, hiçbir şey|I don't want *anything* to eat.
+apple|elma|I eat an *apple* every day.
+April|nisan|My birthday is in *April*.
+apron|önlük|
+arm|kol|
+around|etrafında, çevresinde|We sat *around* the table.
+art|sanat|She teaches *art* at our school.
+article|makale, yazı|I read an interesting *article* today.
+as|olarak; gibi|She works *as* a nurse.
+at|-de, -da (yer, saat)|I get up *at* seven o'clock.
+aunt|teyze, hala|
+autumn|sonbahar|The leaves fall in *autumn*.
+awake|uyanık|The baby is *awake* now.
+away|uzağa, uzakta|Please go *away*.
+baby|bebek|
+back|geri, arka; sırt|My *back* hurts.
+bad|kötü|
+bag|çanta|
+ball|top|
+banana|muz|
+band|müzik grubu|He plays the guitar in a *band*.
+bank|banka|
+bar|bar|
+baseball|beyzbol|
+basketball|basketbol|
+bat|yarasa|A *bat* flies at night.
+bath|banyo, banyo yapma|
+bathroom|banyo, tuvalet|
+beach|plaj, sahil|
+bean|fasulye|We had *beans* and rice for lunch.
+bear|ayı|
+beautiful|güzel|
+because|çünkü, -dığı için|I'm tired *because* I worked all day.
+bed|yatak|My *bed* is very comfortable.
+bedroom|yatak odası|
+bee|arı|
+beef|sığır eti|
+behind|arkasında|
+bell|zil, çan|
+below|altında, aşağısında|Write your name *below* the line.
+beside|yanında|Come and sit *beside* me.
+bicycle|bisiklet|
+big|büyük|
+bike|bisiklet|
+bird|kuş|
+birth|doğum|
+birthday|doğum günü|
+biscuit|bisküvi|
+black|siyah|
+blank|boş|Write your answer on a *blank* page.
+block|blok, sokak bölümü|The bank is two *blocks* from here.
+blow|üflemek, esmek|The wind is *blowing* hard.
+blue|mavi|The sky is *blue* today.
+board|tahta, pano|
+boat|tekne, kayık|
+body|vücut, beden|Water is good for your *body*.
+bone|kemik|
+book|kitap|
+bookstore|kitapçı|
+boring|sıkıcı|
+both|her ikisi de|
+bottle|şişe|
+bottom|alt, dip|
+bowl|kâse|I have a *bowl* of soup every day.
+box|kutu|
+boy|erkek çocuk|
+boyfriend|erkek arkadaş|
+brain|beyin|
+bread|ekmek|
+breakfast|kahvaltı|
+breathe|nefes almak|
+bridge|köprü|We walked across the *bridge*.
+bright|parlak|
+brother|erkek kardeş|
+brown|kahverengi|She has *brown* hair.
+brush|fırça; fırçalamak|*Brush* your teeth before bed.
+bucket|kova|
+building|bina|
+burger|hamburger|
+bus|otobüs|
+business|iş, ticaret|He has a small *business*.
+but|ama, fakat|
+butter|tereyağı|Would you like some *butter* on your bread?
+butterfly|kelebek|
+button|düğme|
+by|ile; yanında|I go to work *by* bus.
+bye|hoşça kal|*Bye*, see you tomorrow!||ünl
+cafe|kafe|
+cake|kek, pasta|
+call|aramak; arama|I'll *call* you tonight.||v/n
+camera|kamera, fotoğraf makinesi|
+camp|kamp|
+can|-ebilmek|I *can* swim very well.
+candy|şekerleme|
+cap|kep, şapka|
+car|araba|
+card|kart|
+care|özen, dikkat|
+carefully|dikkatlice|Please listen *carefully*.
+cartoon|çizgi film|
+case|durum; kutu|Put your glasses in the *case*.
+cat|kedi|The *cat* is sleeping on the sofa.
+catch|yakalamak|Try to *catch* the ball.||v
+celebrate|kutlamak|We *celebrate* the New Year together.
+celebration|kutlama|
+chair|sandalye|
+character|karakter|Who is your favourite *character* in the book?
+check|kontrol etmek|Please *check* your answers.||v
+cheese|peynir|
+chicken|tavuk|
+child|çocuk|
+chocolate|çikolata|
+church|kilise|
+cinema|sinema|
+circle|daire, çember|Draw a *circle* on the paper.
+city|şehir|
+class|sınıf, ders|
+classmate|sınıf arkadaşı|
+classroom|sınıf, derslik|
+clever|zeki|
+climb|tırmanmak|||v
+clock|duvar saati, saat|The *clock* on the wall is wrong.
+closed|kapalı|
+cloth|bez, kumaş|Clean the table with this *cloth*.
+clothes|giysi, kıyafet|I need some new *clothes*.
+cloud|bulut|
+cloudy|bulutlu|
+club|kulüp|
+coach|koç, antrenör|
+coat|palto, mont|
+code|kod, şifre|
+coffee|kahve|
+coke|kola|I'd like a *coke*, please.
+cold|soğuk; nezle|It's very *cold* outside.
+collect|toplamak, biriktirmek|
+collection|koleksiyon|
+college|üniversite, yüksekokul|
+color|renk|What *color* is your car?
+come|gelmek|
+computer|bilgisayar|
+concert|konser|
+contest|yarışma|
+conversation|konuşma, sohbet|We had a long *conversation*.
+cookie|kurabiye|
+cool|serin; havalı|The evenings are *cool* here.
+cop|polis|The *cop* stopped the car.
+copy|kopya|
+corn|mısır|We grow *corn* on our farm.
+corner|köşe|
+correct|doğru|
+couch|kanepe|
+could|-ebilirdi|
+course|kurs, ders|I'm taking an English *course*.
+cousin|kuzen|
+cover|kapak, örtü|
+cow|inek|
+cream|krema, krem|Do you take *cream* in your coffee?
+credit card|kredi kartı|
+cry|ağlamak|The baby started to *cry*.||v
+culture|kültür|
+cup|fincan|Would you like a *cup* of tea?
+cut|kesmek|*Cut* the bread with this knife.
+cute|sevimli, tatlı|
+dad|baba|
+daddy|babacığım, baba|*Daddy*, can you help me?
+dance|dans; dans etmek|
+dancing|dans, dans etme|I love music and *dancing*.
+dark|karanlık|
+date|tarih|
+daughter|kız evlat|
+day|gün|It was a beautiful *day*.
+dear|sevgili, değerli|
+delicious|lezzetli|
+design|tasarım|
+desk|çalışma masası|
+dictionary|sözlük|
+difference|fark|What's the *difference* between these two words?
+dig|kazmak|The dog likes to *dig* in the garden.||v
+dining room|yemek odası|
+dinner|akşam yemeği|We have *dinner* at seven.
+dirty|kirli, pis|
+dish|tabak; yemek|This is my favourite *dish*.
+doctor|doktor|
+dog|köpek|
+doll|oyuncak bebek|
+dollar|dolar|
+door|kapı|
+down|aşağı|Please sit *down*.
+drama|tiyatro, drama|
+draw|çizmek|She likes to *draw* animals.
+dream|rüya, hayal|
+dress|elbise|She is wearing a red *dress*.
+drink|içecek; içmek|
+drive|araba sürmek|I learned to *drive* last year.||v
+driver|sürücü, şoför|
+drop|düşürmek|Be careful, don't *drop* the glass.
+drum|davul|He plays the *drums* in a band.
+dry|kuru|My clothes are *dry* now.
+due|teslim zamanı gelmiş|The homework is *due* on Friday.
+each|her, her bir|*Each* student has a book.
+each other|birbiri|
+ear|kulak|My left *ear* hurts.
+eat|yemek yemek|What did you *eat* for lunch?
+egg|yumurta|
+eight|sekiz|
+eighteen|on sekiz|
+eighty|seksen|My grandfather is *eighty* years old.
+elementary|ilk, temel|
+eleven|on bir|
+else|başka|
+email|e-posta|
+end|son|
+engineer|mühendis|
+enjoy|keyif almak, hoşlanmak|
+evening|akşam|
+everybody|herkes|
+everyday|günlük, sıradan|
+everyone|herkes|
+everything|her şey|
+everywhere|her yerde, her yere|I looked for my keys *everywhere*.
+example|örnek|
+excellent|mükemmel|
+excited|heyecanlı|
+exciting|heyecan verici|
+excuse|bahane, mazeret|He always has an *excuse*.
+exercise|egzersiz yapmak|
+eye|göz|She has green *eyes*.
+face|yüz|Wash your *face* and hands.
+factory|fabrika|
+fair|adil|
+fairy|peri|The *fairy* gave her three wishes.
+false|yanlış, sahte|Is this sentence true or *false*?
+family|aile|
+fan|vantilatör; hayran|I'm a big *fan* of this band.
+farm|çiftlik|
+farmer|çiftçi|
+fat|şişman; yağlı|Our cat is too *fat*.
+father|baba|
+favorite|en sevilen, favori|What's your *favorite* colour?
+feed|beslemek|||v
+feeling|his, duygu|
+festival|festival, şenlik|
+fever|ateş (hastalık)|The child has a high *fever*.
+field|tarla; alan|The cows are in the *field*.
+fifteen|on beş|
+fifty|elli|
+fight|kavga|
+file|dosya|
+fine|iyi|I'm *fine*, thank you.
+fire|ateş, yangın|
+first|ilk, birinci|This is my *first* day at work.
+fish|balık|
+fishing|balık tutma|
+five|beş|I have *five* cousins.
+flag|bayrak|
+flat|apartman dairesi|They live in a small *flat*.
+floor|zemin; kat|My office is on the second *floor*.
+flower|çiçek|He gave her a red *flower*.
+fly|uçmak; sinek|
+foggy|sisli|
+following|sonraki, izleyen|
+food|yiyecek, yemek|
+football|futbol|
+for|için|This present is *for* you.
+foreigner|yabancı|
+form|form; biçim|
+forty|kırk|My mother is *forty* years old.
+four|dört|There are *four* people in my family.
+fourteen|on dört|
+free|özgür, boş; ücretsiz|Are you *free* this evening?
+friend|arkadaş|She is my best *friend*.
+frog|kurbağa|
+from|-den, -dan|I'm *from* Turkey.
+front|ön|There is a tree in *front* of the house.||n
+fruit|meyve|
+full|dolu; tok|The bus is *full*.
+fun|eğlence; eğlenceli|We had a lot of *fun* at the party.
+funny|komik|
+future|gelecek|
+game|oyun, maç|
+garbage|çöp|
+garden|bahçe|
+get|almak, elde etmek|Where can I *get* a ticket?
+ghost|hayalet|Do you believe in *ghosts*?
+gift|hediye|
+girl|kız|
+girlfriend|kız arkadaş|
+glad|memnun|
+glass|bardak; cam|
+glasses|gözlük|
+go|gitmek|I *go* to school by bus.
+gold|altın|She has a *gold* ring.
+good|iyi|This is a *good* book.
+good afternoon|iyi günler, tünaydın|
+good morning|günaydın|
+good night|iyi geceler|
+grade|not; sınıf|I got a good *grade* in English.
+grammar|dil bilgisi, gramer|
+grandfather|büyükbaba, dede|My *grandfather* is eighty years old.
+grandma|büyükanne, nine|
+grandmother|büyükanne|
+grandpa|dede|
+grandparent|büyükanne ya da büyükbaba|My *grandparents* live in a village.
+grape|üzüm|
+grass|çim, ot|
+gray|gri|
+great|harika, büyük|
+green|yeşil|
+greet|selamlamak|
+ground|yer, zemin|The ball fell to the *ground*.
+group|grup|
+guest|misafir, konuk|
+guitar|gitar|He can play the *guitar*.
+guy|adam|He's a nice *guy*.
+hair|saç|She has long *hair*.
+haircut|saç kesimi|
+half|yarım, yarısı|
+hall|salon, hol|
+hamburger|hamburger|
+hand|el|Hold my *hand*.
+handsome|yakışıklı|
+happy|mutlu|
+hard|zor; sıkı, çok|
+hat|şapka|
+have to|-mek zorunda olmak|
+he|o (erkek)|*He* is my brother.
+head|baş, kafa|My *head* hurts.
+headache|baş ağrısı|
+health|sağlık|
+hear|duymak, işitmek|
+heart|kalp|
+heavy|ağır|This bag is too *heavy*.
+hello|merhaba|*Hello*, how are you?||ünl
+her|onu, ona; onun (kadın)|That is *her* bag.
+here|burada, buraya|
+hers|onunki (kadın)|This umbrella is *hers*.
+hi|merhaba, selam|*Hi*, nice to meet you!
+high|yüksek|That wall is very *high*.
+hill|tepe|
+him|onu, ona (erkek)|I know *him* very well.
+his|onun (erkek)|*His* name is easy to remember.
+history|tarih|
+hobby|hobi|
+hold|tutmak|Can you *hold* my bag?||v
+hole|delik|
+holiday|tatil|
+home|ev, yuva|I want to go *home*.
+hometown|memleket, doğup büyünen yer|
+homework|ev ödevi|
+horse|at|
+hospital|hastane|
+hot|sıcak|
+hotel|otel|We stayed at a small *hotel*.
+hour|saat (60 dakika)|
+house|ev|
+how|nasıl|*How* do you spell your name?
+hurry|acele|I'm in a *hurry*.
+husband|koca, eş|
+ice|buz|
+ice cream|dondurma|
+idea|fikir|
+ideal|ideal|
+if|eğer|
+in|içinde, -de, -da|The milk is *in* the fridge.
+information|bilgi|
+inside|içinde, içeride|It's warm *inside* the house.
+interested|ilgili, ilgi duyan|I'm *interested* in music.
+interesting|ilginç|
+internet|internet|
+interview|görüşme, mülakat|
+interviewer|görüşmeci, mülakatı yapan|
+into|içine|
+introduce|tanıtmak, tanıştırmak|
+island|ada|They live on a small *island*.
+it|o (cansız, hayvan)|I like this song, *it* is beautiful.
+item|madde, parça|
+its|onun (cansız, hayvan)|The dog is eating *its* food.
+jacket|ceket, mont|
+jeans|kot pantolon|
+jet|jet uçağı|The *jet* flew over the city.
+jewelry|mücevher, takı|
+job|iş, meslek|She has a good *job*.
+juice|meyve suyu|
+jump|zıplamak, atlamak|
+just|sadece; az önce|It's *just* a small problem.
+keep|saklamak, tutmak|You can *keep* the change.
+key|anahtar|
+kick|tekmelemek; tekme|*Kick* the ball to me.
+kid|çocuk|
+king|kral|
+kiss|öpücük|
+kitchen|mutfak|
+kite|uçurtma|
+knee|diz|I hurt my *knee* playing football.
+knife|bıçak|
+lady|hanımefendi, bayan|
+language|dil|How many *languages* do you speak?
+large|büyük, geniş|They live in a *large* house.
+last name|soyadı|
+later|daha sonra|
+laugh|gülmek|
+lazy|tembel|
+leader|lider, önder|
+leaf|yaprak|
+leg|bacak|
+lesson|ders|
+let|izin vermek|My parents *let* me stay up late.
+letter|mektup; harf|
+library|kütüphane|
+life|hayat, yaşam|He had a long and happy *life*.
+light|ışık; hafif, açık|Turn on the *light*, please.
+like|sevmek, hoşlanmak; gibi|
+lily|zambak|
+line|çizgi; sıra|Draw a *line* under the word.
+lion|aslan|
+list|liste|
+little|az; küçük|They have a *little* dog.
+living|yaşayan, canlı|All *living* things need water.
+living room|oturma odası|
+lonely|yalnız|
+long|uzun|It was a *long* day.
+look|bakmak|*Look* at this picture.||v
+lot|çok (a lot of)|She has a *lot* of friends.
+love|sevmek; aşk|
+lovely|hoş, çok güzel|What a *lovely* garden!
+luck|şans|Good *luck* with your exam!
+lucky|şanslı|
+lunch|öğle yemeği|What did you have for *lunch*?
+machine|makine|
+magazine|dergi|
+mail|posta|
+make|yapmak|I'll *make* some coffee.
+man|adam, erkek|That *man* is my teacher.
+many|birçok, çok|How *many* books do you have?
+map|harita|
+March|mart|Spring begins in *March*.
+match|maç|
+math|matematik|
+matter|mesele, sorun|What's the *matter* with you?
+may|-ebilir; izinli olmak|*May* I come in?
+maybe|belki|*Maybe* she is at home.
+me|beni, bana|Can you help *me*?
+meal|öğün, yemek|
+meat|et|
+medicine|ilaç|
+meeting|toplantı|
+memory|hafıza; anı|You have a very good *memory*.
+merry|neşeli|
+message|mesaj|
+middle|orta|The table is in the *middle* of the room.||n
+milk|süt|
+mine|benimki|That blue coat is *mine*.
+minute|dakika|
+mobile|cep telefonu|
+mobile phone|cep telefonu|
+mom|anne|
+moment|an|Wait a *moment*, please.
+mommy|anneciğim, anne|
+Monday|pazartesi|I start work on *Monday*.
+money|para|
+monkey|maymun|
+month|ay (30 gün)|
+moon|ay (gökteki)|
+more|daha, daha fazla|Can I have some *more* tea?
+morning|sabah|
+most|çoğu, en çok|*Most* people like music.
+mother|anne|My *mother* is a doctor.
+mountain|dağ|
+mouse|fare|
+mouth|ağız|Open your *mouth*, please.
+move|hareket etmek; taşınmak|Don't *move*, I'm taking a photo.||v
+movie|film|
+much|çok|How *much* is this shirt?
+mum|anne|
+music|müzik|
+musician|müzisyen|
+must|-meli, zorunda olmak|
+my|benim|This is *my* room.
+name|ad, isim|What's your *name*?
+nationality|uyruk, milliyet|
+near|yakınında|My house is *near* the station.
+neck|boyun|
+neighbor|komşu|
+never|asla, hiçbir zaman|I *never* drink coffee at night.
+new|yeni|I bought a *new* phone.
+news|haber|
+newspaper|gazete|
+nice|hoş, güzel|
+night|gece|I can't sleep at *night*.
+nine|dokuz|The shop opens at *nine*.
+nineteen|on dokuz|
+ninety|doksan|
+no|hayır; hiç|There is *no* milk in the fridge.
+noise|gürültü, ses|
+nose|burun|
+not|değil|I'm *not* tired.
+note|not|
+notebook|defter|
+nothing|hiçbir şey|
+now|şimdi|I'm busy *now*.
+number|sayı, numara|What's your phone *number*?
+nurse|hemşire|
+o'clock|saat (tam)|
+October|ekim|School starts in *October*.
+of|-in, -nın|The colour *of* the car is red.
+off|kapalı|The lights are *off*.
+office|ofis|
+officer|memur, subay|The police *officer* helped us.
+ok|tamam, iyi|Is it *OK* to sit here?
+old|eski; yaşlı|This is a very *old* house.
+on|üzerinde, üstünde|The keys are *on* the table.
+once|bir kez|I go to the gym *once* a week.
+one|bir|I have *one* sister.
+only|sadece, yalnızca|I have *only* ten dollars.
+open|açmak; açık|*Open* the window, please.
+opera|opera|
+or|veya, ya da|Do you want tea *or* coffee?
+orange|portakal; turuncu|I'd like a glass of *orange* juice.
+other|diğer, başka|Where is my *other* shoe?
+our|bizim|*Our* house is small.
+ours|bizimki|That red car is *ours*.
+out|dışarı, dışarıda|Let's go *out* tonight.
+outside|dışarıda, dışarı|It's raining *outside*.
+over|üzerinde, üstünden|The plane flew *over* the city.
+owner|sahip|
+page|sayfa|Open your books to *page* ten.
+paint|boyamak; boya|
+painting|resim, tablo|This *painting* is very famous.
+pair|çift|
+palace|saray|
+pants|pantolon|
+paper|kâğıt|I need a piece of *paper*.
+paragraph|paragraf|
+pardon|af, özür|*Pardon*, what did you say?||ünl
+parent|anne ya da baba, ebeveyn|My *parents* are at work.
+park|park|We played football in the *park*.
+partner|partner, eş, ortak|
+party|parti|She invited me to her birthday *party*.
+past|geçmiş; -i geçe|It's ten *past* three.
+peace|barış|
+pen|tükenmez kalem|
+pencil|kurşun kalem|

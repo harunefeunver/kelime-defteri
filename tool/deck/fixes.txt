@@ -1,0 +1,857 @@
+fight|kavga; kavga etmek|The two boys had a *fight* at school.
+tiger||We saw a *tiger* at the zoo.
+truck||The *truck* is carrying apples.
+short||My sister has *short* hair.
+talk||I want to *talk* to you.
+off||Please turn *off* the lights.|adv
+red||She is wearing a *red* dress.
+thank||I want to *thank* you for your help.
+math||Our *math* teacher is very kind.
+king||The *king* lives in a big palace.
+mail||Is there any *mail* for me today?
+table||Your book is on the *table*.
+shirt||I need to wash this *shirt*.
+poor||They were too *poor* to buy a car.
+mine||That blue coat is *mine*.
+heart||My *heart* is beating fast.
+bad||I had a *bad* day yesterday.
+brain||The *brain* controls the body.
+cow||The *cow* gives us milk.
+hat||She is wearing a red *hat*.
+post||The letter came in the *post*.
+time||What *time* is it?
+case|kutu, kılıf; durum
+cry||The baby started to *cry*.
+along|boyunca||prep
+ID|kimlik (belgesi)
+clone||Scientists *cloned* a sheep in 1996.
+robin|kızılgerdan (kuş)
+human||The *human* body needs water.
+pea||I don't like *peas* in my soup.
+seed||We planted the *seeds* in spring.
+unit||Today we are studying *unit* five.
+comic||He reads a *comic* every weekend.
+quick||We had a *quick* lunch.
+quiz||We have a short *quiz* every Friday.
+track||The train left the *track*.
+track|iz; ray; parça (müzik)|We followed the *tracks* of the deer.
+pass|geçmek; giriş kartı|I hope I *pass* the exam.|v/n
+bra||I need to buy a new *bra*.
+far||Is your school *far* from here?
+duck||There is a *duck* on the lake.
+path||Follow the *path* through the woods.
+hate||I *hate* getting up early.
+pile||There is a *pile* of books on my desk.
+lead|önderlik etmek, yol göstermek|She will *lead* the team.|v
+curse||The witch put a *curse* on the prince.
+rate||The unemployment *rate* is falling.
+bend||*Bend* your knees when you lift a box.
+lock||The *lock* on the door is broken.
+pill||Take one *pill* after dinner.
+least||This is the *least* expensive hotel in town.
+wave||A big *wave* hit the boat.
+fresh||I bought some *fresh* bread.
+comb||I need a *comb* for my hair.
+yeah||*Yeah*, I think you're right.
+zone||This is a no-parking *zone*.
+chef||The *chef* cooked a wonderful meal.
+scene||The last *scene* of the film is very sad.
+stair||Be careful on the *stairs*.
+weep||She began to *weep* when she heard the news.
+hey||*Hey*, wait for me!
+oven||The cake is in the *oven*.
+pull||*Pull* the door to open it.
+trade||*Trade* between the two countries is growing.
+level||What *level* is your English?
+male||The *male* bird has bright feathers.|adj/n
+soda||Would you like a glass of *soda*?
+sweat||I always *sweat* when I run.
+web||I found this recipe on the *web*.
+chest||He has a pain in his *chest*.
+labor||The price includes parts and *labor*.
+wet||My shoes are *wet* from the rain.
+fool||I felt like a *fool* when I forgot her name.
+whole||He ate the *whole* cake.
+inch||The screen is fifteen *inches* wide.
+glove||I lost one of my *gloves*.
+shape||The cake is in the *shape* of a heart.
+adult||The ticket costs ten dollars for *adults*.|n/adj
+rock||He sat on a *rock* by the sea.
+chain||He wore a gold *chain* around his neck.
+brake||The *brakes* on my bike don't work.
+belly||The baby has a round *belly*.
+pear||I ate a *pear* after lunch.
+ever||Have you *ever* been to London?
+tip|bahşiş; ipucu; uç|We left the waiter a *tip*.
+bloom||Many flowers *bloom* in spring.
+deep||The lake is very *deep*.|adj
+few||I have a *few* questions.
+oil||Fry the onions in a little *oil*.
+part||The first *part* of the book is boring.
+such||It was *such* a beautiful day.
+lover||She is a *lover* of classical music.
+tape||Use *tape* to close the box.
+used|ikinci el, kullanılmış; alışkın (used to)|He bought a *used* car.
+load||The truck was carrying a heavy *load*.
+meter||The room is four *meters* long.
+skate||I got a new pair of *skates*.
+mount|binmek (at, bisiklet); artmak|He *mounted* his horse and rode away.|v
+slot||Put a coin in the *slot*.
+ape||Gorillas and chimpanzees are *apes*.
+shiny||She bought a pair of *shiny* black shoes.
+stall||We bought fruit from a market *stall*.
+clip||I watched a short video *clip*.
+dot||Put a *dot* over the letter i.
+scope||That is beyond the *scope* of this book.
+idol||The singer is the *idol* of many teenagers.
+vein||You can see the *veins* on his hands.
+spice||Cinnamon is a popular *spice*.
+oral|||adj
+moral|ahlaki; ders (çıkarılan)|Helping them was the *moral* thing to do.|adj/n
+crow||A black *crow* sat on the fence.
+frost||There was *frost* on the grass this morning.
+nail||He hit the *nail* with a hammer.
+scold||His mother *scolded* him for being late.
+sheet||She put clean *sheets* on the bed.
+swell||My ankle began to *swell* after the fall.
+twist||He *twisted* the wire around the stick.
+feast||The villagers prepared a *feast* for the wedding.
+beast||The *beast* came out of the forest.
+chief||What is the *chief* cause of the problem?
+liver||Too much alcohol damages the *liver*.
+dude||Hey *dude*, how are you?
+upper||Her office is on the *upper* floor.
+pork||They don't eat *pork*.
+tile||The bathroom has blue *tiles*.
+wagon||Two horses pulled the *wagon*.
+wing||The bird has a broken *wing*.
+aid||The country needs food and medical *aid*.
+pound||The book costs ten *pounds*.
+soul||She believes the *soul* lives forever.
+messy||Your room is very *messy*.
+bold||It was a *bold* decision.
+dump|boşaltmak, atmak; çöplük
+tale||She told the children a *tale* about a dragon.
+lung||Smoking damages your *lungs*.
+mash||*Mash* the potatoes with some butter.
+stir||*Stir* the soup slowly.
+wrap||She *wrapped* the gift in red paper.
+flow||The *flow* of the river is very fast here.
+giant||A *giant* tree fell across the road.
+leap||The cat *leapt* onto the table.
+shave||He *shaves* every morning.
+yoga||She does *yoga* twice a week.
+bull||The *bull* ran across the field.
+loss||The company reported a big *loss* this year.
+melt||The snow began to *melt*.
+plug||This *plug* doesn't fit the socket.
+stun||The news *stunned* everyone.
+tick||Put a *tick* next to the correct answer.
+blind||The dog helps its *blind* owner.
+fur||The cat has soft white *fur*.
+gain||You will *gain* a lot of experience here.
+taste||This soup *tastes* delicious.
+cruel||It is *cruel* to hurt animals.
+fake||He was carrying a *fake* passport.
+score||The final *score* was two to one.
+straw||She drank the juice through a *straw*.
+wax||The candle is made of *wax*.
+bacon||I had *bacon* and eggs for breakfast.
+chaos||The storm left the city in *chaos*.
+hang||*Hang* your coat behind the door.
+angle||The two lines meet at a right *angle*.
+rage||He shook with *rage*.
+boast||He likes to *boast* about his new car.
+bow||She tied the ribbon in a *bow*.
+virus||The *virus* spreads through the air.
+penny||She found a *penny* on the street.
+horn||The goat has two long *horns*.
+none||*None* of my friends speak French.
+pin||She *pinned* the note to the board.
+bin||Throw the paper in the *bin*.
+flute||She plays the *flute* in the orchestra.
+plain||She wore a *plain* white shirt.
+robot||The *robot* can clean the floor.
+chase||The police caught him after a long *chase*.
+liar||Don't believe him, he is a *liar*.
+elbow||I hit my *elbow* on the door.
+sand||The children are playing in the *sand*.
+ant||An *ant* is carrying a piece of bread.
+fade||The color will *fade* in the sun.
+bleed||My finger started to *bleed*.
+heel||These shoes hurt my *heels*.
+iron||The gate is made of *iron*.
+beak||The bird has a long yellow *beak*.
+doom||They felt a sense of *doom*.
+dowry||Her family could not pay a *dowry*.
+funky||There is a *funky* smell in the fridge.
+lance||The knight carried a *lance*.
+lush||The valley is *lush* and green.
+slash||He *slashed* the rope with a knife.|v
+slash|kesmek, yarmak; çok düşürmek|The store *slashed* its prices.|v
+cuff||He buttoned the *cuffs* of his shirt.
+gaudy||She wore a *gaudy* pink hat.
+fluid||The doctor told me to drink plenty of *fluids*.|n/adj
+lark||We heard a *lark* singing in the field.
+glare||The *glare* of the sun hurt my eyes.
+incur||You will *incur* a fee if you pay late.
+ounce||Add two *ounces* of butter.
+ridge||We walked along the *ridge* of the mountain.
+sage||She added some *sage* to the soup.
+solo|||n/adj
+clam||We ate *clams* at the beach restaurant.
+herb||She grows *herbs* in her kitchen.
+prick||Be careful not to *prick* your finger with the needle.
+unto||Do *unto* others as you would have them do unto you.
+usher||The waiter *ushered* us to our table.
+pave||They *paved* the road last year.
+spur||The rider wore silver *spurs*.
+axis||The earth turns on its *axis*.
+cone||He ate his ice cream from a *cone*.
+limb||The accident left him with a broken *limb*.
+mold||Pour the chocolate into the *mold*.
+thigh||He hurt his *thigh* while running.
+toil||They *toiled* in the fields all day.
+petty||They argued about *petty* things.
+agony||He was in *agony* after the accident.
+curl||The baby has lovely golden *curls*.
+phase||The project is now in its final *phase*.
+cocoa||She drank a cup of hot *cocoa*.
+blade||The *blade* of this knife is very sharp.
+dime||The pencil cost a *dime*.
+dock||The boat is tied to the *dock*.
+gross||This milk smells *gross*.
+paw||The dog hurt its *paw*.
+rusty||Don't touch that *rusty* nail.
+crab||We saw a small *crab* on the beach.
+kneel||He had to *kneel* to tie his son's shoe.
+pearl||She wore a *pearl* necklace.
+theme||The main *theme* of the book is friendship.
+clog||Hair can *clog* the drain.
+stool||He sat on a *stool* at the bar.
+tread||Don't *tread* on the flowers.
+wit||She is famous for her *wit*.
+flesh||The thorn went deep into his *flesh*.
+rag||He cleaned his hands with an old *rag*.
+pulse||The nurse checked my *pulse*.
+fraud||He went to prison for *fraud*.
+jaw||The boxer broke his *jaw*.
+ox||The *ox* pulled the cart.
+icy||Be careful, the road is *icy*.
+glow||We sat in the *glow* of the fire.
+steer||She *steered* the boat into the harbor.
+mercy||The king showed *mercy* to the prisoners.
+peer||Teenagers want to be liked by their *peers*.
+rack||Put your coat on the *rack*.
+rip||Be careful not to *rip* the paper.
+sniff||The dog *sniffed* the bag.
+wink||She gave me a *wink* and smiled.
+zip||The *zip* on my jacket is broken.
+brag||He likes to *brag* about his money.
+knot||Tie a *knot* in the rope.
+patch||She sewed a *patch* on his jeans.
+gear||Change *gear* when you go up the hill.
+pint||He ordered a *pint* of beer.
+plead||She *pleaded* with him to stay.
+spark||A *spark* from the fire burned the carpet.
+toxic||The factory released *toxic* gas.
+pitch||The players ran onto the *pitch*.
+spare|yedek; ayırmak (zaman)|There is a *spare* key under the mat.
+prime||The hotel is in a *prime* location.
+grasp||She has a good *grasp* of the subject.
+cable||The *cable* is too short for this socket.
+grain||The farmer stores *grain* in the barn.
+devil||The *devil* has horns in the picture.
+skip||Don't *skip* breakfast.
+bolt||He closed the door and pulled the *bolt*.
+fame||She won *fame* as a singer.
+snap||The branch *snapped* under his weight.
+solar||The house uses *solar* energy.
+punch||He *punched* the bag as hard as he could.
+spite||She did it out of *spite*.
+wed||They *wed* in a small church.
+clap||The audience began to *clap*.
+blink||The bright light made me *blink*.
+fixed||The shop has *fixed* prices.
+flip||*Flip* the pancake when it turns brown.
+flee||They had to *flee* the country.
+spin||The wheel began to *spin*.
+grip||He lost his *grip* and fell.
+obey||You must *obey* the law.
+dye||She *dyed* her hair black.|v/n
+barn||The farmer keeps his cows in the *barn*.
+stock||The price of the *stock* went up.
+crack||There is a *crack* in the wall.
+chip||The phone has a very fast *chip*.
+bind||They *bound* his hands with a rope.
+chew||*Chew* your food well.
+hook||Hang your coat on the *hook*.
+lick||The dog *licked* my hand.
+cheat||He tried to *cheat* in the exam.
+flame||The *flames* rose high into the sky.
+stink||These old socks *stink*.
+evil||The *evil* witch lived in the forest.
+swing||The children are *swinging* in the park.
+cast||The fisherman *cast* his net into the sea.
+imp||The little *imp* hid my shoes.
+salve||The nurse put some *salve* on the burn.
+suds||The sink was full of *suds*.
+stoke||He *stoked* the fire to keep the room warm.
+prowl||A cat *prowled* around the garden.
+bulky||The box is too *bulky* to carry.
+hence||The roads were icy, *hence* the delay.
+wares||The merchants displayed their *wares*.
+sap||*Sap* ran down the trunk of the tree.
+cloak||The traveler wore a long black *cloak*.
+loom||A storm *loomed* on the horizon.
+churn||The machine *churns* the milk into butter.
+align||*Align* the text to the left.
+slack|gevşek; durgun (iş)|The rope was too *slack*.|adj
+chill||There was a *chill* in the air.|n/v
+numb||My fingers were *numb* with cold.
+angst||The film is about teenage *angst*.
+plume||She wore a hat with a white *plume*.
+gout||My grandfather suffers from *gout*.
+hoist||They *hoisted* the flag.
+ore||Iron *ore* is mined in this region.
+brim||The cup was *brimming* with hot tea.
+hull||The ship's *hull* was badly damaged.
+angel||The *angel* in the painting has white wings.
+spur|mahmuz; dürtü
+power||The storm cut the *power* in our town.
+stain||There is a coffee *stain* on my shirt.
+flask||He filled the *flask* with hot tea.
+turkey||We ate *turkey* at Christmas.
+church||They go to *church* every Sunday.
+weekend||What are you doing this *weekend*?
+everything||*Everything* in this shop is cheap.
+musician||The *musician* plays three instruments.
+restaurant||We had dinner at an Italian *restaurant*.
+camera||I took this photo with my new *camera*.
+worker||The factory has two hundred *workers*.
+really||This cake is *really* good.
+pocket||I have some coins in my *pocket*.
+biscuit||Would you like a *biscuit* with your tea?
+foreigner||Many *foreigners* visit this city.
+olympic|olimpik|She won an *Olympic* medal.
+pilgrim||Thousands of *pilgrims* visit the temple.
+pleasing||The garden has a *pleasing* smell.
+plural||The *plural* of "child" is "children".
+centimeter||The line is ten *centimeters* long.
+tights||She was wearing black *tights*.
+mosque||There is a beautiful *mosque* in the old town.
+receptionist||The *receptionist* gave us our room key.
+latter||He speaks French and German, the *latter* very well.
+beyond||The village is *beyond* those hills.
+wealth||He shared his *wealth* with the poor.
+public||The museum is open to the *public*.
+gender||The form asks for your name, age and *gender*.
+market||We buy fruit at the *market*.
+treasure||The pirates buried the *treasure* on an island.
+branch||A bird is sitting on the *branch*.
+harmful||Smoking is *harmful* to your health.
+spread||She *spread* butter on the bread.
+blonde||She has long *blonde* hair.
+cooler||Put the drinks in the *cooler*.
+success||The party was a great *success*.
+independence||The country won its *independence* in 1950.
+uncertain||I am *uncertain* about my plans.
+chemical||The factory uses dangerous *chemicals*.|n/adj
+expert||She is an *expert* on birds.
+fighter||The *fighter* stepped into the ring.
+cheque||Can I pay by *cheque*?
+robbery||Two men were arrested for the *robbery*.
+danger||The firefighters were in great *danger*.
+ancestor||My *ancestors* came from a small village.
+production||The factory increased its *production*.
+center||There is a fountain in the *center* of the park.
+female||The *female* bird sits on the eggs.
+statue||There is a *statue* in the middle of the square.
+surfing||They went *surfing* in the morning.
+stomach||My *stomach* hurts.
+orphan||The boy became an *orphan* during the war.
+function|işlev; çalışmak|The *function* of the heart is to pump blood.|n/v
+herself||She looked at *herself* in the mirror.
+military||He did his *military* service last year.
+liberty||The people fought for their *liberty*.
+post office||The *post office* is next to the bank.
+couple||A young *couple* lives next door.
+shampoo||I need to buy some *shampoo*.
+silver||She wore a *silver* ring.|adj/n
+highway||There was an accident on the *highway*.
+degree||She has a *degree* in law.
+developed||Japan is a highly *developed* country.
+headphone||He listens to music with *headphones*.
+commitment||He showed great *commitment* to his work.
+spaghetti||We had *spaghetti* for dinner.
+heavily||It rained *heavily* all night.
+plastic||Don't use so many *plastic* bags.
+attack||The dog *attacked* the cat.
+freeze||Water *freezes* at zero degrees.
+fiction||She enjoys reading *fiction*.
+fashion||She works in the *fashion* industry.
+balloon||The child was holding a red *balloon*.
+mushroom||I like *mushrooms* on my pizza.
+wisdom||People respected her for her *wisdom*.
+bargain||These shoes were a real *bargain*.
+fondness||He has a *fondness* for old cars.
+furthest||Pluto is *furthest* from the sun.
+shadowy||We saw a *shadowy* figure in the garden.
+participle||"Broken" is a past *participle*.
+remembrance||We lit a candle in *remembrance* of the soldiers.
+runaway||The police found the *runaway* at the station.
+seaweed||The beach was covered with *seaweed*.
+spiral||The *spiral* stairs lead to the tower.
+syndrome||Doctors know little about this *syndrome*.
+uplifted||We felt *uplifted* by her speech.
+underage||It is illegal to sell alcohol to *underage* people.
+barman||The *barman* gave us two glasses of water.
+genetics||She studies *genetics* at university.
+gymnastics||She does *gymnastics* after school.
+unheard||His cries for help went *unheard*.
+graphics||The game has amazing *graphics*.
+phantom||The story is about a *phantom* ship.
+nucleus||The *nucleus* is at the center of the atom.
+interviewee||The *interviewee* answered every question well.
+infinitive||"To go" is an *infinitive*.
+dialog||The film has very little *dialog*.
+heavenly||The cake tasted *heavenly*.
+capsule||Take one *capsule* with water.
+conservation||The group works for the *conservation* of forests.
+likeness||The *likeness* between the two sisters is amazing.
+furthermore||The room is small and, *furthermore*, it is cold.
+distribution||They organized the *distribution* of food.
+permanently||The shop has closed *permanently*.
+tracksuit||He put on his *tracksuit* and went for a run.
+accessory||Scarves and belts are fashion *accessories*.
+confirmation||You will get an email *confirmation* of your booking.
+genetic||The illness has a *genetic* cause.
+liberate||The army *liberated* the city.
+radiation||The sun gives off *radiation*.
+sophomore||She is a *sophomore* at college.
+uninteresting||The film was long and *uninteresting*.
+goddess||Athena was the *goddess* of wisdom.
+teller||The bank *teller* counted the money.
+essence||Hard work is the *essence* of success.
+peculiar||There is a *peculiar* smell in the kitchen.
+scatter||The farmer *scattered* seeds on the ground.
+sparkle||There was a *sparkle* in her eyes.
+outlaw||The *outlaw* hid in the mountains.
+mentally||She is *mentally* strong.
+gorilla||We saw a *gorilla* at the zoo.
+isolation||The patient was kept in *isolation*.
+inquiry||The police opened an *inquiry* into the accident.
+visual||Teachers often use *visual* aids.
+racial||The law forbids *racial* discrimination.
+continuous||There was a *continuous* noise from the street.
+deadly||This snake has a *deadly* bite.
+innocent||The court decided that he was *innocent*.
+marble||The statue is made of *marble*.
+passive||"The letter was sent" is a *passive* sentence.
+barrel||The wine is stored in a *barrel*.
+illuminate||The moon *illuminated* the garden.
+refusal||His *refusal* to help surprised us.
+paralyze||The accident *paralyzed* his legs.
+prejudice||We must fight *prejudice* in society.
+strain||The *strain* of work made her ill.
+worthy||She is a *worthy* winner.
+forbidden||Smoking is *forbidden* here.
+requirement||A driving licence is a *requirement* for this job.
+league||Our team is at the top of the *league*.
+oneself||It is important to believe in *oneself*.
+courageous||The *courageous* girl saved her brother.
+empire||The Roman *Empire* was very large.
+waterfall||We took photos of the *waterfall*.
+limited||We have only a *limited* amount of time.
+element||Oxygen is a chemical *element*.
+breeding||Spring is the *breeding* season for many birds.
+cucumber||I put some *cucumber* in the salad.
+frying pan||Heat the oil in a *frying pan*.
+fascinate||Dinosaurs *fascinate* many children.
+volunteer||She *volunteers* at the hospital.
+tissue||She took a *tissue* and wiped her nose.
+investigation||The police began an *investigation*.
+sensation||I felt a strange *sensation* in my leg.
+rubber||Can I borrow your *rubber* to fix this mistake?
+fright||The noise gave me a *fright*.
+carriage||The queen arrived in a *carriage*.
+geography||We learn about countries in *geography* class.
+season||Spring is my favourite *season*.
+toothpaste||We need a new tube of *toothpaste*.
+possession||The house is his most valuable *possession*.
+spinach||*Spinach* is rich in iron.
+detective||The *detective* solved the crime.
+engage||The teacher tries to *engage* the whole class.
+cherish||I will always *cherish* these memories.
+reflection||She saw her *reflection* in the water.
+stumble||He *stumbled* on the stairs.
+bubble||The child is blowing soap *bubbles*.
+unpack||I *unpacked* my suitcase at the hotel.
+collar||The *collar* of his shirt was dirty.
+confusion||The new rules caused a lot of *confusion*.
+motivate||A good teacher *motivates* her students.
+regulation||The new *regulation* starts next year.
+atmosphere||The café has a friendly *atmosphere*.
+accompany||Her brother *accompanied* her to the airport.
+spirit||The team has a strong fighting *spirit*.
+economical||This car is very *economical* to drive.
+overwhelm||The amount of work *overwhelmed* him.
+biology||We learn about plants in *biology* class.
+chemistry||We did an experiment in *chemistry* class.
+reality||She could not face *reality*.
+arrest||The police *arrested* the thief.
+religion||People of every *religion* live here.
+turning||Take the next *turning* on the left.
+needle||I need a *needle* and thread.
+bullet||The *bullet* hit the wall.
+observe||They *observed* the birds for hours.
+examination||The doctor gave me a full *examination*.
+percent||Ten *percent* of the students were absent.
+platform||The train leaves from *platform* three.
+universe||There are billions of stars in the *universe*.
+inspire||Her story *inspired* many people.
+discovery||The *discovery* of penicillin changed medicine.
+angle||The two lines meet at a right *angle*.
+shocking||The news was *shocking*.
+mischief||The children are always getting into *mischief*.
+mosquito||A *mosquito* bit me on the arm.
+literature||She studies English *literature*.
+refrain||Please *refrain* from smoking here.
+psychologically||The war affected them *psychologically*.
+bombard||Reporters *bombarded* her with questions.
+criticism||He doesn't accept *criticism* easily.
+convict|hükümlü; suçlu bulmak|The *convict* escaped from prison.|n
+artistry||The *artistry* of the carving is amazing.
+benevolent||The *benevolent* king helped the poor.
+bomber||The *bomber* flew over the city at night.
+carnival||The whole town dances at the *carnival*.
+cascade||Water *cascades* down the rocks.
+cheerfulness||Her *cheerfulness* makes everyone smile.
+classification||The *classification* of plants takes years of study.
+displaced|yerinden edilmiş|The camp shelters *displaced* families.|adj
+elemental||Hunger is an *elemental* human need.
+enduring||Their *enduring* friendship began at school.
+forthcoming||The *forthcoming* election worries many voters.
+gateway||The city is the *gateway* to the mountains.
+governmental||She works for a *governmental* agency.
+humbug||He called the whole idea *humbug*.
+industrialized|sanayileşmiş|*Industrialized* countries use more energy.|adj
+indulgent||Her *indulgent* parents buy her everything.
+infringement||Copying the book is an *infringement* of copyright.
+mausoleum||The king lies buried in a marble *mausoleum*.
+nobleman||The *nobleman* lived in a large castle.
+nought||The number ten has one *nought*.
+outpatient||He visits the hospital as an *outpatient*.
+paratrooper||The *paratroopers* jumped from the plane.
+patron||The artist's rich *patron* paid for the work.
+pawnshop||He took his watch to a *pawnshop* to get some money.
+projection||The latest sales *projection* looks good.
+refinery||The oil *refinery* employs five hundred people.
+selfless||Her *selfless* work saved many lives.
+soliloquy||The actor gave a moving *soliloquy*.
+speeder||Police stopped three *speeders* this morning.
+trusty||He never travels without his *trusty* old map.
+undergraduate||She is an *undergraduate* student of law.
+versus||Tonight's match is Turkey *versus* Spain.
+aboriginal||We learned about *aboriginal* art at the museum.
+artery||*Arteries* carry blood away from the heart.
+bidding||The *bidding* for the painting started at a thousand dollars.
+bombing||The *bombing* destroyed the bridge.
+cannonball||We saw an old *cannonball* at the castle.
+correspondent||She works as a foreign *correspondent* for a newspaper.
+cowardly||Running away was a *cowardly* act.
+equity||The school promotes *equity* in education.
+exclaim||"What a beautiful view!" she *exclaimed*.
+functional||The new kitchen is simple but *functional*.
+giveaway||The shop is holding a *giveaway* of free books.
+handicap||Lack of experience was a serious *handicap*.
+immoral||Most people think that lying is *immoral*.
+indignity||He suffered the *indignity* of being searched in public.
+inflammatory||His *inflammatory* speech made the crowd angry.
+leisurely||We took a *leisurely* walk along the beach.|adj
+lengthy||After a *lengthy* discussion, they reached an agreement.
+northward||The ship sailed *northward*.
+repress||He tried to *repress* his anger during the meeting.
+righteousness||The story teaches honesty and *righteousness*.
+signify||A red light *signifies* danger.
+unattractive||The building is old and *unattractive*.
+unjustly||He was *unjustly* accused of stealing.
+waistcoat||He wore a grey *waistcoat* under his jacket.
+bikini||She bought a new *bikini* for the holiday.
+captive||The soldiers freed the *captives*.
+compulsory||School is *compulsory* for all children.
+cornerstone||Trust is the *cornerstone* of friendship.
+jealously||He looked *jealously* at his brother's new bike.
+lifeless||The garden looked *lifeless* in winter.
+probable||Rain is *probable* this afternoon.
+rebellious||The *rebellious* teenager ignored every rule.
+repression||The people suffered under years of *repression*.
+stylist||My *stylist* cut my hair very short.
+engulf||Flames *engulfed* the building in minutes.
+formidable||She is a *formidable* opponent.
+ghetto||He grew up in a poor *ghetto*.
+honorable||He did the *honorable* thing and apologized.
+keeper||The zoo *keeper* feeds the lions at noon.
+miniature||She collects *miniature* cars.|n/adj
+presidency||She won the *presidency* by a small margin.
+absentee||The teacher wrote down the names of the *absentees*.
+cherished||The ring is her most *cherished* possession.
+blindness||The disease can cause *blindness*.
+desperation||In *desperation*, he called the police.
+handout||The teacher gave each student a *handout*.
+complexion||She has a fair *complexion*.
+considerably||The weather is *considerably* warmer today.
+shipwreck||The divers found an old *shipwreck*.
+universal||Music is a *universal* language.
+verbal||They made a *verbal* agreement.
+animated|hareketli, canlı|
+ideology||The two parties have very different *ideologies*.
+previously||She *previously* worked as a nurse.
+skillful||He is a *skillful* carpenter.
+commission||The *commission* published its report.
+compile||They *compiled* a list of useful words.|v
+concession||Both sides made *concessions* to reach a deal.
+diarrhea||Dirty water can cause *diarrhea*.
+federal||The *federal* government passed a new law.
+ointment||Put some *ointment* on the burn.
+pastor||The *pastor* spoke to the families after the service.
+silverware||She put the *silverware* on the table.
+spectacle||The fireworks were a wonderful *spectacle*.
+utility||She questioned the *utility* of the plan.
+workman||The *workmen* repaired the roof.
+appropriately||Please dress *appropriately* for the interview.
+conductor||The *conductor* raised his hands and the orchestra began.
+division||The company's sales *division* is growing.
+exhaust||The *exhaust* from the car smelled terrible.
+politically||The decision was *politically* difficult.
+breakup||She was very sad after the *breakup*.
+deficit||The government wants to reduce the budget *deficit*.
+exclusively||This offer is *exclusively* for members.
+instruct||She *instructed* the class to open their books.
+scheme||The city started a new recycling *scheme*.
+testimony||The jury listened to her *testimony*.
+worthless||The old coins turned out to be *worthless*.
+enterprise||They run a small family *enterprise*.
+gangster||The film is about a famous *gangster*.
+luxurious||They stayed in a *luxurious* hotel.
+physician||The *physician* examined the patient.
+quotation||She began her speech with a *quotation* from a poem.
+regulate||This device *regulates* the temperature of the room.
+ritual||Morning coffee is a daily *ritual* for him.
+trolley||She pushed her shopping *trolley* through the store.
+assault||He was arrested for *assault*.
+executive||She is an *executive* at a large company.
+walker|yürüyüşçü; yürüteç|The path is popular with *walkers*.
+database||The library keeps its records in a *database*.
+educated||She is an intelligent and *educated* woman.
+suspend||The school *suspended* him for a week.
+addict||The clinic helps drug *addicts*.
+browser||Open the page in your web *browser*.
+inherit||She *inherited* a house from her aunt.
+shield||The knight carried a sword and a *shield*.
+literal||The *literal* meaning of the phrase is different.
+radiate||The fire *radiated* heat.
+stitch||The cut needed five *stitches*.
+elegant||She looked *elegant* in her black dress.
+abruptly||The car stopped *abruptly*.
+multiply||If you *multiply* two by three, you get six.
+authorize||The manager *authorized* the payment.
+obsession||Football is an *obsession* for him.
+pickle||Would you like a *pickle* with your sandwich?
+worship||The temple is a place of *worship*.
+scramble||They *scrambled* up the hill.
+penetrate||The rain *penetrated* his coat.
+expected|beklenen|The train arrived later than *expected*.|adj
+infect||One sick child can *infect* the whole class.
+polish||She put some red nail *polish* on.
+secondary||Cost is a *secondary* issue.
+tickle||She *tickled* the baby's feet.
+motion||The *motion* of the boat made her sick.
+passionate||She is *passionate* about music.
+portion||The restaurant serves large *portions*.
+assumption||Your *assumption* turned out to be wrong.
+dismiss||The company *dismissed* ten workers.
+indulge||He *indulged* himself with a big piece of cake.
+stroke||She *stroked* the cat gently.
+virtue||Patience is a *virtue*.
+evolve||Birds *evolved* from dinosaurs.
+mature||She is very *mature* for her age.
+growing||There is a *growing* demand for electric cars.
+gambling||He lost all his money through *gambling*.
+scandal||The *scandal* ended the politician's career.
+resistance||The plan met strong *resistance*.
+underwear||He packed clean *underwear* for the trip.
+genius||Einstein was a *genius*.
+laptop||I left my *laptop* at the office.
+tattoo||He has a small *tattoo* on his arm.
+saving|tasarruf, birikim|She spent her *savings* on a new car.|n
+considering|göz önüne alındığında|*Considering* his age, he runs very fast.|prep
+disguise||He wore a hat and glasses as a *disguise*.
+embrace||He held her in a warm *embrace*.
+particular||Is there a *particular* book you want?
+rudimentary||He has only a *rudimentary* knowledge of French.
+demise||The scandal led to the *demise* of the company.
+desertion||The soldier was punished for *desertion*.
+rendering||The artist made a *rendering* of the new building.
+socialization||School plays a big role in the *socialization* of children.
+physicality||The dancer is known for the *physicality* of her style.
+disdain|küçümseme; küçümsemek|She looked at him with *disdain*.|n/v
+bearded||A *bearded* man opened the door.
+dispensary||The nurse got the medicine from the *dispensary*.
+stiffen||The cold made his fingers *stiffen*.
+conditional||The job offer is *conditional* on a health check.
+conjure||The smell *conjured* up memories of her childhood.
+devotee||The café is popular with *devotees* of jazz.
+telltale||There were *telltale* signs of a fight.|adj
+succulent||The meat was tender and *succulent*.
+compulsion||He felt a *compulsion* to check the door again.
+cleanly||The knife cut *cleanly* through the bread.
+ferociously||The dog barked *ferociously*.
+notwithstanding||*Notwithstanding* the rain, the match went on.
+recognizable||The building is easily *recognizable*.
+waterfront||We had dinner at a restaurant on the *waterfront*.
+impoverished|yoksullaşmış|The charity helps *impoverished* families.|adj
+somber||The room was dark and *somber*.
+plaque||Brushing your teeth removes *plaque*.
+fixture||The bath and other *fixtures* are new.
+forensic||The police sent the evidence to a *forensic* laboratory.
+detestable||Cruelty to animals is *detestable*.
+deceit||He won their trust through lies and *deceit*.
+fusion||The dish is a *fusion* of Turkish and Italian cooking.
+negligent||The court said that the driver was *negligent*.
+degradation||The report describes the *degradation* of the soil.
+fiddler||The *fiddler* played while everyone danced.
+organizational||She has excellent *organizational* skills.
+constraint||We have to work within tight budget *constraints*.
+speculative||His theory is purely *speculative*.
+persecution||They left their country to escape *persecution*.
+abstraction||Numbers are *abstractions*.
+estimation||In my *estimation*, the work will take a month.
+domination||The film is about a plan for world *domination*.
+justly||She is *justly* proud of her success.
+naivety||His *naivety* made him easy to trick.
+enviable||She is in the *enviable* position of loving her job.
+wayside||They stopped at a small inn by the *wayside*.
+domesticate||Humans *domesticated* dogs thousands of years ago.
+render||The shock *rendered* him speechless.
+manicure||She gets a *manicure* every month.
+convoluted||The plot of the film is too *convoluted*.
+ordinarily||I *ordinarily* get up at seven.
+brainwash||The cult *brainwashed* its members.
+lavatory||The *lavatory* is at the end of the corridor.
+inclusion||The school supports the *inclusion* of all students.
+interject||"That's not true," he *interjected*.
+shambles||After the party, the house was a *shambles*.
+suitor||The princess rejected every *suitor*.
+muscular||The swimmer has *muscular* arms.
+transit||The goods were damaged in *transit*.
+exterior||The *exterior* of the house needs painting.
+pathos||The last scene of the play is full of *pathos*.
+resonate||Her words *resonated* with the audience.
+anchored|demirlemiş|The ship is *anchored* in the bay.|adj
+engrossed|dalmış, kendini kaptırmış|She was *engrossed* in her book.|adj
+transfixed|donakalmış, büyülenmiş|She stared at the painting, *transfixed*.|adj
+exhilarated|coşmuş, çok heyecanlı|He felt *exhilarated* after the ride.|adj
+appalled|dehşete düşmüş|We were *appalled* by the news.|adj
+unsettled|huzursuz; kararsız|The weather has been *unsettled* this week.|adj
+unnerved|huzuru kaçmış|He felt *unnerved* by the silence.|adj
+unnerve||The silence *unnerved* him.
+fascinated|büyülenmiş|
+disillusioned|hayal kırıklığına uğramış|Many voters feel *disillusioned*.|adj
+preoccupied|zihni meşgul|He seemed *preoccupied* with his work.|adj
+automated|otomatik, otomatikleştirilmiş|The factory uses an *automated* system.|adj
+tantalizing|iştah kabartan, cezbedici|A *tantalizing* smell came from the kitchen.|adj
+hospitalized|hastaneye yatırılmış|He was *hospitalized* for a week.|adj
+obsessed|takıntılı, kafayı takmış|He is *obsessed* with football.|adj
+fellow||She gets on well with her *fellow* students.
+inexplicable||The plane disappeared for some *inexplicable* reason.
+adversary||He defeated his old *adversary* in the final.
+confinement||The prisoner spent a month in solitary *confinement*.
+forfeit||The team *forfeited* the game because they arrived late.
+vegetation||The island has thick *vegetation*.
+discourse||The book is about political *discourse*.
+fanatic||He is a football *fanatic*.
+fiddle||He plays the *fiddle* in a folk band.
+elevate||Try to *elevate* your injured leg.
+psychiatric||She works in a *psychiatric* hospital.
+dominant||Red is the *dominant* color in the painting.
+degrade||Pollution *degrades* the soil.
+agreeable||We spent an *agreeable* evening together.
+intellect||She is a woman of great *intellect*.
+nocturnal||Owls are *nocturnal* animals.
+astray||The letter went *astray* in the post.
+oblige||The law *obliges* drivers to wear a seat belt.
+carrier||The airline is the country's largest *carrier*.
+fossil||They found the *fossil* of a dinosaur.
+sacrifice||Parents often make *sacrifices* for their children.
+psychiatrist||The *psychiatrist* helped her with her anxiety.
+hypocrite||He is a *hypocrite* who never does what he says.
+abound||Fish *abound* in this lake.
+embark||They *embarked* on a long journey.
+wicked||The *wicked* witch lived in the forest.
+apt to||He's *apt to* forget things.
+locomotion||Walking is the simplest form of *locomotion*.
+unequivocally||She stated *unequivocally* that she was innocent.
+centralized||The company has a *centralized* system.
+posturing||Voters are tired of political *posturing*.
+irrelevancy||Let's not waste time on *irrelevancies*.
+preeminent||She is the *preeminent* expert in her field.
+preoccupation||Money is his main *preoccupation*.
+anarchic||The film has an *anarchic* sense of humor.
+tactical||The coach made a *tactical* change at half-time.
+seismic||Scientists recorded *seismic* activity near the volcano.
+prissy||She is too *prissy* to sit on the grass.
+maverick||He is a *maverick* who ignores the rules.
+consternation||The news caused *consternation* among the staff.
+parochial||His views are narrow and *parochial*.
+confection||The shop sells chocolates and other *confections*.
+inexorably||The water rose *inexorably*.
+apostle||Paul is one of the best known *apostles*.
+prostrate|yüzükoyun yatan; yere kapanmak|He lay *prostrate* on the floor.|adj/v
+affectation||His accent is just an *affectation*.
+materialism||She criticized the *materialism* of modern life.
+spontaneity||I love the *spontaneity* of children.
+exalted|yüce, yüksek|He holds an *exalted* position in the company.|adj
+nonchalantly||He *nonchalantly* walked past the guards.
+exorcist||The film is about an *exorcist*.
+consign||She *consigned* the old letters to the fire.
+etching||The museum has a collection of old *etchings*.
+mystique||There is a certain *mystique* about the old castle.
+reverberate||The sound *reverberated* through the hall.
+headmistress||The *headmistress* welcomed the new students.
+constrained||We felt *constrained* by the strict rules.
+imposition||The *imposition* of a new tax angered people.
+repose||The statue shows a lion in *repose*.
+pressurize||They *pressurized* him into signing the contract.
+precocious||The *precocious* child could read at three.
+deviant||The study looked at *deviant* behavior.
+intrinsic||Gold has *intrinsic* value.
+instantaneous||The effect of the medicine was almost *instantaneous*.
+callous||His *callous* remark hurt her deeply.
+methodology||The report explains the *methodology* of the study.
+idiosyncratic||He has an *idiosyncratic* way of writing.
+perverse||He takes a *perverse* pleasure in arguing.
+fallacy||It is a *fallacy* that all cats hate water.
+aghast||She was *aghast* at the price.
+brandish||The knight *brandished* his sword.
+encompass||The course *encompasses* a wide range of topics.
+apprehend||The police *apprehended* the thief.
+posterity||The photos were kept for *posterity*.
+meager||He lives on a *meager* salary.
+hindsight||In *hindsight*, it was a bad idea.
+rebound||He caught the ball on the *rebound*.
+procedural||The court found a *procedural* error.
+mercenary||The king paid *mercenaries* to fight for him.
+rhetoric||The speech was full of empty *rhetoric*.
+maggot||There were *maggots* in the old meat.
+superfluous||The last paragraph is *superfluous*.
+malicious||She spread a *malicious* rumor.
+adhere||All members must *adhere* to the rules.
+prolong||They decided to *prolong* their stay.
+classy||They had dinner at a *classy* restaurant.
+infernal||Turn off that *infernal* noise!
+glamorous||She wore a *glamorous* dress.
+symptomatic||Only *symptomatic* patients were tested.
+fabrication||The whole story was a *fabrication*.
+commemorate||The statue *commemorates* the end of the war.
+resuscitate||The doctors tried to *resuscitate* the patient.

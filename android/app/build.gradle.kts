@@ -1,18 +1,16 @@
 import java.util.Properties
 
+val keyFile = rootProject.file("key.properties")
+val keys = Properties().apply { if (keyFile.exists()) keyFile.inputStream().use { load(it) } }
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-val keyProps = Properties().apply {
-    val f = rootProject.file("key.properties")
-    if (f.exists()) f.inputStream().use { load(it) }
-}
-
 android {
-    namespace = "com.harun.kelime"
+    namespace = "com.aralikapp.aralik"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -37,20 +35,21 @@ android {
     }
 
     signingConfigs {
-        create("release") {
-            if (keyProps.containsKey("storeFile")) {
-                storeFile = rootProject.file(keyProps.getProperty("storeFile"))
-                storePassword = keyProps.getProperty("storePassword")
-                keyAlias = keyProps.getProperty("keyAlias")
-                keyPassword = keyProps.getProperty("keyPassword")
+        if (keyFile.exists()) {
+            create("release") {
+                keyAlias = keys.getProperty("keyAlias")
+                keyPassword = keys.getProperty("keyPassword")
+                storeFile = file(keys.getProperty("storeFile"))
+                storePassword = keys.getProperty("storePassword")
             }
         }
     }
 
     buildTypes {
         release {
-            // Aynı anahtarla imzalanmayan güncelleme eski sürümün üstüne kurulamaz.
-            signingConfig = signingConfigs.getByName(if (keyProps.containsKey("storeFile")) "release" else "debug")
+            // key.properties yoksa yalnızca yerel deneme için debug anahtarı kullanılır;
+            // mağaza bu imzayı kabul etmez.
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
     }
 }
@@ -61,10 +60,10 @@ kotlin {
     }
 }
 
-flutter {
-    source = "../.."
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
 
-dependencies {
-    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
+flutter {
+    source = "../.."
 }

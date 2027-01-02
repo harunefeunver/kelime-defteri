@@ -1,0 +1,62 @@
+answer|n/v|ˈɑːnsə|cevap; cevaplamak|Nobody knew the *answer* to her question.
+arrive|v|əˈraɪv|varmak, ulaşmak|The train *arrives* at nine o'clock.
+ask|v|ɑːsk|sormak; istemek|Can I *ask* you something?
+become|v|bɪˈkʌm|olmak, haline gelmek|She wants to *become* a doctor.
+before|prep/conj|bɪˈfɔː|önce|Wash your hands *before* dinner.
+begin|v|bɪˈɡɪn|başlamak|The lesson *begins* in ten minutes.
+believe|v|bɪˈliːv|inanmak|I don't *believe* that story.
+between|prep|bɪˈtwiːn|arasında|The bank is *between* the café and the school.
+borrow|v|ˈbɒrəʊ|ödünç almak|Can I *borrow* your pen for a minute?
+bring|v|brɪŋ|getirmek|Please *bring* your book tomorrow.
+build|v|bɪld|inşa etmek, yapmak|They are *building* a new bridge.
+busy|adj|ˈbɪzi|meşgul; yoğun|I'm too *busy* to talk right now.
+buy|v|baɪ|satın almak|We need to *buy* some bread.
+carry|v|ˈkæri|taşımak|He *carried* the heavy bag upstairs.
+change|v/n|tʃeɪndʒ|değiştirmek; değişiklik|I want to *change* my shirt.
+cheap|adj|tʃiːp|ucuz|This restaurant is good and *cheap*.
+choose|v|tʃuːz|seçmek|You can *choose* any colour you like.
+clean|adj/v|kliːn|temiz; temizlemek|The kitchen is *clean* now.
+close|v|kləʊz|kapatmak|Could you *close* the window, please?
+cook|v|kʊk|yemek pişirmek|My father *cooks* dinner on Sundays.
+different|adj|ˈdɪfrənt|farklı|Our opinions are very *different*.
+difficult|adj|ˈdɪfɪkəlt|zor|The second exam was more *difficult*.
+early|adj/adv|ˈɜːli|erken|I get up *early* in summer.
+easy|adj|ˈiːzi|kolay|This recipe is quick and *easy*.
+enough|det/adv|ɪˈnʌf|yeterli, yeterince|We don't have *enough* chairs.
+every|det|ˈevri|her|She runs *every* morning.
+fast|adj/adv|fɑːst|hızlı|He speaks too *fast* for me.
+feel|v|fiːl|hissetmek|I *feel* tired today.
+find|v|faɪnd|bulmak|I can't *find* my keys.
+finish|v|ˈfɪnɪʃ|bitirmek|What time do you *finish* work?
+forget|v|fəˈɡet|unutmak|Don't *forget* to call your mother.
+give|v|ɡɪv|vermek|Can you *give* me his number?
+happen|v|ˈhæpən|olmak, meydana gelmek|What *happened* to your arm?
+healthy|adj|ˈhelθi|sağlıklı|She eats *healthy* food.
+help|v/n|help|yardım etmek; yardım|Could you *help* me with this box?
+hungry|adj|ˈhʌŋɡri|aç|The children are always *hungry* after school.
+important|adj|ɪmˈpɔːtnt|önemli|Sleep is *important* for your health.
+know|v|nəʊ|bilmek; tanımak|Do you *know* where she lives?
+late|adj/adv|leɪt|geç|Sorry I'm *late*, the bus didn't come.
+learn|v|lɜːn|öğrenmek|I'm *learning* to drive.
+leave|v|liːv|ayrılmak; bırakmak|We have to *leave* at six.
+listen|v|ˈlɪsn|dinlemek|I *listen* to podcasts on the bus.
+live|v|lɪv|yaşamak, oturmak|They *live* near the sea.
+lose|v|luːz|kaybetmek|I always *lose* my umbrella.
+meet|v|miːt|buluşmak; tanışmak|Let's *meet* in front of the cinema.
+need|v/n|niːd|ihtiyacı olmak; gerek|You *need* a ticket to get in.
+often|adv|ˈɒfn|sık sık|How *often* do you go swimming?
+pay|v|peɪ|ödemek|Can I *pay* by card?
+quiet|adj|ˈkwaɪət|sessiz, sakin|The streets are *quiet* at night.
+remember|v|rɪˈmembə|hatırlamak|I can't *remember* his name.
+send|v|send|göndermek|I'll *send* you the photos tonight.
+show|v|ʃəʊ|göstermek|*Show* me your new phone.
+sometimes|adv|ˈsʌmtaɪmz|bazen|I *sometimes* work at home.
+speak|v|spiːk|konuşmak|She *speaks* three languages.
+spend|v|spend|harcamak; (zaman) geçirmek|He *spends* a lot of money on clothes.
+start|v/n|stɑːt|başlamak; başlangıç|The film *starts* at eight.
+tell|v|tel|söylemek, anlatmak|*Tell* me about your holiday.
+together|adv|təˈɡeðə|birlikte|We had lunch *together*.
+understand|v|ˌʌndəˈstænd|anlamak|I don't *understand* this word.
+wait|v|weɪt|beklemek|*Wait* for me outside.
+weather|n|ˈweðə|hava (durumu)|The *weather* is lovely today.
+wrong|adj|rɒŋ|yanlış|You have the *wrong* number.

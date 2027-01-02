@@ -1,0 +1,974 @@
+answer|n/v|ˈɑːnsə|cevap; cevaplamak|Nobody knew the *answer* to her question.
+arrive|v|əˈraɪv|varmak, ulaşmak|The train *arrives* at nine o'clock.
+ask|v|ɑːsk|sormak; istemek|Can I *ask* you something?
+become|v|bɪˈkʌm|olmak, haline gelmek|She wants to *become* a doctor.
+before|prep/conj|bɪˈfɔː|önce|Wash your hands *before* dinner.
+begin|v|bɪˈɡɪn|başlamak|The lesson *begins* in ten minutes.
+believe|v|bɪˈliːv|inanmak|I don't *believe* that story.
+between|prep|bɪˈtwiːn|arasında|The bank is *between* the café and the school.
+borrow|v|ˈbɒrəʊ|ödünç almak|Can I *borrow* your pen for a minute?
+bring|v|brɪŋ|getirmek|Please *bring* your book tomorrow.
+build|v|bɪld|inşa etmek, yapmak|They are *building* a new bridge.
+busy|adj|ˈbɪzi|meşgul; yoğun|I'm too *busy* to talk right now.
+buy|v|baɪ|satın almak|We need to *buy* some bread.
+carry|v|ˈkæri|taşımak|He *carried* the heavy bag upstairs.
+change|v/n|tʃeɪndʒ|değiştirmek; değişiklik|I want to *change* my shirt.
+cheap|adj|tʃiːp|ucuz|This restaurant is good and *cheap*.
+choose|v|tʃuːz|seçmek|You can *choose* any colour you like.
+clean|adj/v|kliːn|temiz; temizlemek|The kitchen is *clean* now.
+close|v|kləʊz|kapatmak|Could you *close* the window, please?
+cook|v|kʊk|yemek pişirmek|My father *cooks* dinner on Sundays.
+different|adj|ˈdɪfrənt|farklı|Our opinions are very *different*.
+difficult|adj|ˈdɪfɪkəlt|zor|The second exam was more *difficult*.
+early|adj/adv|ˈɜːli|erken|I get up *early* in summer.
+easy|adj|ˈiːzi|kolay|This recipe is quick and *easy*.
+enough|det/adv|ɪˈnʌf|yeterli, yeterince|We don't have *enough* chairs.
+every|det|ˈevri|her|She runs *every* morning.
+fast|adj/adv|fɑːst|hızlı|He speaks too *fast* for me.
+feel|v|fiːl|hissetmek|I *feel* tired today.
+find|v|faɪnd|bulmak|I can't *find* my keys.
+finish|v|ˈfɪnɪʃ|bitirmek|What time do you *finish* work?
+forget|v|fəˈɡet|unutmak|Don't *forget* to call your mother.
+give|v|ɡɪv|vermek|Can you *give* me his number?
+happen|v|ˈhæpən|olmak, meydana gelmek|What *happened* to your arm?
+healthy|adj|ˈhelθi|sağlıklı|She eats *healthy* food.
+help|v/n|help|yardım etmek; yardım|Could you *help* me with this box?
+hungry|adj|ˈhʌŋɡri|aç|The children are always *hungry* after school.
+important|adj|ɪmˈpɔːtnt|önemli|Sleep is *important* for your health.
+know|v|nəʊ|bilmek; tanımak|Do you *know* where she lives?
+late|adj/adv|leɪt|geç|Sorry I'm *late*, the bus didn't come.
+learn|v|lɜːn|öğrenmek|I'm *learning* to drive.
+leave|v|liːv|ayrılmak; bırakmak|We have to *leave* at six.
+listen|v|ˈlɪsn|dinlemek|I *listen* to podcasts on the bus.
+live|v|lɪv|yaşamak, oturmak|They *live* near the sea.
+lose|v|luːz|kaybetmek|I always *lose* my umbrella.
+meet|v|miːt|buluşmak; tanışmak|Let's *meet* in front of the cinema.
+need|v/n|niːd|ihtiyacı olmak; gerek|You *need* a ticket to get in.
+often|adv|ˈɒfn|sık sık|How *often* do you go swimming?
+pay|v|peɪ|ödemek|Can I *pay* by card?
+quiet|adj|ˈkwaɪət|sessiz, sakin|The streets are *quiet* at night.
+remember|v|rɪˈmembə|hatırlamak|I can't *remember* his name.
+send|v|send|göndermek|I'll *send* you the photos tonight.
+show|v|ʃəʊ|göstermek|*Show* me your new phone.
+sometimes|adv|ˈsʌmtaɪmz|bazen|I *sometimes* work at home.
+speak|v|spiːk|konuşmak|She *speaks* three languages.
+spend|v|spend|harcamak; (zaman) geçirmek|He *spends* a lot of money on clothes.
+start|v/n|stɑːt|başlamak; başlangıç|The film *starts* at eight.
+tell|v|tel|söylemek, anlatmak|*Tell* me about your holiday.
+together|adv|təˈɡeðə|birlikte|We had lunch *together*.
+understand|v|ˌʌndəˈstænd|anlamak|I don't *understand* this word.
+wait|v|weɪt|beklemek|*Wait* for me outside.
+weather|n|ˈweðə|hava (durumu)|The *weather* is lovely today.
+wrong|adj|rɒŋ|yanlış|You have the *wrong* number.
+April|n|ˈeɪprəl|nisan|My birthday is in *April*.
+good afternoon|ünl|ɡʊd ˌæftɚˈnuːn|iyi günler, tünaydın|Good morning, *good afternoon*, good evening, good night.
+October|n|ɑːkˈtoʊbɚ|ekim|School starts in *October*.
+Sunday|n|ˈsʌnˌdeɪ|pazar|We visit my grandmother on *Sunday*.
+interviewer|n|ˈɪntɚˌvjuːɚ|görüşmeci, mülakatı yapan|The *interviewer* introduces the topic of the interview.
+smith|n|smɪθ|demirci|This town needs a *smith*.
+turkey|n|ˈtɝːki|hindi|We ate *turkey* at Christmas.
+TV|n|tiːˈviː|televizyon|I don't like to watch *tv*.
+church|n|tʃɝːtʃ|kilise|They go to *church* every Sunday.
+nationality|n|ˌnæʃəˈnæləti|uyruk, milliyet|Can you tell me your *nationality*?
+Thursday|n|ˈθɝːzˌdeɪ|perşembe|See you on *Thursday*.
+snowy|adj|ˈsnoʊi|karlı|It was a cold, *snowy* day.
+bye|ünl|baɪ|hoşça kal|*Bye*, see you tomorrow!
+nineteen|num|naɪnˈtiːn|on dokuz|He's *nineteen* years old.
+underline|v|ˈʌndɚˌlaɪn|altını çizmek|We should *underline* every important word.
+coke|n|koʊk|kola|I'd like a *coke*, please.
+fat|adj|fæt|şişman; yağlı|Our cat is too *fat*.
+fourteen|num|fɔːrˈtiːn|on dört|The course will last *fourteen* days.
+mommy|n|ˈmɑːmi|anneciğim, anne|I gave it to my *mommy*.
+Monday|n|ˈmʌndi|pazartesi|I start work on *Monday*.
+bathroom|n|ˈbæˌθruːm|banyo, tuvalet|Mother made me clean the *bathroom*.
+dancing|n|ˈdænsɪŋ|dans, dans etme|I love music and *dancing*.
+flag|n|flæɡ|bayrak|I'm going to buy a *flag*.
+garbage|n|ˈɡɑːrbɪdʒ|çöp|I can't find any *garbage* bags.
+half|n|hæf|yarım, yarısı|I gave my *half* to them.
+idea|n|aɪˈdiːə|fikir|I don't like that *idea* much.
+its|det/pron|ɪts|onun (cansız, hayvan)|The dog is eating *its* food.
+ninety|num|ˈnaɪnti|doksan|We're back in *ninety* seconds.
+open|adj/v|ˈoʊpən|açmak; açık|*Open* the window, please.
+pants|n|pænts|pantolon|I can not find my *pants*.
+seventeen|num|ˌsevənˈtiːn|on yedi|He left high school at *seventeen*.
+soup|n|suːp|çorba|Will you warm up the *soup*?
+than|conj/prep|ðæn|-den, -dan (karşılaştırma)|She is taller *than* me.
+ticket|n|ˈtɪkət|bilet|Where can I buy a *ticket*?
+vase|n|veɪs|vazo|Hold the *vase* in both hands.
+weekend|n|ˈwiːˌkend|hafta sonu|What are you doing this *weekend*?
+would|v|wʊd|-erdi, ister (kibar istek)|*Would* you like some tea?
+an|det|æn|bir (ünlü sesten önce)|I ran into *an* old friend.
+aunt|n|ænt|teyze, hala|My *aunt* brought me some flowers.
+bookstore|n|ˈbʊkˌstɔːr|kitapçı|He dropped in at a *bookstore*.
+dad|n|dæd|baba|Ask your *dad* to help you.
+everything|pron|ˈevriˌθɪŋ|her şey|*Everything* in this shop is cheap.
+five|num|faɪv|beş|I have *five* cousins.
+friend|n|frend|arkadaş|She is my best *friend*.
+grandmother|n|ˈɡrændˌmʌðɚ|büyükanne|I love my *grandmother* very much.
+guest|n|ɡest|misafir, konuk|You're our *guest* for the week.
+let|v|let|izin vermek|My parents *let* me stay up late.
+lion|n|ˈlaɪən|aslan|There's a *lion* right behind you.
+meal|n|miːl|öğün, yemek|Take this medicine after each *meal*.
+orange|adj/n|ˈɔːrəndʒ|portakal; turuncu|I'd like a glass of *orange* juice.
+practice|n/v|ˈpræktəs|pratik; alıştırma yapmak|You need more *practice*.
+program|n|ˈproʊˌɡræm|program|The *program* starts at nine o'clock.
+set|v|set|kurmak, ayarlamak|I *set* the alarm for six.
+six|num|sɪks|altı|The play ran for *six* months.
+son|n|sʌn|oğul, erkek evlat|My *son* can read a clock.
+sweet|adj|swiːt|tatlı|This apple is very *sweet*.
+team|n|tiːm|takım, ekip|A good coach trains this *team*.
+time|n|taɪm|zaman; saat|What *time* is it?
+tooth|n|tuːθ|diş|He broke his *tooth* last week.
+tower|n|ˈtaʊɚ|kule|I see a *tower* over there.
+travel|v|ˈtrævəl|seyahat etmek|I want to *travel* with you.
+ugly|adj|ˈʌɡli|çirkin|It's an *ugly* building.
+check|v|tʃek|kontrol etmek|Please *check* your answers.
+closed|adj|kloʊzd|kapalı|The shop seems *closed* today.
+draw|v|drɔː|çizmek|She likes to *draw* animals.
+dress|n|dres|elbise|She is wearing a red *dress*.
+elementary|adj|ˌeləˈmentri|ilk, temel|I miss my *elementary* school teachers.
+false|adj|fɔːls|yanlış, sahte|Is this sentence true or *false*?
+fight|n|faɪt|kavga; kavga etmek|The two boys had a *fight* at school.
+glasses|n|ˈɡlæsəz|gözlük|She put her *glasses* back on.
+good|adj|ɡʊd|iyi|This is a *good* book.
+grandma|n|ˈɡrændmɑː|büyükanne, nine|My *grandma* loved me a lot.
+house|n|haʊs|ev|There wasn't anybody in the *house*.
+interview|n|ˈɪntɚˌvjuː|görüşme, mülakat|Call and ask for an *interview*.
+knee|n|niː|diz|I hurt my *knee* playing football.
+letter|n|ˈletɚ|mektup; harf|Please remember to mail the *letter*.
+morning|n|ˈmɔːrnɪŋ|sabah|I got up early this *morning*.
+pencil|n|ˈpensəl|kurşun kalem|Write your name with the *pencil*.
+pray|v|preɪ|dua etmek|I *pray* for a better future.
+singer|n|ˈsɪŋɚ|şarkıcı|I hope to become a *singer*.
+street|n|striːt|sokak, cadde|The *street* runs along the river.
+tiger|n|ˈtaɪɡɚ|kaplan|We saw a *tiger* at the zoo.
+truck|n|trʌk|kamyon|The *truck* is carrying apples.
+video|n|ˈvɪdioʊ|video|This *video* makes me so happy!
+year|n|jɪr|yıl, yaş|It isn't raining much this *year*.
+you|pron|juː|sen, siz; seni, sizi|I don't know what *you* mean.
+alone|adv|əˈloʊn|yalnız, tek başına|I don't want to go *alone*.
+at|prep|æt|-de, -da (yer, saat)|I get up *at* seven o'clock.
+band|n|bænd|müzik grubu|He plays the guitar in a *band*.
+boring|adj|ˈbɔːrɪŋ|sıkıcı|I hope it wasn't too *boring*.
+brown|adj|braʊn|kahverengi|She has *brown* hair.
+dish|n|dɪʃ|tabak; yemek|This is my favourite *dish*.
+engineer|n|ˌendʒəˈnɪr|mühendis|I want to become an *engineer*.
+foggy|adj|ˈfɑːɡi|sisli|It's so *foggy* that I can't see anything.
+home|n|hoʊm|ev, yuva|I want to go *home*.
+lucky|adj|ˈlʌki|şanslı|You're both very *lucky*, aren't you?
+merry|adj|ˈmeri|neşeli|Let's sing some *merry* songs.
+pop|n|pɑːp|pop müzik|Who wrote that *pop* song?
+ship|n|ʃɪp|gemi|We went on board a *ship*.
+short|adj/adv|ʃɔːrt|kısa|My sister has *short* hair.
+sixteen|num|sɪkˈstiːn|on altı|I'm turning *sixteen* in a month.
+umbrella|n|ʌmˈbrelə|şemsiye|Leave your *umbrella* in the hall.
+want|v|wɑːnt|istemek|I *want* a glass of water.
+with|prep|wɪð|ile, birlikte|Why aren't you coming *with* us?
+work|n/v|wɝːk|çalışmak; iş|I must finish this *work* first.
+address|n|əˈdres|adres|What is your *address*?
+animal|n|ˈænəməl|hayvan|He knows little about that *animal*.
+apron|n|ˈeɪprən|önlük|I put on an *apron*.
+awake|adj|əˈweɪk|uyanık|The baby is *awake* now.
+away|adv|əˈweɪ|uzağa, uzakta|Please go *away*.
+bone|n|boʊn|kemik|He gave the dog a *bone*.
+else|adv|els|başka|Can I bring you anything *else*?
+juice|n|dʒuːs|meyve suyu|Don't let him drink this *juice*.
+light|adj/n|laɪt|ışık; hafif, açık|Turn on the *light*, please.
+magazine|n|ˈmæɡəˌziːn|dergi|The *magazine* comes out every week.
+many|det/pron|ˈmeni|birçok, çok|How *many* books do you have?
+medicine|n|ˈmedəsən|ilaç|The doctor gave him the *medicine*.
+mobile|n|ˈmoʊbəl|cep telefonu|I'm looking for my *mobile* phone.
+near|prep|nɪr|yakınında|My house is *near* the station.
+plane|n|pleɪn|uçak|The *plane* leaves at six.
+river|n|ˈrɪvɚ|nehir, ırmak|The boat goes down the *river*.
+shelf|n|ʃelf|raf|A book dropped from the *shelf*.
+taxi|n|ˈtæksi|taksi|Take a *taxi* to the hotel.
+toilet|n|ˈtɔɪlət|tuvalet|Can I use your *toilet*, please?
+all right|adj/adv|ɔːl raɪt|iyi, tamam|Are you *all right*?
+another|det|əˈnʌðɚ|başka bir, bir tane daha|Give me *another* cup of tea.
+bear|n|ber|ayı|A *bear* can climb a tree.
+beautiful|adj|ˈbjuːtəfəl|güzel|Everywhere looks *beautiful* in the spring.
+bee|n|biː|arı|The *bee* flew to the flower.
+carefully|adv|ˈkerfəli|dikkatlice|Please listen *carefully*.
+corn|n|kɔːrn|mısır|We grow *corn* on our farm.
+dining room|n|ˈdaɪnɪŋ ruːm|yemek odası|The *dining room* isn't open yet.
+each|det/pron|iːtʃ|her, her bir|*Each* student has a book.
+eighty|num|ˈeɪti|seksen|My grandfather is *eighty* years old.
+full|adj|fʊl|dolu; tok|The bus is *full*.
+hear|v|hiːr|duymak, işitmek|Didn't you *hear* your name called?
+hobby|n|ˈhɑːbi|hobi|I learn languages as a *hobby*.
+kick|n/v|kɪk|tekmelemek; tekme|*Kick* the ball to me.
+knife|n|naɪf|bıçak|Cut the cake with a *knife*.
+lazy|adj|ˈleɪzi|tembel|He's very *lazy*, isn't he?
+living|adj|ˈlɪvɪŋ|yaşayan, canlı|All *living* things need water.
+machine|n|məˈʃiːn|makine|There's something wrong with this *machine*.
+most|det|moʊst|çoğu, en çok|*Most* people like music.
+night|n|naɪt|gece|I can't sleep at *night*.
+note|n/v|noʊt|not|He handed a *note* to me.
+partner|n|ˈpɑːrtnɚ|partner, eş, ortak|I'm not looking for a *partner*.
+real|adj/adv|riːl|gerçek|Is this a *real* diamond?
+ruler|n|ˈruːlɚ|cetvel|I drew a line with a *ruler*.
+seventy|num|ˈsevənti|yetmiş|He looks about *seventy* years old.
+someone|pron|ˈsʌmˌwʌn|biri, birisi|I want *someone* to talk to.
+speech|n|spiːtʃ|konuşma, nutuk|He gave a short *speech*.
+T-shirt|n|tiː ʃɝːt|tişört|What's written on your *t-shirt*?
+twelve|num|twelv|on iki|The shop closes at *twelve*.
+drum|n|drʌm|davul|He plays the *drums* in a band.
+hello|ünl|həˈloʊ|merhaba|*Hello*, how are you?
+interested|adj|ˈɪntrəstɪd|ilgili, ilgi duyan|I'm *interested* in music.
+man|n|mæn|adam, erkek|That *man* is my teacher.
+message|n|ˈmesədʒ|mesaj|I carried the *message* to him.
+officer|n|ˈɔːfəsɚ|memur, subay|The police *officer* helped us.
+other|det|ˈʌðɚ|diğer, başka|Where is my *other* shoe?
+pick|v|pɪk|seçmek; koparmak|*Pick* a card from the box.
+pleasure|n|ˈpleʒɚ|zevk, memnuniyet|It's a *pleasure* to meet you.
+shop|n|ʃɑːp|dükkân, mağaza|They closed the *shop* at five.
+sugar|n|ˈʃʊɡɚ|şeker|Put in a little more *sugar*.
+surf|v|sɝːf|sörf yapmak|He likes to *surf* in summer.
+then|adv|ðen|sonra; o zaman|We ate dinner and *then* watched a film.
+this|det/pron|ðɪs|bu|Who buys *this* type of art?
+trip|n|trɪp|gezi, yolculuk|Please tell me about your *trip*.
+week|n|wiːk|hafta|There are seven days in a *week*.
+young|adj|jʌŋ|genç|You look *young* for your age.
+yourself|pron|jɚˈself|kendin, kendine|Don't hurt *yourself* with that knife.
+also|adv|ˈɔːlsoʊ|ayrıca, de/da|You must read this book *also*.
+class|n|klæs|sınıf, ders|The *class* meets once a week.
+code|n|koʊd|kod, şifre|This *code* wasn't written very well.
+daddy|n|ˈdædi|babacığım, baba|*Daddy*, can you help me?
+everyone|pron|ˈevriˌwʌn|herkes|In spring, *everyone* wakes up early.
+floor|n|flɔːr|zemin; kat|My office is on the second *floor*.
+form|n|fɔːrm|form; biçim|Please fill out this *form* first.
+glass|n|ɡlæs|bardak; cam|Get me a *glass* of milk.
+headache|n|ˈheˌdeɪk|baş ağrısı|I think I'm getting a *headache*.
+matter|n|ˈmætɚ|mesele, sorun|What's the *matter* with you?
+sandwich|n|ˈsændwɪtʃ|sandviç|I had a cheese *sandwich* for lunch.
+sit|v|sɪt|oturmak|Everybody wants to *sit* beside her.
+swimming|n|ˈswɪmɪŋ|yüzme|*Swimming* is good exercise.
+tool|n|tuːl|alet, araç|Lend me a *tool* set please.
+both|adv/det|boʊθ|her ikisi de|I like *both* dogs and cats.
+forty|num|ˈfɔːrti|kırk|My mother is *forty* years old.
+him|pron|hɪm|onu, ona (erkek)|I know *him* very well.
+hole|n|hoʊl|delik|There's a *hole* in this bucket.
+hot|adj|hɑːt|sıcak|It's very *hot* today, isn't it?
+interesting|adj|ˈɪntrəstɪŋ|ilginç|I find foreign languages very *interesting*.
+lonely|adj|ˈloʊnli|yalnız|I feel very *lonely* these days.
+may|v/n|meɪ|-ebilir; izinli olmak|*May* I come in?
+mine|pron|maɪn|benimki|That blue coat is *mine*.
+past|adv/prep|pæst|geçmiş; -i geçe|It's ten *past* three.
+player|n|ˈpleɪɚ|oyuncu|He is the best *player* in the team.
+poster|n|ˈpoʊstɚ|afiş, poster|I looked at the *poster*.
+problem|n|ˈprɑːbləm|problem, sorun|Any student can solve this *problem*.
+quarter|n|ˈkwɔːrtɚ|çeyrek|It's a *quarter* past two.
+rat|n|ræt|sıçan|The cat ran after the *rat*.
+ribbon|n|ˈrɪbən|kurdele|The *ribbon* doesn't match the dress.
+sell|v|sel|satmak|I'm not going to *sell* it.
+smart|adj|smɑːrt|akıllı; şık|She is a *smart* student.
+summer|n|ˈsʌmɚ|yaz|School will break for the *summer*.
+swim|n/v|swɪm|yüzmek|I'll tell you how to *swim*.
+welcome|ünl/v|ˈwelkəm|hoş geldiniz|*Welcome* to our home!
+yours|pron|jʊrz|seninki, sizinki|He wants a watch like *yours*.
+basketball|n|ˈbæskətˌbɔːl|basketbol|You're a *basketball* player, aren't you?
+birth|n|bɝːθ|doğum|Write the date of your *birth*.
+character|n|ˈkerɪktɚ|karakter|Who is your favourite *character* in the book?
+cinema|n|ˈsɪnəmə|sinema|I love going to the *cinema*.
+classmate|n|ˈklæsˌmeɪt|sınıf arkadaşı|These five books belong to my *classmate*.
+cloudy|adj|ˈklaʊdi|bulutlu|All of a sudden, it became *cloudy*.
+cry|v|kraɪ|ağlamak|The baby started to *cry*.
+dirty|adj|ˈdɝːti|kirli, pis|I got my hands quite *dirty*.
+everybody|pron|ˈevriˌbɑːdi|herkes|Not *everybody* knows about my plan.
+game|n|ɡeɪm|oyun, maç|What time will the *game* start?
+hill|n|hɪl|tepe|You must go up the *hill*.
+introduce|v|ˌɪntrəˈduːs|tanıtmak, tanıştırmak|Will you *introduce* me to her?
+jet|n|dʒet|jet uçağı|The *jet* flew over the city.
+leaf|n|liːf|yaprak|This *leaf* looks like a star.
+musician|n|mjuːˈzɪʃən|müzisyen|The *musician* plays three instruments.
+reading|n|ˈriːdɪŋ|okuma|Don't talk in the *reading* room.
+shoe|n|ʃuː|ayakkabı|There's a rock in my *shoe*.
+soccer|n|ˈsɑːkɚ|futbol|The *soccer* player kicked the ball.
+straight|adv|streɪt|düz, dosdoğru|Go *straight* and turn left.
+touch|v|tʌtʃ|dokunmak|Don't *touch* that, it's hot!
+uncle|n|ˈʌŋkəl|amca, dayı|My *uncle* gave me a book.
+up|prep|ʌp|yukarı|We walked *up* the hill.
+bath|n|bæθ|banyo, banyo yapma|I'm going to take a *bath*.
+bean|n|biːn|fasulye|We had *beans* and rice for lunch.
+bright|adj|braɪt|parlak|Soon the sky will become *bright*.
+button|n|ˈbʌtən|düğme|A *button* came off my coat.
+clothes|n|kloʊðz|giysi, kıyafet|I need some new *clothes*.
+concert|n|ˈkɑːnsɚt|konser|When will they give a *concert*?
+corner|n|ˈkɔːrnɚ|köşe|The man walked around the *corner*.
+dark|adj|dɑːrk|karanlık|It's too *dark* to play outside.
+delicious|adj|dɪˈlɪʃəs|lezzetli|The food looks very *delicious*.
+eighteen|num|eɪˈtiːn|on sekiz|Aren't you over *eighteen* years old?
+here|adv|hiːr|burada, buraya|How long will you stay *here*?
+kiss|n|kɪs|öpücük|She surprised him with a *kiss*.
+lily|n|ˈlɪli|zambak|This *lily* smells really nice.
+lovely|adj|ˈlʌvli|hoş, çok güzel|What a *lovely* garden!
+March|n|mɑːrtʃ|mart|Spring begins in *March*.
+maybe|adv|ˈmeɪbi|belki|*Maybe* she is at home.
+mouse|n|maʊs|fare|A cat ran after a *mouse*.
+music|n|ˈmjuːzɪk|müzik|We enjoyed listening to the *music*.
+no|adv/det|noʊ|hayır; hiç|There is *no* milk in the fridge.
+pair|n|per|çift|I bought a *pair* of shoes.
+sing|v|sɪŋ|şarkı söylemek|I want to *sing* a song.
+supermarket|n|ˈsuːpɚˌmɑːrkɪt|süpermarket|The *supermarket* opens at ten o'clock.
+cap|n|kæp|kep, şapka|The boy took off his *cap*.
+collect|v|kəˈlekt|toplamak, biriktirmek|I *collect* dolls from different countries.
+cookie|n|ˈkʊki|kurabiye|The girl would like a *cookie*.
+day|n|deɪ|gün|It was a beautiful *day*.
+dog|n|dɔːɡ|köpek|There's a *dog* by the door.
+ear|n|ɪr|kulak|My left *ear* hurts.
+green|adj|ɡriːn|yeşil|You should eat more *green* vegetables.
+have to|v|hæv tuː|-mek zorunda olmak|I *have to* go to sleep.
+hold|v|hoʊld|tutmak|Can you *hold* my bag?
+ice cream|n|aɪs kriːm|dondurma|I don't want any *ice cream*.
+match|n|mætʃ|maç|Our team won their *match* yesterday.
+nurse|n|nɝːs|hemşire|The *nurse* looked after the babies.
+old|adj|oʊld|eski; yaşlı|This is a very *old* house.
+paragraph|n|ˈpærəˌɡræf|paragraf|This *paragraph* doesn't need much explanation.
+radio|n|ˈreɪdiˌoʊ|radyo|I listen to the *radio* in the car.
+them|pron|ðem|onları, onlara|I want to see *them* again.
+wife|n|waɪf|eş, karı|Please say hello to your *wife*.
+above|adv/prep|əˈbʌv|üstünde, yukarısında|The lamp is *above* the table.
+boat|n|boʊt|tekne, kayık|Let's row the *boat* in turn.
+come|v|kʌm|gelmek|Why don't you *come* visit us?
+dictionary|n|ˈdɪkʃəˌneri|sözlük|Look it up in the *dictionary*.
+driver|n|ˈdraɪvɚ|sürücü, şoför|Remember that you're just a *driver*.
+egg|n|eɡ|yumurta|Please boil an *egg* for me.
+fire|n|ˈfaɪɚ|ateş, yangın|The *fire* started in the kitchen.
+for|prep|fɔːr|için|This present is *for* you.
+gold|adj|ɡoʊld|altın|She has a *gold* ring.
+jacket|n|ˈdʒækət|ceket, mont|Can I try on this *jacket*?
+library|n|ˈlaɪbreˌriː|kütüphane|I'll join you in the *library*.
+news|n|nuːz|haber|The *news* made her very sad.
+pet|n|pet|evcil hayvan|Do you have a *pet*?
+piece|n|piːs|parça|I want a *piece* of candy.
+put|v|pʊt|koymak|*Put* the book on the table.
+restaurant|n|ˈrestəˌrɑːnt|restoran|We had dinner at an Italian *restaurant*.
+shopping|n|ˈʃɑːpɪŋ|alışveriş|We go *shopping* on Saturdays.
+spot|n|spɑːt|leke; yer|There's a *spot* on your shirt.
+step|n/v|step|adım; adım atmak|The baby took her first *step*.
+subway|n|ˈsʌbˌweɪ|metro|I don't like riding the *subway*.
+try|v|traɪ|denemek|*Try* this cake, it's delicious.
+along|prep|əˈlɔːŋ|boyunca|We walked *along* the river.
+bedroom|n|ˈbeˌdruːm|yatak odası|The door opens into the *bedroom*.
+blank|adj|blæŋk|boş|Write your answer on a *blank* page.
+coat|n|koʊt|palto, mont|This *coat* hasn't got any pockets.
+go|v|ɡoʊ|gitmek|I *go* to school by bus.
+grandpa|n|ˈɡrændˌpɑː|dede|Let's visit my *grandpa* this weekend.
+jeans|n|dʒiːnz|kot pantolon|There's a hole in the *jeans*.
+mountain|n|ˈmaʊntən|dağ|The party walked down the *mountain*.
+nose|n|noʊz|burun|I can't breathe through my *nose*.
+nothing|pron|ˈnʌθɪŋ|hiçbir şey|I know almost *nothing* about it.
+palace|n|ˈpæləs|saray|The king once lived in that *palace*.
+rule|n|ruːl|kural|You must follow the *rules*.
+shake|v|ʃeɪk|sallamak|*Shake* the bottle before you open it.
+something|pron|ˈsʌmθɪŋ|bir şey|Would you like *something* to drink?
+spring|n|sprɪŋ|ilkbahar|Flowers open in *spring*.
+stone|n|stoʊn|taş|There's a *stone* on the ground.
+wheel|n|wiːl|tekerlek|A bicycle has two *wheels*.
+wonderful|adj|ˈwʌndɚfəl|harika|It's really *wonderful* seeing you again.
+yogurt|n|ˈjoʊɡɚt|yoğurt|I'm eating a *yogurt* for children.
+bottle|n|ˈbɑːtəl|şişe|Please fill this *bottle* with water.
+cartoon|n|kɑːrˈtuːn|çizgi film|She watched the *cartoon* with me.
+clock|n|klɑːk|duvar saati, saat|The *clock* on the wall is wrong.
+cut|v|kʌt|kesmek|*Cut* the bread with this knife.
+difference|n|ˈdɪfərəns|fark|What's the *difference* between these two words?
+get|v|ɡet|almak, elde etmek|Where can I *get* a ticket?
+good morning|ünl|ɡʊd ˈmɔːrnɪŋ|günaydın|I wish you a *good morning*!
+grade|n|ɡreɪd|not; sınıf|I got a good *grade* in English.
+ice|n|aɪs|buz|Let me get you some *ice*.
+into|prep|ˈɪntuː|içine|Put some water *into* the vase.
+their|det|ðer|onların|*Their* car is new.
+thing|n|θɪŋ|şey|What is that *thing* on the table?
+trousers|n|ˈtraʊzɚz|pantolon|These *trousers* are too long.
+vacation|n|veɪˈkeɪʃən|tatil|I take a *vacation* this week.
+airport|n|ˈerˌpɔːrt|havaalanı|I'll drive you to the *airport*.
+around|prep|əˈraʊnd|etrafında, çevresinde|We sat *around* the table.
+art|n|ɑːrt|sanat|She teaches *art* at our school.
+bridge|n|brɪdʒ|köprü|We walked across the *bridge*.
+cake|n|keɪk|kek, pasta|Please help yourself to the *cake*.
+case|n|keɪs|kutu, kılıf; durum|Put your glasses in the *case*.
+copy|n|ˈkɑːpi|kopya|Please correct this *copy* for me.
+inside|prep|ɪnˈsaɪd|içinde, içeride|It's warm *inside* the house.
+look|v|lʊk|bakmak|*Look* at this picture.
+me|pron|miː|beni, bana|Can you help *me*?
+moon|n|muːn|ay (gökteki)|Before long, the *moon* came out.
+please|adv|pliːz|lütfen|Could you call again later, *please*?
+run|n/v|rʌn|koşmak|Let's *run* to the bus stop.
+school|n|skuːl|okul|I heard the *school* bell ring.
+snake|n|sneɪk|yılan|There's a *snake* in the garden.
+super|adj|ˈsuːpɚ|süper, harika|We had a *super* holiday.
+yes|adv|jes|evet|*Yes*, I can help you.
+ago|adv|əˈɡoʊ|önce|It happened a long time *ago*.
+angry|adj|ˈæŋɡri|kızgın, öfkeli|My father is *angry* with me.
+any|det/pron|ˈeni|hiç, herhangi bir|Do you have *any* questions?
+book|n|bʊk|kitap|Take a *book* and read it.
+butter|n|ˈbʌtɚ|tereyağı|Would you like some *butter* on your bread?
+celebration|n|ˌseləˈbreɪʃən|kutlama|I arrived late for the *celebration*.
+color|n/v|ˈkʌlɚ|renk|What *color* is your car?
+enjoy|v|enˈdʒɔɪ|keyif almak, hoşlanmak|We hope you *enjoy* the movie.
+fish|n|fɪʃ|balık|She cooked some *fish* for me.
+garden|n|ˈɡɑːrdən|bahçe|We grow vegetables in our *garden*.
+hospital|n|ˈhɑːˌspɪtəl|hastane|I go to the *hospital* today.
+how|adv|haʊ|nasıl|*How* do you spell your name?
+internet|n|ˈɪntɚˌnet|internet|I like shopping on the *internet*.
+list|n|lɪst|liste|Her name wasn't on the *list*.
+love|n/v|lʌv|sevmek; aşk|You're the one I'll always *love*.
+luck|n|lʌk|şans|Good *luck* with your exam!
+my|det|maɪ|benim|This is *my* room.
+out|adv|aʊt|dışarı, dışarıda|Let's go *out* tonight.
+person|n|ˈpɝːsən|kişi, insan|She is a very kind *person*.
+piano|n|piˈænoʊ|piyano|He plays the *piano* very well.
+play|n/v|pleɪ|oynamak; çalmak; oyun|The children are *playing* in the garden.
+princess|n|ˈprɪnses|prenses|You need to save the *princess*.
+row|n|roʊ|sıra|We sat in the front *row*.
+same|adj/adv|seɪm|aynı|You've made the very *same* mistake again.
+see|v|siː|görmek|I'm glad to *see* you back.
+thick|adj|θɪk|kalın|This is a very *thick* book.
+when|adv/conj|wen|ne zaman; -dığında|*When* is your birthday?
+afternoon|n|ˌæftɚˈnuːn|öğleden sonra|See you at two this *afternoon*.
+blue|adj/n|bluː|mavi|The sky is *blue* today.
+brother|n|ˈbrʌðɚ|erkek kardeş|Can your *brother* drive a car?
+card|n|kɑːrd|kart|I left my *card* at home.
+dear|adj|dɪr|sevgili, değerli|You're very *dear* to me.
+drive|v|draɪv|araba sürmek|I learned to *drive* last year.
+future|n|ˈfjuːtʃɚ|gelecek|You should think about your *future*.
+girl|n|ɡɝːl|kız|I know the *girl* playing tennis.
+kite|n|kaɪt|uçurtma|The *kite* disappeared into the sky.
+newspaper|n|ˈnuːzˌpeɪpɚ|gazete|He reads the *newspaper* every morning.
+period|n|ˈpɪriəd|dönem, süre|It was a happy *period* of my life.
+self|n|self|kendi, benlik|She is happy again, back to her old *self*.
+seven|num|ˈsevən|yedi|I usually get up at *seven*.
+side|n|saɪd|taraf, yan|The bank is on the other *side* of the street.
+site|n|saɪt|yer; site|A man appeared at the *site*.
+small|adj|smɔːl|küçük|This hat's too *small* for you.
+yellow|adj/n|ˈjeloʊ|sarı|He lives in that *yellow* house.
+bottom|n|ˈbɑːtəm|alt, dip|Read the *bottom* of the page.
+car|n|kɑːr|araba|I'm going to take my *car*.
+eleven|num|ɪˈlevən|on bir|But it's almost half past *eleven*.
+flower|n|ˈflaʊɚ|çiçek|He gave her a red *flower*.
+fun|adj/n|fʌn|eğlence; eğlenceli|We had a lot of *fun* at the party.
+haircut|n|ˈherˌkʌt|saç kesimi|I get a *haircut* every month.
+high|adj|haɪ|yüksek|That wall is very *high*.
+like|prep/v|laɪk|sevmek, hoşlanmak; gibi|I *like* my job very much.
+make|v|meɪk|yapmak|I'll *make* some coffee.
+paper|n|ˈpeɪpɚ|kâğıt|I need a piece of *paper*.
+purple|n|ˈpɝːpəl|mor|Would you buy a *purple* car?
+sad|adj|sæd|üzgün|Why are you so *sad*?
+she|pron|ʃiː|o (kadın)|*She* is my sister.
+size|n|saɪz|beden, boyut|What *size* are your shoes?
+stop|n/v|stɑːp|durmak; durak|I wish the rain would *stop*.
+survey|n|ˈsɝːˌveɪ|anket|Their research used a *survey* method.
+talk|v|tɔːk|konuşmak|I want to *talk* to you.
+teach|v|tiːtʃ|öğretmek|His mother didn't *teach* him anything.
+three|num|θriː|üç|I'd like to book *three* seats.
+tomorrow|adv/n|təˈmɑːˌroʊ|yarın|I'm going to see her *tomorrow*.
+tube|n|tuːb|tüp; metro (Londra)|He takes the *tube* to work.
+we|pron|wiː|biz|*We* live in a small town.
+wish|n|wɪʃ|dilek|I'm making a *wish* for you.
+airplane|n|ˈerˌpleɪn|uçak|My father can fly an *airplane*.
+anyone|pron|ˈeniˌwʌn|kimse, herhangi biri|Does *anyone* know the answer?
+contest|n|ˈkɑːntest|yarışma|We took part in the *contest*.
+cool|adj|kuːl|serin; havalı|The evenings are *cool* here.
+excuse|n|ɪkˈskjuːs|bahane, mazeret|He always has an *excuse*.
+fever|n|ˈfiːvɚ|ateş (hastalık)|The child has a high *fever*.
+money|n|ˈmʌni|para|Well, but what about the *money*?
+move|v|muːv|hareket etmek; taşınmak|Don't *move*, I'm taking a photo.
+now|adv|naʊ|şimdi|I'm busy *now*.
+paint|n/v|peɪnt|boyamak; boya|We're going to *paint* the wall.
+room|n|ruːm|oda|You must keep your *room* clean.
+take|v|teɪk|almak, götürmek|*Take* an umbrella with you.
+very|adv|ˈveri|çok|I'm *very* glad to see you.
+wind|n|wɪnd|rüzgâr|The *wind* is very strong today.
+album|n|ˈælbəm|albüm|Will you show me your *album*?
+camera|n|ˈkæmərə|kamera, fotoğraf makinesi|I took this photo with my new *camera*.
+cover|n|ˈkʌvɚ|kapak, örtü|He put a *cover* over his car.
+end|n|end|son|It'll come right in the *end*.
+hall|n|hɔːl|salon, hol|There's a telephone in the *hall*.
+hotel|n|hoʊˈtel|otel|We stayed at a small *hotel*.
+it|pron|ɪt|o (cansız, hayvan)|I like this song, *it* is beautiful.
+later|adv|ˈleɪtɚ|daha sonra|I think I'll come back *later*.
+month|n|mʌnθ|ay (30 gün)|It hasn't rained this *month* yet.
+pool|n|puːl|havuz|I'll get in the *pool* first.
+price|n|praɪs|fiyat|What is the *price* of this bag?
+rainy|adj|ˈreɪni|yağmurlu|It's really *rainy* here.
+reader|n|ˈriːdɚ|okur, okuyucu|The book has many young *readers*.
+red|adj|red|kırmızı|She is wearing a *red* dress.
+sailor|n|ˈseɪlɚ|denizci|I'm not much of a *sailor*.
+snow|n|snoʊ|kar|Come enjoy the *snow* with me!
+social|adj|ˈsoʊʃəl|sosyal, toplumsal|She isn't very *social*, she always keeps to herself.
+some|det/pron|sʌm|biraz, bazı|Waiter, please bring me *some* water.
+they|pron|ðeɪ|onlar|*They* are my friends.
+thirteen|num|θɝːˈtiːn|on üç|I make *thirteen* dollars an hour.
+waiter|n|ˈweɪtɚ|garson (erkek)|The *waiter* brought a new plate.
+what|det/pron|wʌt|ne|*What* is your job?
+will|v|wɪl|-ecek, -acak|I *will* help you tomorrow.
+circle|n|ˈsɝːkəl|daire, çember|Draw a *circle* on the paper.
+couch|n|kaʊtʃ|kanepe|Keep the cat off the *couch*.
+feeling|n|ˈfiːlɪŋ|his, duygu|What's your *feeling* about the idea?
+fifteen|num|fɪfˈtiːn|on beş|The bus leaves every *fifteen* minutes.
+job|n|dʒɑːb|iş, meslek|She has a good *job*.
+rabbit|n|ˈræbət|tavşan|The dog ran after the *rabbit*.
+read|v|riːd|okumak|I *read* a book every week.
+ring|v|rɪŋ|çalmak (zil, telefon)|They *ring* the bell at eight.
+salad|n|ˈsæləd|salata|Would you like some more *salad*?
+skirt|n|skɝːt|etek|You want to buy this *skirt*.
+slow|adj|sloʊ|yavaş|This bus is very *slow*.
+tired|adj|ˈtaɪɚd|yorgun|Left alone, she felt very *tired*.
+anybody|pron|ˈenibədi|kimse, herhangi biri|Is *anybody* at home?
+bus|n|bʌs|otobüs|Where can I catch a *bus*?
+can|v|kæn|-ebilmek|I *can* swim very well.
+chocolate|n|ˈtʃɔːklət|çikolata|Break the *chocolate* into small pieces.
+date|n|deɪt|tarih|What's the *date* of the letter?
+daughter|n|ˈdɔːtɚ|kız evlat|I ask to see your *daughter*.
+dig|v|dɪɡ|kazmak|The dog likes to *dig* in the garden.
+free|adj|friː|özgür, boş; ücretsiz|Are you *free* this evening?
+from|prep|frʌm|-den, -dan|I'm *from* Turkey.
+ideal|adj|aɪˈdiːl|ideal|Life on this island seems *ideal*.
+little|adj/adv|ˈlɪtəl|az; küçük|They have a *little* dog.
+more|det/pron|mɔːr|daha, daha fazla|Can I have some *more* tea?
+phone|n/v|foʊn|telefon; telefon etmek|Will you *phone* me later, please?
+pretty|adj|ˈprɪti|güzel, hoş|She looks *pretty* in that dress.
+rain|n/v|reɪn|yağmur; yağmur yağmak|Let's get out of the *rain*.
+sleep|v|sliːp|uyumak|The boy soon went to *sleep*.
+special|adj|ˈspeʃəl|özel|Today is a *special* day.
+winter|n|ˈwɪntɚ|kış|Farmers store vegetables for the *winter*.
+baseball|n|beɪsˈbɔːl|beyzbol|Then, how about a *baseball* game?
+factory|n|ˈfæktəri|fabrika|My father works for a *factory*.
+fair|adj|fer|adil|That doesn't seem *fair* to me.
+hometown|n|ˈhoʊmˌtaʊn|memleket, doğup büyünen yer|I can never forget my *hometown*.
+horse|n|hɔːrs|at|The *horse* stopped and wouldn't move.
+lesson|n|ˈlesən|ders|You will find this *lesson* easy.
+never|adv|ˈnevɚ|asla, hiçbir zaman|I *never* drink coffee at night.
+not|adv|nɑːt|değil|I'm *not* tired.
+off|adv|ɔːf|kapalı|Please turn *off* the lights.
+right|adj/adv|raɪt|doğru; sağ|That's the *right* answer.
+sign|n|saɪn|işaret, tabela|The *sign* says "No parking".
+sofa|n|ˈsoʊfə|kanepe|Don't sit down on the *sofa*.
+spy|n|spaɪ|casus|The *spy* sent information by code.
+town|n|taʊn|kasaba, şehir|The *town* grew into a city.
+way|n|weɪ|yol; biçim|Can you tell me the *way* to the station?
+who|pron|huː|kim|*Who* is that girl?
+whose|det/pron|huːz|kimin|*Whose* coat is this?
+zoo|n|zuː|hayvanat bahçesi|I went to the *zoo* yesterday.
+anything|pron|ˈeniˌθɪŋ|bir şey, hiçbir şey|I don't want *anything* to eat.
+child|n|tʃaɪld|çocuk|Any *child* can enjoy the story.
+cute|adj|kjuːt|sevimli, tatlı|That one over there's really *cute*.
+drop|v|drɑːp|düşürmek|Be careful, don't *drop* the glass.
+excited|adj|ɪkˈsaɪtəd|heyecanlı|I'm too *excited* to eat anything.
+grass|n|ɡræs|çim, ot|Let's sit here on the *grass*.
+keep|v|kiːp|saklamak, tutmak|You can *keep* the change.
+lady|n|ˈleɪdi|hanımefendi, bayan|Please call this *lady* a taxi.
+meat|n|miːt|et|The dog didn't eat the *meat*.
+meeting|n|ˈmiːtɪŋ|toplantı|The *meeting* broke up at eight.
+neck|n|nek|boyun|He caught me by the *neck*.
+pollution|n|pəˈluːʃən|kirlilik|Because there's *pollution* in the cities.
+reporter|n|rɪˈpɔːrtɚ|muhabir|The *reporter* rented an expensive room.
+sport|n|spɔːrt|spor|What's your favourite *sport*?
+student|n|ˈstuːdənt|öğrenci|A *student* wants to see you.
+towel|n|ˈtaʊəl|havlu|I need a clean *towel*.
+word|n|wɝːd|kelime, sözcük|What does this *word* mean?
+beside|prep|bɪˈsaɪd|yanında|Come and sit *beside* me.
+breakfast|n|ˈbrekfəst|kahvaltı|He began to eat his *breakfast*.
+brush|n/v|brʌʃ|fırça; fırçalamak|*Brush* your teeth before bed.
+burger|n|ˈbɝːɡɚ|hamburger|Please, no onions on my *burger*!
+everywhere|adv|ˈevriˌwer|her yerde, her yere|I looked for my keys *everywhere*.
+grammar|n|ˈɡræmɚ|dil bilgisi, gramer|I gave him a *grammar* book.
+ground|n|ɡraʊnd|yer, zemin|The ball fell to the *ground*.
+last name|n|læst neɪm|soyadı|I didn't catch your *last name*.
+map|n|mæp|harita|Take a look at this *map*.
+mum|n|mʌm|anne|My *mum* likes tea very much.
+our|det|ˈaʊɚ|bizim|*Our* house is small.
+picture|n|ˈpɪktʃɚ|resim; fotoğraf|Please let me take your *picture*.
+question|n|ˈkwestʃən|soru|Any student can answer that *question*.
+sale|n|seɪl|satış; indirim|This house is for *sale*.
+sight|n|saɪt|görüş; görülecek yer|We want to see the *sights* of the city.
+sun|n|sʌn|güneş|The *sun* rose from the sea.
+telephone|n|ˈteləˌfoʊn|telefon|I'm waiting for his *telephone* call.
+there|adv|ðer|orada, oraya|Your keys are over *there*.
+use|v|juːz|kullanmak|Don't *use* all the hot water.
+warm|adj|wɔːrm|ılık, sıcak|It's very *warm* in my room.
+white|adj/n|waɪt|beyaz|The shoes match this *white* skirt.
+why|adv|waɪ|neden, niçin|*Why* are you late?
+worker|n|ˈwɝːkɚ|işçi, çalışan|The factory has two hundred *workers*.
+and|conj|ənd|ve|I have a cat *and* a dog.
+birthday|n|ˈbɝːθˌdeɪ|doğum günü|Strange things happened on her *birthday*.
+cousin|n|ˈkʌzən|kuzen|No one knows you're my *cousin*.
+history|n|ˈhɪstəri|tarih|The *history* class starts at nine.
+peace|n|piːs|barış|The *peace* talks begin this week.
+ready|adj|ˈredi|hazır|Dinner is *ready*.
+really|adv|ˈrɪli|gerçekten|This cake is *really* good.
+second|adj|ˈsekənd|ikinci|Turn right at the *second* corner.
+study|v|ˈstʌdi|ders çalışmak|You don't need to *study* today.
+those|det/pron|ðoʊz|şunlar, o|Who are *those* people?
+could|v|kʊd|-ebilirdi|How I wish I *could* swim.
+field|n|fiːld|tarla; alan|The cows are in the *field*.
+flat|n|flæt|apartman dairesi|They live in a small *flat*.
+homework|n|ˈhoʊmˌwɝːk|ev ödevi|I haven't finished my *homework* yet.
+middle|n|ˈmɪdəl|orta|The table is in the *middle* of the room.
+over|prep|ˈoʊvɚ|üzerinde, üstünden|The plane flew *over* the city.
+poem|n|ˈpoʊəm|şiir|I wrote a *poem* for my mother.
+say|v|seɪ|söylemek, demek|I didn't know what to *say*.
+science|n|ˈsaɪəns|bilim, fen|That *science* teacher drives every year.
+sentence|n|ˈsentəns|cümle|Let's learn this *sentence* by heart.
+sir|n|sɝː|efendim, beyefendi|Thank you very much, *sir*.
+sister|n|ˈsɪstɚ|kız kardeş|I'd like to see your *sister*.
+thank|v|θæŋk|teşekkür etmek|I want to *thank* you for your help.
+thin|adj|θɪn|ince; zayıf|The cat is very *thin*.
+thirty|num|ˈθɝːˌdiː|otuz|The meeting finished *thirty* minutes ago.
+two|num|tuː|iki|I bought *two* bottles of milk.
+world|n|wɝːld|dünya|She wants to travel the *world*.
+all|det/pron|ɔːl|bütün, hepsi|*All* the children are here.
+arm|n|ɑːrm|kol|He caught me by the *arm*.
+cloud|n|klaʊd|bulut|Look at the *cloud* over there.
+dance|n/v|dæns|dans; dans etmek|Why didn't you *dance* with him?
+example|n|ɪɡˈzæmpəl|örnek|Let me give you an *example*.
+farmer|n|ˈfɑːrmɚ|çiftçi|But the *farmer* smiled at him.
+fifty|num|ˈfɪfti|elli|This bus can hold *fifty* people.
+health|n|helθ|sağlık|He asked about your *health* yesterday.
+laugh|v|læf|gülmek|What makes you *laugh* like that?
+math|n|mæθ|matematik|Our *math* teacher is very kind.
+mother|n|ˈmʌðɚ|anne|My *mother* is a doctor.
+outside|adv|aʊtˈsaɪd|dışarıda, dışarı|It's raining *outside*.
+place|n|pleɪs|yer|This is a quiet *place*.
+rich|adj|rɪtʃ|zengin|He became *rich* through hard work.
+sure|adj|ʃʊr|emin|Are you *sure*?
+action|n|ˈækʃən|eylem, hareket|We need *action*, not words.
+again|adv|əˈɡen|tekrar, yine|I want to see you *again*.
+bread|n|bred|ekmek|I'd like some more *bread*, please.
+coffee|n|ˈkɑːfi|kahve|Would you care for more *coffee*?
+down|adv|daʊn|aşağı|Please sit *down*.
+excellent|adj|ˈeksələnt|mükemmel|Your plan seems *excellent*.
+father|n|ˈfɑːðɚ|baba|I'd like to see your *father*.
+good night|ünl|ɡʊd naɪt|iyi geceler|She kissed her mother *good night*.
+just|adv|dʒʌst|sadece; az önce|It's *just* a small problem.
+king|n|kɪŋ|kral|The *king* lives in a big palace.
+mail|n|meɪl|posta|Is there any *mail* for me today?
+much|adv/det|mʌtʃ|çok|How *much* is this shirt?
+scientist|n|ˈsaɪəntɪst|bilim insanı|I decided to become a *scientist*.
+sixty|num|ˈsɪksti|altmış|This doll costs only *sixty* cents.
+sum|n|sʌm|toplam, tutar|This *sum* of money won't go far.
+topic|n|ˈtɑːpɪk|konu|He changed the *topic* of conversation.
+actor|n|ˈæktɚ|oyuncu, aktör|I've never heard of the *actor*.
+desk|n|desk|çalışma masası|Don't put it on my *desk*.
+due|adj|duː|teslim zamanı gelmiş|The homework is *due* on Friday.
+hamburger|n|ˈhæmbɚɡɚ|hamburger|Would you order me a *hamburger*?
+hand|n|hænd|el|Hold my *hand*.
+heavy|adj|ˈhevi|ağır|This bag is too *heavy*.
+item|n|ˈaɪtəm|madde, parça|There's one more *item* to discuss.
+jewelry|n|ˈdʒuːəlri|mücevher, takı|They broke into the *jewelry* shop.
+long|adj|lɔːŋ|uzun|It was a *long* day.
+OK|adj/adv|oʊˈkeɪ|tamam, iyi|Is it *OK* to sit here?
+tall|adj|tɔːl|uzun (boy)|My brother is very *tall*.
+tennis|n|ˈtenəs|tenis|We will play a *tennis* match.
+that|conj/det|ðæt|şu, o|Who is *that* man?
+tonight|adv|təˈnaɪt|bu akşam, bu gece|Will you stay at home *tonight*?
+banana|n|bəˈnænə|muz|I'm going to eat a *banana*.
+block|n|blɑːk|blok, sokak bölümü|The bank is two *blocks* from here.
+call|v/n|kɔːl|aramak; arama|I'll *call* you tonight.
+collection|n|kəˈlekʃən|koleksiyon|I'll add it to my *collection*.
+culture|n|ˈkʌltʃɚ|kültür|I don't understand their *culture*.
+dream|n|driːm|rüya, hayal|It's time my *dream* came true.
+fruit|n|fruːt|meyve|Please help yourself to some *fruit*.
+key|adj/n|kiː|anahtar|Turn the *key* to the right.
+party|n|ˈpɑːrti|parti|She invited me to her birthday *party*.
+role|n|roʊl|rol|You need to accept your *role*.
+sea|n|siː|deniz|I went swimming in the *sea*.
+sheep|n|ʃiːp|koyun|That boy watches over the *sheep*.
+shirt|n|ʃɝːt|gömlek|I need to wash this *shirt*.
+station|n|ˈsteɪʃən|istasyon|I'll show you to the *station*.
+strange|adj|streɪndʒ|garip, tuhaf|His paintings seem *strange* to me.
+subject|n|ˈsʌbdʒɪkt|konu; ders|My favourite *subject* is history.
+too|adv|tuː|çok fazla; de/da|The coffee is *too* hot.
+top|n|tɑːp|üst, tepe|We climbed to the *top* of the hill.
+below|adv/prep|bɪˈloʊ|altında, aşağısında|Write your name *below* the line.
+cheese|n|tʃiːz|peynir|I bought some *cheese* and milk.
+climb|v|klaɪm|tırmanmak|Let's *climb* that mountain to see it.
+conversation|n|ˌkɑːnvɚˈseɪʃən|konuşma, sohbet|We had a long *conversation*.
+grandparent|n|ˈɡrændˌperənt|büyükanne ya da büyükbaba|My *grandparents* live in a village.
+happy|adj|ˈhæpi|mutlu|I'm very *happy* to know you.
+opera|n|ˈɑːprə|opera|Yesterday I went to the *opera*.
+ours|pron|ˈaʊɚz|bizimki|That red car is *ours*.
+shy|adj|ʃaɪ|utangaç|I'm a very *shy* person.
+sky|n|skaɪ|gökyüzü|The *sky* grew darker and darker.
+stage|n|steɪdʒ|sahne|The singer walked onto the *stage*.
+temple|n|ˈtempəl|tapınak|We also went to the *temple*.
+to|prep|tuː|-e, -a|I'm going *to* the market.
+today|adv/n|təˈdeɪ|bugün|I'm going to see her *today*.
+watch|n/v|wɑːtʃ|izlemek; kol saati|I've left my *watch* at home.
+woman|n|ˈwʊmən|kadın|That *woman* is my aunt.
+building|n|ˈbɪldɪŋ|bina|The *building* stood beside the river.
+cafe|n|kəˈfeɪ|kafe|He's eating breakfast in the *cafe*.
+chair|n|tʃer|sandalye|The boy sat on a *chair*.
+eat|v|iːt|yemek yemek|What did you *eat* for lunch?
+eight|num|eɪt|sekiz|It happened between *eight* and ten.
+first|adj/adv|fɝːst|ilk, birinci|This is my *first* day at work.
+foreigner|n|ˈfɔːrənɚ|yabancı|Many *foreigners* visit this city.
+hard|adj/adv|hɑːrd|zor; sıkı, çok|See, you shouldn't work so *hard*.
+kid|n|kɪd|çocuk|That *kid* kept crying for hours.
+leg|n|leɡ|bacak|I think I broke my *leg*.
+memory|n|ˈmeməri|hafıza; anı|You have a very good *memory*.
+stand|v|stænd|ayakta durmak|Please *stand* up.
+table|n|ˈteɪbəl|masa|Your book is on the *table*.
+usually|adv|ˈjuːʒəwəli|genellikle|I *usually* walk to school.
+walk|n/v|wɔːk|yürümek; yürüyüş|Then she began to *walk* again.
+beef|n|biːf|sığır eti|Would you like some more *beef*?
+bike|n|baɪk|bisiklet|He washes the *bike* every week.
+bird|n|bɝːd|kuş|A *bird* flew into the tree.
+bucket|n|ˈbʌkət|kova|I'll get a *bucket* of water.
+cat|n|kæt|kedi|The *cat* is sleeping on the sofa.
+classroom|n|ˈklæsˌruːm|sınıf, derslik|Some boys came into the *classroom*.
+clever|adj|ˈklevɚ|zeki|Your friend's very *clever*, isn't he?
+dinner|n|ˈdɪnɚ|akşam yemeği|We have *dinner* at seven.
+drama|n|ˈdrɑːmə|tiyatro, drama|I belong to the *drama* club.
+fly|n/v|flaɪ|uçmak; sinek|Some of the birds didn't *fly*.
+ride|n/v|raɪd|binmek; yolculuk|I can *ride* a horse, too.
+section|n|ˈsekʃən|bölüm|She spoke to the *section* manager.
+smile|n|smaɪl|gülümseme|He greeted me with a *smile*.
+spell|v|spel|harf harf söylemek|How do you *spell* your name?
+tight|adj|taɪt|dar, sıkı|These trousers are too *tight*.
+toy|n|tɔɪ|oyuncak|The child cried for the *toy*.
+waitress|n|ˈweɪtrəs|garson (kadın)|The *waitress* brought me my coffee.
+yard|n|jɑːrd|avlu, bahçe|The children are playing in the *yard*.
+bell|n|bel|zil, çan|I rang the *bell* six times.
+city|n|ˈsɪti|şehir|I've never heard of that *city*.
+moment|n|ˈmoʊmənt|an|Wait a *moment*, please.
+of|prep|ʌv|-in, -nın|The colour *of* the car is red.
+office|n|ˈɔːfɪs|ofis|I called at his *office* yesterday.
+pocket|n|ˈpɑːkət|cep|I have some coins in my *pocket*.
+push|v|pʊʃ|itmek|Can you *push* the door open?
+tree|n|triː|ağaç|The monkey climbed up a *tree*.
+writer|n|ˈraɪtɚ|yazar|I'm not much of a *writer*.
+as|prep|æz|olarak; gibi|She works *as* a nurse.
+autumn|n|ˈɔːtəm|sonbahar|The leaves fall in *autumn*.
+boy|n|bɔɪ|erkek çocuk|Every *boy* and girl knows him.
+camp|n|kæmp|kamp|Let me show you our *camp*.
+following|adj|ˈfɑːloʊɪŋ|sonraki, izleyen|They started out the *following* day.
+ghost|n|ɡoʊst|hayalet|Do you believe in *ghosts*?
+glad|adj|ɡlæd|memnun|I'm very *glad* to hear that.
+gray|adj/n|ɡreɪ|gri|I picked out the *gray* hat.
+handsome|adj|ˈhænsəm|yakışıklı|You get more *handsome* every year.
+information|n|ˌɪnfɚˈmeɪʃən|bilgi|Please keep this *information* to yourself.
+poor|adj|puːr|fakir, yoksul|They were too *poor* to buy a car.
+potato|n|pəˈteɪˌtoʊ|patates|I'm not eating this *potato* salad.
+should|v|ʃʊd|-meli (tavsiye)|We *should* look after our parents.
+shoulder|n|ˈʃoʊldɚ|omuz|I got hurt in the *shoulder*.
+television|n|ˈteləˌvɪʒən|televizyon|May I turn on the *television*?
+activity|n|ækˈtɪvəti|etkinlik|Swimming is my favourite *activity*.
+article|n|ˈɑːrtəkəl|makale, yazı|I read an interesting *article* today.
+beach|n|biːtʃ|plaj, sahil|Children love playing on the *beach*.
+but|conj|bʌt|ama, fakat|I'm sorry, *but* he isn't home.
+fan|n|fæn|vantilatör; hayran|I'm a big *fan* of this band.
+fishing|n|ˈfɪʃɪŋ|balık tutma|He went on a *fishing* trip.
+group|n|ɡruːp|grup|I'd like to join your *group*.
+hurry|n|ˈhɝːi|acele|I'm in a *hurry*.
+lunch|n|lʌntʃ|öğle yemeği|What did you have for *lunch*?
+mouth|n|maʊθ|ağız|Open your *mouth*, please.
+nice|adj|naɪs|hoş, güzel|You look *nice* in that dress.
+once|adv|wʌns|bir kez|I go to the gym *once* a week.
+owner|n|ˈoʊnɚ|sahip|I'm the *owner* of this restaurant.
+pen|n|pen|tükenmez kalem|Please give this *pen* to me.
+prince|n|prɪns|prens|The *prince* wants a white horse.
+sunshine|n|ˈsʌnˌʃaɪn|güneş ışığı|This room doesn't get much *sunshine*.
+under|prep|ˈʌndɚ|altında|The cat is *under* the bed.
+vegetable|n|ˈvedʒtəbəl|sebze|We went into the *vegetable* garden.
+box|n|bɑːks|kutu|She put it in the *box*.
+by|prep|baɪ|ile; yanında|I go to work *by* bus.
+cold|adj/n|koʊld|soğuk; nezle|It's very *cold* outside.
+college|n|ˈkɑːlɪdʒ|üniversite, yüksekokul|My sister became a *college* student.
+cream|n|kriːm|krema, krem|Do you take *cream* in your coffee?
+cup|n|kʌp|fincan|Would you like a *cup* of tea?
+feed|v|fiːd|beslemek|Let's *feed* the children first.
+festival|n|ˈfestəvəl|festival, şenlik|The *festival* came to an end.
+four|num|fɔːr|dört|There are *four* people in my family.
+grandfather|n|ˈɡrændˌfɑːðɚ|büyükbaba, dede|My *grandfather* is eighty years old.
+guitar|n|ɡɪˈtɑːr|gitar|He can play the *guitar*.
+language|n|ˈlæŋɡwədʒ|dil|How many *languages* do you speak?
+living room|n|ˈlɪvɪŋ ruːm|oturma odası|Don't play in the *living room*.
+picnic|n|ˈpɪkˌnɪk|piknik|How about going on a *picnic*?
+soon|adv|suːn|yakında, birazdan|I hope to see you *soon*.
+store|n|stɔːr|mağaza, dükkân|The *store* opens for business tomorrow.
+suggestion|n|səˈdʒestʃən|öneri|We'll go along with your *suggestion*.
+surprise|n|sɚˈpraɪz|sürpriz|I've got a *surprise* for you.
+test|n|test|test, sınav|We have a maths *test* tomorrow.
+think|v|θɪŋk|düşünmek|I *think* it's going to rain.
+big|adj|bɪɡ|büyük|She owns a very *big* house.
+blow|v|bloʊ|üflemek, esmek|The wind is *blowing* hard.
+butterfly|n|ˈbʌtɚˌflaɪ|kelebek|The *butterfly* landed on the hand.
+coach|n|koʊtʃ|koç, antrenör|The *coach* gave me some advice.
+correct|adj|kəˈrekt|doğru|This sentence seems *correct* to me.
+course|n|kɔːrs|kurs, ders|I'm taking an English *course*.
+drink|n/v|drɪŋk|içecek; içmek|What would you like to *drink*?
+great|adj|ɡreɪt|harika, büyük|You look *great* in this photo!
+hers|pron|hɝːz|onunki (kadın)|This umbrella is *hers*.
+hi|ünl|haɪ|merhaba, selam|*Hi*, nice to meet you!
+mom|n|mɑːm|anne|Can your *mom* drive a car?
+o'clock|adv|əˈklɑːk|saat (tam)|The movie starts at ten *o'clock*.
+parent|n|ˈperənt|anne ya da baba, ebeveyn|My *parents* are at work.
+photo|n|ˈfoʊˌtoʊ|fotoğraf|That's a *photo* of my sister.
+pink|adj|pɪŋk|pembe|She is wearing a *pink* dress.
+so|conj|soʊ|bu yüzden; çok|It was late, *so* we went home.
+yesterday|adv|ˈjestɚˌdeɪ|dün|Not every student went there *yesterday*.
+apple|n|ˈæpəl|elma|I eat an *apple* every day.
+computer|n|kəmˈpjuːtɚ|bilgisayar|Only she can use the *computer*.
+doll|n|dɑːl|oyuncak bebek|I'd like to buy this *doll*.
+guy|n|ɡaɪ|adam|He's a nice *guy*.
+heart|n|hɑːrt|kalp|My *heart* is beating fast.
+jump|v|dʒʌmp|zıplamak, atlamak|See how far you can *jump*.
+line|n|laɪn|çizgi; sıra|Draw a *line* under the word.
+neighbor|n|ˈneɪbɚ|komşu|I invited my *neighbor* to breakfast.
+nine|num|naɪn|dokuz|The shop opens at *nine*.
+on|prep|ɑːn|üzerinde, üstünde|The keys are *on* the table.
+pardon|ünl|ˈpɑːrdən|af, özür|*Pardon*, what did you say?
+shower|n|ˈʃaʊɚ|duş|I take a *shower* every morning.
+sunny|adj|ˈsʌni|güneşli|It's a *sunny* day today.
+swimming pool|n|ˈswɪmɪŋ puːl|yüzme havuzu|He jumped into the *swimming pool*.
+theater|n|ˈθiːətɚ|tiyatro|He loves going to the *theater*.
+which|det/pron|wɪtʃ|hangi|*Which* bag is yours?
+after|prep|ˈæftɚ|-den sonra|I go home *after* school.
+bad|adj|bæd|kötü|I had a *bad* day yesterday.
+bank|n|bæŋk|banka|The *bank* keeps money for people.
+bat|n|bæt|yarasa|A *bat* flies at night.
+bicycle|n|ˈbaɪsɪkəl|bisiklet|Keep your hands off my *bicycle*.
+brain|n|breɪn|beyin|The *brain* controls the body.
+family|n|ˈfæməli|aile|I'd like to call my *family*.
+food|n|fuːd|yiyecek, yemek|I ate too much *food* yesterday.
+her|det/pron|hɝː|onu, ona; onun (kadın)|That is *her* bag.
+hour|n|ˈaʊɚ|saat (60 dakika)|It stopped snowing an *hour* ago.
+in|prep|ɪn|içinde, -de, -da|The milk is *in* the fridge.
+point|n|pɔɪnt|nokta; puan|Our team won by two *points*.
+rude|adj|ruːd|kaba|Pardon me for being so *rude*.
+twenty|num|ˈtwenti|yirmi|I'll call back in *twenty* minutes.
+us|pron|ʌs|bizi, bize|Let *us* know when you'll arrive.
+vote|n|voʊt|oy|Let's put it to a *vote*.
+water|n|ˈwɔːtɚ|su|Give me a little more *water*.
+bar|n|bɑːr|bar|Let's go to the *bar* now.
+behind|adv/prep|bɪˈhaɪnd|arkasında|The boy hid *behind* the door.
+board|n|bɔːrd|tahta, pano|Can you please clean the *board*?
+boyfriend|n|ˈbɔɪˌfrend|erkek arkadaş|I never want for a *boyfriend*.
+celebrate|v|ˈseləˌbreɪt|kutlamak|We *celebrate* the New Year together.
+credit card|n|ˈkredət kɑːrd|kredi kartı|Can I use my *credit card*?
+dry|adj|draɪ|kuru|My clothes are *dry* now.
+each other|pron|iːtʃ ˈʌðɚ|birbiri|The sisters look like *each other*.
+girlfriend|n|ˈɡɝːlˌfrend|kız arkadaş|I enjoyed talking with my *girlfriend*.
+hair|n|her|saç|She has long *hair*.
+his|det/pron|hɪz|onun (erkek)|*His* name is easy to remember.
+holiday|n|ˈhɑːləˌdeɪ|tatil|The *holiday* ended all too soon.
+husband|n|ˈhʌzbənd|koca, eş|Would you call up my *husband*?
+island|n|ˈaɪlənd|ada|They live on a small *island*.
+life|n|laɪf|hayat, yaşam|He had a long and happy *life*.
+minute|n|ˈmɪnət|dakika|Now just hold on a *minute*.
+number|n|ˈnʌmbɚ|sayı, numara|What's your phone *number*?
+painting|n|ˈpeɪntɪŋ|resim, tablo|This *painting* is very famous.
+quickly|adv|ˈkwɪkli|hızla, çabucak|He ran *quickly* to the door.
+sick|adj|sɪk|hasta|Excuse me, but I feel *sick*.
+song|n|sɔːŋ|şarkı|Sing the *song* once more, please.
+technology|n|tekˈnɑːlədʒi|teknoloji|This *technology* shows great promise.
+wall|n|wɔːl|duvar|There is a picture on the *wall*.
+about|adv/prep|əˈbaʊt|yaklaşık; hakkında|This book is *about* animals.
+add|v|æd|eklemek|Please *add* some salt to the soup.
+age|n|eɪdʒ|yaş|We are the same *age*.
+always|adv|ˈɔːlˌweɪz|her zaman, daima|I've *always* wanted to meet you.
+biscuit|n|ˈbɪskət|bisküvi|Would you like a *biscuit* with your tea?
+email|n|iˈmeɪl|e-posta|I sent an *email* to you.
+everyday|adj|ˌevriˈdeɪ|günlük, sıradan|Tell me about your *everyday* life.
+eye|n|aɪ|göz|She has green *eyes*.
+farm|n|fɑːrm|çiftlik|I grew up on a *farm*.
+file|n|faɪl|dosya|You saw the *file*, didn't you?
+grape|n|ɡreɪp|üzüm|This *grape* juice looks beautiful.
+greet|v|ɡriːt|selamlamak|We got up to *greet* them.
+leader|n|ˈliːdɚ|lider, önder|I'm the *leader* of this team.
+new|adj|nuː|yeni|I bought a *new* phone.
+noise|n|nɔɪz|gürültü, ses|Can you keep the *noise* down?
+pig|n|pɪɡ|domuz|There are ten *pigs* on the farm.
+post|n|poʊst|posta|The letter came in the *post*.
+rice|n|raɪs|pirinç, pilav|We eat *rice* with chicken.
+teacher|n|ˈtiːtʃɚ|öğretmen|Please remember me to your *teacher*.
+thanks|n|θæŋks|teşekkürler|*Thanks* for your help.
+tomato|n|təˈmeɪˌtoʊ|domates|She cut a *tomato* into slices.
+wear|v|wer|giymek, takmak|She often *wears* a hat.
+catch|v|kætʃ|yakalamak|Try to *catch* the ball.
+chicken|n|ˈtʃɪkən|tavuk|Would you like half a *chicken*?
+exciting|adj|ɪkˈsaɪtɪŋ|heyecan verici|I found the game very *exciting*.
+exercise|v|ˈeksɚˌsaɪz|egzersiz yapmak|I'm going to *exercise* every day.
+face|n|feɪs|yüz|Wash your *face* and hands.
+favorite|adj/n|ˈfeɪvərɪt|en sevilen, favori|What's your *favorite* colour?
+football|n|ˈfʊtˌbɔːl|futbol|They're part of a *football* team.
+large|adj|lɑːrdʒ|büyük, geniş|They live in a *large* house.
+monkey|n|ˈmʌŋki|maymun|Her boyfriend looks like a *monkey*.
+notebook|n|ˈnoʊtˌbʊk|defter|Write these words in your *notebook*.
+one|det/num|wʌn|bir|I have *one* sister.
+only|adj/adv|ˈoʊnli|sadece, yalnızca|I have *only* ten dollars.
+smoke|n|smoʊk|duman|The *smoke* made our eyes water.
+story|n|ˈstɔːri|hikâye|A friend told me that *story*.
+strong|adj|strɔːŋ|güçlü|My brother is very *strong*.
+ten|num|ten|on|It's already *ten* o'clock at night.
+body|n|ˈbɑːdi|vücut, beden|Water is good for your *body*.
+breathe|v|briːð|nefes almak|It's not possible to *breathe* here.
+candy|n|ˈkændi|şekerleme|You shouldn't eat too much *candy*.
+care|n|ker|özen, dikkat|Please take more *care* in the future.
+cop|n|kɑːp|polis|The *cop* stopped the car.
+cow|n|kaʊ|inek|The *cow* gives us milk.
+front|n|frʌnt|ön|There is a tree in *front* of the house.
+funny|adj|ˈfʌni|komik|You look *funny* in the hat.
+hat|n|hæt|şapka|She is wearing a red *hat*.
+he|pron|hiː|o (erkek)|*He* is my brother.
+head|n|hed|baş, kafa|My *head* hurts.
+kitchen|n|ˈkɪtʃən|mutfak|I'll clean up the *kitchen* later.
+mobile phone|n|ˈmoʊbəl foʊn|cep telefonu|Can I borrow your *mobile phone*?
+present|n|ˈprezənt|hediye|I bought a *present* for my sister.
+seat|n|siːt|koltuk, oturacak yer|Is this *seat* free?
+smell|n|smel|koku|What's that *smell*?
+true|adj|truː|doğru, gerçek|Is that story *true*?
+type|n|taɪp|tür, tip|What *type* of music do you like?
+wake|v|weɪk|uyanmak, uyandırmak|I *wake* up at seven.
+wash|n/v|wɑːʃ|yıkamak|I *wash* my face every morning.
+well|adj/adv|wel|iyi, iyice|You speak English *well*.
+your|det|jɔːr|senin, sizin|Is this *your* phone?
+back|adv/n|bæk|geri, arka; sırt|My *back* hurts.
+club|n|klʌb|kulüp|He's going to join our *club*.
+design|n|dɪˈzaɪn|tasarım|I've never seen this *design* before.
+evening|n|ˈiːvnɪŋ|akşam|We arrived here in the *evening*.
+fairy|n|ˈferi|peri|The *fairy* gave her three wishes.
+fine|adj|faɪn|iyi|I'm *fine*, thank you.
+gift|n|ɡɪft|hediye|He thanked me for the *gift*.
+movie|n|ˈmuːvi|film|How about going to a *movie*?
+must|v|mʌst|-meli, zorunda olmak|You *must* keep your shoes clean.
+or|conj|ɔːr|veya, ya da|Do you want tea *or* coffee?
+park|n|pɑːrk|park|We played football in the *park*.
+review|n|riːˈvjuː|değerlendirme, yorum|I'd like to leave a *review*.
+tea|n|tiː|çay|Would you like some more *tea*?
+the|det|ðə|belirli tanımlık (o, bilinen)|Close *the* door, please.
+these|det/pron|ðiːz|bunlar, bu|*These* shoes are too small.
+turn|n/v|tɝːn|dönmek; sıra|*Turn* left at the corner.
+war|n|wɔːr|savaş|The *war* began three years later.
+where|adv/conj|wer|nerede, nereye|*Where* do you live?
+baby|n|ˈbeɪbi|bebek|The *baby* kept crying all night.
+bag|n|bæɡ|çanta|You may leave your *bag* here.
+bed|n|bed|yatak|My *bed* is very comfortable.
+black|adj/n|blæk|siyah|He put on the *black* coat.
+business|n|ˈbɪznəs|iş, ticaret|He has a small *business*.
+cloth|n|klɔːθ|bez, kumaş|Clean the table with this *cloth*.
+doctor|n|ˈdɑːktɚ|doktor|Could you call a *doctor*, please?
+dollar|n|ˈdɑːlɚ|dolar|Can you lend me a *dollar*?
+door|n|dɔːr|kapı|Would you mind closing the *door*?
+frog|n|frɑːɡ|kurbağa|The *frog* turned into a prince.
+if|conj|ɪf|eğer|Correct my spelling *if* it's wrong.
+milk|n|mɪlk|süt|Will you warm the *milk*, please?
+page|n|peɪdʒ|sayfa|Open your books to *page* ten.
+pizza|n|ˈpiːtsə|pizza|We ate *pizza* last night.
+sorry|adj|ˈsɑːri|üzgün; özür dilerim|I'm *sorry* I'm late.
+star|n|stɑːr|yıldız|I can see many *stars* in the sky.
+stay|v|steɪ|kalmak|I'm sorry, I can't *stay* long.
+terrible|adj|ˈterəbəl|berbat, korkunç|The weather was *terrible*.
+volleyball|n|ˈvɑːliˌbɔːl|voleybol|He's a *volleyball* player, isn't he?
+window|n|ˈwɪndoʊ|pencere|Would you please open the *window*?
+write|v|raɪt|yazmak|I need something to *write* with.
+ball|n|bɔːl|top|Throw the *ball* back to me.
+because|conj|bɪˈkɔːz|çünkü, -dığı için|I'm tired *because* I worked all day.
+bowl|n|boʊl|kâse|I have a *bowl* of soup every day.
+lot|adv/pron|lɑːt|çok (a lot of)|She has a *lot* of friends.
+name|n|neɪm|ad, isim|What's your *name*?
+personal|adj|ˈpɝːsɪnəl|kişisel, özel|Can I ask a *personal* question?
+smoking|n|ˈsmoʊkɪŋ|sigara içme|*Smoking* is bad for your health.
+successful|adj|səkˈsesfəl|başarılı|She is a *successful* lawyer.

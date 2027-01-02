@@ -1,0 +1,776 @@
+adverse|adj|ˈædvɜːs|olumsuz, ters|The match was cancelled due to *adverse* weather.
+albeit|conj|ˌɔːlˈbiːɪt|her ne kadar ... olsa da|He accepted the offer, *albeit* reluctantly.
+alleviate|v|əˈliːvieɪt|hafifletmek|This cream should *alleviate* the pain.
+ambiguous|adj|æmˈbɪɡjuəs|belirsiz, iki anlamlı|The wording of the contract is *ambiguous*.
+arbitrary|adj|ˈɑːbɪtrəri|keyfî, rastgele|The choice of date was completely *arbitrary*.
+articulate|v/adj|ɑːˈtɪkjuleɪt|net ifade etmek; düzgün konuşan|She struggled to *articulate* what was bothering her.
+coherent|adj|kəʊˈhɪərənt|tutarlı, anlaşılır|The essay lacks a *coherent* structure.
+coincide|v|ˌkəʊɪnˈsaɪd|aynı zamana denk gelmek|My visit *coincided* with the festival.
+compelling|adj|kəmˈpelɪŋ|ikna edici, sürükleyici|She made a *compelling* case for change.
+comply|v|kəmˈplaɪ|uymak|All firms must *comply* with the new law.
+comprehensive|adj|ˌkɒmprɪˈhensɪv|kapsamlı|The guide offers *comprehensive* advice for beginners.
+concede|v|kənˈsiːd|kabul etmek, ödün vermek|He *conceded* that she had a point.
+conceive|v|kənˈsiːv|tasarlamak, düşünmek|It is hard to *conceive* of life without electricity.
+contemplate|v|ˈkɒntəmpleɪt|derin düşünmek, tasarlamak|He is *contemplating* early retirement.
+contend|v|kənˈtend|ileri sürmek; mücadele etmek|Critics *contend* that the policy has failed.
+conversely|adv|ˈkɒnvɜːsli|tersine|Demand may rise or, *conversely*, disappear altogether.
+deteriorate|v|dɪˈtɪəriəreɪt|kötüleşmek|Her health *deteriorated* rapidly over the winter.
+discrepancy|n|dɪˈskrepənsi|tutarsızlık, fark|There's a *discrepancy* between the two reports.
+elaborate|v/adj|ɪˈlæbəreɪt|ayrıntılandırmak; ayrıntılı|Could you *elaborate* on that last point?
+elicit|v|ɪˈlɪsɪt|(tepki, bilgi) ortaya çıkarmak|The question *elicited* an angry response.
+endeavour|n/v|ɪnˈdevə|çaba, girişim; gayret etmek|Writing a novel is an ambitious *endeavour*.
+exacerbate|v|ɪɡˈzæsəbeɪt|kötüleştirmek, şiddetlendirmek|The delay only *exacerbated* the problem.
+explicit|adj|ɪkˈsplɪsɪt|açık, net|She gave us *explicit* instructions not to touch it.
+feasible|adj|ˈfiːzəbl|yapılabilir, uygulanabilir|It isn't *feasible* to finish by Monday.
+fluctuate|v|ˈflʌktʃueɪt|dalgalanmak|Petrol prices *fluctuate* from week to week.
+hinder|v|ˈhɪndə|engellemek, geciktirmek|Heavy rain *hindered* the rescue work.
+hypothesis|n|haɪˈpɒθəsɪs|hipotez|The results support our *hypothesis*.
+implicit|adj|ɪmˈplɪsɪt|örtük, dolaylı|There was an *implicit* threat in his words.
+incentive|n|ɪnˈsentɪv|teşvik|Workers have no *incentive* to stay longer.
+inherent|adj|ɪnˈherənt|doğasında olan|There are risks *inherent* in any investment.
+intricate|adj|ˈɪntrɪkət|karmaşık, ince detaylı|The carpet has an *intricate* pattern.
+jeopardize|v|ˈdʒepədaɪz|tehlikeye atmak|One mistake could *jeopardize* the whole project.
+mitigate|v|ˈmɪtɪɡeɪt|hafifletmek, azaltmak|Trees help to *mitigate* the effects of heat.
+nuance|n|ˈnjuːɑːns|nüans, ince fark|Translation often loses the *nuances* of the original.
+obsolete|adj|ˈɒbsəliːt|modası geçmiş, kullanılmayan|The software became *obsolete* within five years.
+ongoing|adj|ˈɒnɡəʊɪŋ|devam eden|There is an *ongoing* debate about remote work.
+paramount|adj|ˈpærəmaʊnt|en önemli|In an operating theatre, hygiene is *paramount*.
+plausible|adj|ˈplɔːzəbl|akla yatkın|His excuse sounded perfectly *plausible*.
+pragmatic|adj|præɡˈmætɪk|pragmatik, gerçekçi|We need a *pragmatic* solution, not a perfect one.
+precede|v|prɪˈsiːd|önce gelmek|A short speech *preceded* the concert.
+prevail|v|prɪˈveɪl|galip gelmek; yaygın olmak|In the end, common sense *prevailed*.
+profound|adj|prəˈfaʊnd|derin|The book had a *profound* effect on me.
+prompt|v/adj|prɒmpt|teşvik etmek, yol açmak; hızlı|What *prompted* you to change careers?
+reconcile|v|ˈrekənsaɪl|uzlaştırmak, bağdaştırmak|It's hard to *reconcile* these two views.
+redundant|adj|rɪˈdʌndənt|gereksiz; işten çıkarılmış|The second paragraph is *redundant*.
+reinforce|v|ˌriːɪnˈfɔːs|pekiştirmek, güçlendirmek|Each review *reinforces* the memory.
+resilient|adj|rɪˈzɪliənt|dirençli, çabuk toparlanan|Children are often more *resilient* than adults.
+rigorous|adj|ˈrɪɡərəs|titiz, sıkı|All toys go through *rigorous* safety tests.
+scrutiny|n|ˈskruːtəni|yakından inceleme|His claims didn't survive close *scrutiny*.
+speculate|v|ˈspekjuleɪt|tahmin yürütmek|I'd rather not *speculate* about the cause.
+spontaneous|adj|spɒnˈteɪniəs|kendiliğinden, anlık|We made a *spontaneous* decision to go to Rome.
+straightforward|adj|ˌstreɪtˈfɔːwəd|basit, açık|Installing the app is quite *straightforward*.
+superficial|adj|ˌsuːpəˈfɪʃl|yüzeysel|The article gives only a *superficial* analysis.
+tentative|adj|ˈtentətɪv|kesin olmayan, geçici|We've made *tentative* plans for July.
+ubiquitous|adj|juːˈbɪkwɪtəs|her yerde bulunan|Smartphones are now *ubiquitous*.
+unprecedented|adj|ʌnˈpresɪdentɪd|eşi görülmemiş|The storm caused *unprecedented* flooding.
+verify|v|ˈverɪfaɪ|doğrulamak|Please *verify* your email address.
+viable|adj|ˈvaɪəbl|uygulanabilir, sürdürülebilir|Is solar power a *viable* option here?
+warrant|v|ˈwɒrənt|gerektirmek, haklı kılmak|The issue doesn't *warrant* a full meeting.
+yield|v/n|jiːld|(sonuç) vermek; verim|The experiment *yielded* some surprising results.
+sanctity|n|ˈsæŋktɪti|kutsallık|The *sanctity* of this space is absolute.
+dynamically|adv|daɪˈnæmɪˌkliː|dinamik olarak|These statistics don't need to be *dynamically* updated.
+naturalness|n|ˈnætʃərəlnəs|doğallık|The secret of her beauty is her *naturalness*.
+darkroom|n|ˈdɑːrˌkruːm|karanlık oda|What are you looking for in the *darkroom*?
+induct|v|ɪnˈdʌkt|göreve almak, üye yapmak|You can all be *inducted* into the new administration.
+formulate|v|ˈfɔːrmjəˌleɪt|ifade etmek, formüle etmek|I *formulated* it wrongly.
+headstrong|adj|ˈhedˌstrɔːŋ|dik başlı|I never thought he was so *headstrong*.
+brainwashing|n|ˈbreɪnˌwɑːʃɪŋ|beyin yıkama|Some people think that advertising is a form of *brainwashing*.
+washtub|n|ˈwɑːʃˌtʌb|çamaşır leğeni|He put the clothes in the *washtub*.
+viciously|adv|ˈvɪʃəsli|vahşice|The creature *viciously* attacked the dog.
+upheaval|n|ʌpˈhiːvəl|büyük değişim, altüst oluş|The country was in a state of *upheaval*.
+shortlist|v/n|ˈʃɔːrtˌlɪst|son aday listesi|Only two applicants made it onto the *shortlist*.
+pertain to|v|pɚˈteɪn tuː|ilgili olmak|That sentence doesn't *pertain to* you.
+repellant|n/adj|rɪˈpelənt|kovucu (sinek vb.)|I need some mosquito *repellant*.
+aqua|adj|ˈækwə|açık mavi-yeşil|She wore a dress in a soft *aqua* color.
+roundup|n|ˈraʊnˌdʌp|özet, toparlama|The evening news began with a *roundup* of the day's top headlines.
+conscientiously|adv|ˌkɑːntʃiˈentʃəsli|titizlikle|*Conscientiously* save money for one's old age.
+victoriously|adv|vɪkˈtɔːriəsli|zaferle|We *victoriously* accept all your terms.
+artistically|adv|ɑːrˈtɪstɪkli|sanatsal biçimde|The food is always arranged so *artistically*.
+ceaseless|adj|ˈsiːslɪs|aralıksız|The noise was *ceaseless*.
+divergent|adj|daɪˈvɝːdʒənt|farklı yönlere giden|These two lines are *divergent*.
+plausibility|n|ˌplɔːzɪˈbɪlɪti|akla yatkınlık|*Plausibility* changes with different circumstances.
+scornfully|adv|ˈskɔːrnfəli|küçümseyerek|All *scornfully* laughed at him.
+animatedly|adv|ˈænɪˌmeɪtɪdli|hararetle|They chatted *animatedly* over cups of steaming tea.
+rudimentary|adj|ˌruːdəˈmentəri|ilkel, temel düzeyde|He has only a *rudimentary* knowledge of French.
+insecurely|adv|ˌɪnsɪˈkjʊrli|güvensiz biçimde|The *insecurely* anchored rope cost the mountaineer his life.
+oversee|v|ˈoʊvɚˌsiː|denetlemek, yönetmek|I really think we can *oversee* this.
+possessor|n|pəˈzesɚ|sahip|Knowledge is a treasure that goes everywhere with its *possessor*.
+impersonation|n|ˌɪmpɚsəˈneɪʃən|taklit|I'm not very good at *impersonations*.
+desertion|n|dɪˈzɝːʃən|firar, terk|The soldier was punished for *desertion*.
+toughness|n|ˈtʌfnəs|sertlik, dayanıklılık|Beyond his mask of *toughness* lies infinite depth.
+conditionally|adv|kənˈdɪʃənəli|koşullu olarak|I will *conditionally* agree to the proposal.
+remedial|adj|rɪˈmiːdiəl|telafi edici, destek (dersi)|She failed the math test, so she had to take a *remedial* class.
+dutifully|adv|ˈduːtifəli|görev bilinciyle|The altar boy *dutifully* followed the priest.
+eclectic|adj/n|ɪˈklektɪk|çeşitli, seçmeci|I have an *eclectic* taste in music.
+amply|adv|ˈæmpli|fazlasıyla|I've spoken *amply* about the project.
+blankness|n|ˈblæŋknəs|boşluk, ifadesizlik|The disappointment was followed by an interval of *blankness*.
+exuberance|n|ɪɡˈzuːbərəns|taşkın neşe|What *exuberance* in gesture and tone!
+interjection|n|ˌɪntɚˈdʒekʃən|ünlem; araya girme|His *interjection* prompts wry laughs and nervousness.
+wickedly|adv|ˈwɪkɪdli|kötü niyetle, hınzırca|The old woman looked at me *wickedly* and suspiciously.
+buffoon|n|bəˈfuːn|soytarı|He's just a *buffoon*.
+blithely|adv|ˈblaɪθli|umursamazca|They *blithely* ignored the rules, thinking they wouldn't face consequences.
+zany|adj|ˈzeɪni|çılgınca komik|He always had a *zany* sense of humor.
+verve|n|vɝːv|canlılık, coşku|Her *verve* stayed with her well into her old age.
+poetess|n|ˈpoʊətəs|kadın şair|He awarded the *poetess*.
+engrossing|adj|ɪnˈɡroʊsɪŋ|sürükleyici|Technological changes have made video games much more *engrossing*.
+rendering|n|ˈrendərɪŋ|yorum, çizim|The artist made a *rendering* of the new building.
+apprenticeship|n|əˈprentəsˌʃɪp|çıraklık|I'm going to do an *apprenticeship*.
+paternalistic|adj|pəˌtɝːnəˈlɪstɪk|aşırı korumacı, ataerkil tavırlı|This law is *paternalistic*.
+symptomatic|adj|ˌsɪmptəˈmætɪk|belirti gösteren|Only *symptomatic* patients were tested.
+latent|adj|ˈleɪtənt|gizli, örtük|You have a *latent* problem here that will cause trouble in the future.
+fiddly|adj|ˈfɪdli|uğraştırıcı, ince iş isteyen|It's a *fiddly* job which requires a lot of patience.
+fragmentation|n|ˌfræɡmənˈteɪʃən|parçalanma|The old document's *fragmentation* makes it difficult to read the text.
+fiend|n|fiːnd|iblis|His angelic face hid the *fiend* within.
+demise|n|dɪˈmaɪz|son, ölüm|The scandal led to the *demise* of the company.
+overdraft|v/n|ˈoʊvɚˌdræft|eksi bakiye, kredili hesap|I don't want to end up having to pay an *overdraft* fee.
+verandah|n|vəˈrændə|veranda|I usually read on the *verandah*.
+versatility|n|ˌvɝːsəˈtɪləti|çok yönlülük|The advantage of our method lies in its simplicity and *versatility*.
+dislodge|v|dɪˈslɑːdʒ|yerinden çıkarmak|The blow of the hammer was enough to *dislodge* the loose brick.
+plummet|v|ˈplʌmət|hızla düşmek|Sales will surely *plummet* without this change.
+demographic|adj/n|ˌdeməˈɡræfɪk|demografik|The country's *demographics* are changing.
+socialization|n|ˌsoʊʃəlɪˈzeɪʃən|sosyalleşme|School plays a big role in the *socialization* of children.
+restorative|adj|rəˈstɔːrətɪv|onarıcı, güçlendirici|Include *restorative* yoga for relaxation and recovery.
+credibly|adv|ˈkredəbli|inandırıcı biçimde|Can the president *credibly* commit to that?
+acutely|adv|əˈkjuːtli|son derece, keskin biçimde|I'm *acutely* aware of my limitations.
+wizened|adj|ˈwaɪzənd|kırış kırış, buruşuk|The old man had a *wizened* face.
+folktale|n|ˈfoʊkˌteɪl|halk masalı|I bought a book of *folktales*.
+insubordinate|adj|ˌɪnsəˈbɔːrdənət|itaatsiz|Why are you so *insubordinate* to your boss?
+riveting|adj|ˈrɪvətɪŋ|sürükleyici|It's a *riveting* story.
+scathing|adj|ˈskeɪðɪŋ|çok sert, yerici|Her *scathing* putdown made it clear what she thought of his comments.
+exhilaration|n|ɪɡˌzɪləˈreɪʃən|coşku|*Exhilaration* filled her as she raced down the street.
+physicality|n|ˌfɪzɪˈkæləti|fizikselliğe dayanma|The dancer is known for the *physicality* of her style.
+dramatist|n|ˈdrɑːmətɪst|oyun yazarı|He is a *dramatist*.
+characterization|n|ˌkerəktərɪˈzeɪʃən|karakter çizimi, niteleme|I don't think that's a very accurate *characterization* of his point of view.
+quirky|adj/n|ˈkwɝːki|kendine özgü, ilginç biçimde tuhaf|You possess a lot of *quirky* thoughts.
+monotonously|adv|məˈnɑːtənəsli|tekdüze biçimde|They counted on *monotonously* to fifty.
+salivate|v|ˈsæləˌveɪt|ağzı sulanmak|The patient began to *salivate* profusely after taking the medication.
+bulk up|v|bʌlk ʌp|kas yapmak, kilo almak|I totally need to *bulk up*.
+oddity|n|ˈɑːdəti|tuhaflık|That explains your many *oddities*.
+psyche|n|ˈsaɪki|ruh, zihin|The book explores the human *psyche*.
+effortless|adj|ˈefɚtləs|zahmetsiz|Her reply was *effortless*.
+geological|adj|dʒiːəˈlɑːdʒɪkəl|jeolojik|Can you give me a *geological* explanation of lava?
+tactfully|adv|ˈtæktfəli|incelikle|He made his suggestion very *tactfully*.
+unmanageable|adj|ʌnˈmænɪdʒəbəl|başa çıkılamaz|They were *unmanageable* pupils.
+extortion|n|ekˈstɔːrʃən|haraç, şantajla para alma|I consider that *extortion*.
+disdain|n/v|dɪsˈdeɪn|küçümseme; küçümsemek|She looked at him with *disdain*.
+wrangle|n|ˈræŋɡəl|çekişme, ağız dalaşı|This contract dispute turned into a legal *wrangle*.
+neglectful|adj|nɪˈɡlektfəl|ihmalkâr|Nowadays many college students are *neglectful* of their studies.
+prospective|adj|prəˈspektɪv|olası, müstakbel|The company invited their *prospective* customers to the party.
+ploy|n|plɔɪ|oyun, hile|His *ploy* almost succeeded.
+inexhaustible|adj|ˌɪnɪɡˈzɔːstəbəl|tükenmez|Books are *inexhaustible* sources of knowledge.
+bearded|adj|ˈbɪrdəd|sakallı|A *bearded* man opened the door.
+ceaselessly|adv|ˈsiːzləsli|durmaksızın|The rain fell *ceaselessly* for three days.
+dispensary|n|dɪˈspensəri|dispanser, hastane eczanesi|The nurse got the medicine from the *dispensary*.
+superficially|adv|ˈsuːpɚˌfɪʃəli|yüzeysel olarak|Don't treat such serious subjects so *superficially*.
+quip|n/v|kwɪp|nükteli söz|That *quip* was just not funny enough.
+instinctive|adj|ɪnˈstɪŋktɪv|içgüdüsel|All forms of life have an *instinctive* urge to survive.
+stiffen|v|ˈstɪfən|sertleşmek, gerilmek|The cold made his fingers *stiffen*.
+aimless|adj|ˈeɪmləs|amaçsız|His existence seemed to be *aimless*.
+obscurely|adv|əbˈskjʊrli|anlaşılmaz biçimde|Mark writes *obscurely* in his academic papers.
+transatlantic|adj|ˌtrænzətˈlæntɪk|Atlantik ötesi|What's your opinion about a *transatlantic* tunnel?
+pinnacle|n|ˈpɪnəkəl|doruk|It's the *pinnacle* of luxury.
+structurally|adv|ˈstrʌktʃərəli|yapısal olarak|*Structurally* it's in good shape.
+sedentary|adj|ˈsedənˌteri|hareketsiz, oturarak geçen|Many people lead a *sedentary* life, which can lead to weight gain.
+retention|n|riˈtenʃən|akılda tutma, elde tutma|Language learning stimulates brain activity and improves memory *retention*.
+repute|n|riˈpjuːt|ün, nam|He is a scientist of international *repute*.
+conditional|adj|kənˈdɪʃənəl|koşullu|The job offer is *conditional* on a health check.
+supple|adj|ˈsʌpəl|esnek, yumuşak|Through the practice of yoga, the students' bodies became more *supple*.
+pedicure|n|ˈpedɪkjɚ|pedikür|I got a facial, a manicure and a *pedicure*.
+conjure|v|ˈkɑːndʒɚ|gözünde canlandırmak; sihirle çıkarmak|The smell *conjured* up memories of her childhood.
+fabulously|adv|ˈfæbjuːləsli|harika biçimde|These clothes suit you *fabulously*.
+imp|n|ɪmp|yaramaz çocuk, küçük şeytan|The little *imp* hid my shoes.
+tantamount|adj|ˈtæntəˌmaʊnt|eş değer (to)|His request was *tantamount* to a threat.
+relapse|v/n|riˈlæps|nüksetmek; nüks|Two months later he *relapsed*.
+mythology|n|məˈθɑːləˌdʒiː|mitoloji|The otter features in *mythology* and folklore across the world.
+devotee|n|ˌdevəˈtiː|hayran, müdavim|The café is popular with *devotees* of jazz.
+salve|n|sɑːv|merhem|The nurse put some *salve* on the burn.
+motley|adj|ˈmɑːtli|karmakarışık, alacalı|A *motley* crew of educators and students gathered at the seminar.
+detriment|n|ˈdetrəmənt|zarar|That is a *detriment* to your health.
+unsustainable|adj|ˌʌnsəˈsteɪnəbəl|sürdürülemez|The current situation is *unsustainable*.
+marginal|adj|ˈmɑːrdʒənəl|çok az, önemsiz|There is only a *marginal* difference between the two.
+strapping|adj|ˈstræpɪŋ|iri yapılı, güçlü kuvvetli|He's a *strapping* young man.
+realist|n|ˈriːəlɪst|gerçekçi kişi|He's a *realist*, and doesn't believe that miracles are possible.
+realism|n|ˈriːəlɪzəm|gerçekçilik|The *realism* here is incredible.
+cost-effective|adj|kɑːst ɪˈfektɪv|uygun maliyetli|We're looking for a *cost-effective* solution.
+screenwriter|n|ˈskriːnˌraɪtɚ|senarist|He works in the film industry as a *screenwriter*.
+irate|adj|aɪˈreɪt|öfkeli|How would you deal with an *irate* customer?
+fiendishly|adv|ˈfiːndɪʃli|şeytanca|What a *fiendishly* clever plan!
+disillusionment|n|ˌdɪsɪˈluːʒənmənt|hayal kırıklığı|The war brought *disillusionment* with it.
+synopsis|n|sɪˈnɑːpsɪs|özet|I read a *synopsis* of the film.
+uninspiring|adj|ˌʌnɪnˈspaɪrɪŋ|ilham vermeyen, sönük|Normal life can feel *uninspiring*.
+paywall|n|ˈpeɪˌwɔːl|ücretli erişim duvarı|I can't read the article because of the *paywall*.
+enterprising|adj|ˈentɚˌpraɪzɪŋ|girişken|He is young and inexperienced, but quite *enterprising*.
+magnetism|n|ˈmæɡnəˌtɪzəm|manyetizma; çekicilik|An electric current can generate *magnetism*.
+tract|n|trækt|geniş arazi; sistem (beden)|Protect the respiratory *tract*.
+insubordination|n|ˌɪnsəˌbɔːrdəˈneɪʃən|itaatsizlik|I don't tolerate *insubordination*.
+gutsy|adj|ɡʌtˈsiː|yürekli|What a *gutsy* man!
+incisor|n|ɪnˈsaɪzɚ|kesici diş|The teeth in front are called the *incisors*.
+telltale|adj|ˈtelˌteɪl|ele veren|There were *telltale* signs of a fight.
+heighten|v|ˈhaɪtən|artırmak|It *heightens* our joy and our sorrow.
+succulent|n/adj|ˈsʌkjəlɪnt|sulu; sukulent|The meat was tender and *succulent*.
+compulsion|n|kəmˈpʌlʃən|zorlama, karşı konmaz istek|He felt a *compulsion* to check the door again.
+conformity|n|kənˈfɔːrməti|uygunluk, uyma|It's a simple matter of *conformity*.
+perpetuate|v|pɚˈpetʃəˌweɪt|sürdürmek, kalıcı kılmak|Every nation seeks to *perpetuate* itself.
+cleanly|adv|ˈkliːnli|temizce|The knife cut *cleanly* through the bread.
+continuity|n|ˌkɑːntəˈnuːəti|süreklilik|A son would represent *continuity* in a rapidly changing world.
+rediscover|v|ridɪˈskʌvɚ|yeniden keşfetmek|I'd like to leave the city and *rediscover* nature.
+implicate|v|ˈɪmplɪˌkeɪt|suça karıştırmak|I don't want to *implicate* anyone.
+placid|adj|ˈplæsəd|sakin, durgun|The *placid* water flowed under the bridge.
+relinquish|v|rɪˈlɪŋkwɪʃ|vazgeçmek, bırakmak|They will never *relinquish* power willingly.
+suds|n|sʌdz|sabun köpüğü|The sink was full of *suds*.
+collaborator|n|kəˈlæbəˌreɪtɚ|iş ortağı|He managed to put together a team of many experienced *collaborators*.
+showy|adj|ˈʃoʊi|gösterişli|This *showy* dress isn't appropriate for me.
+notable|adj|ˈnoʊtəbəl|dikkate değer|The area is *notable* for its scenery and wildlife.
+blockbuster|n|ˈblɑːkˌbʌstɚ|gişe rekortmeni|This film studio has produced many *blockbusters*.
+alignment|n|əˈlaɪnmənt|hizalama|My side mirror is out of *alignment*.
+ferociously|adv|fəˈroʊʃɪsli|vahşice, şiddetle|The dog barked *ferociously*.
+rarity|n|ˈrerəti|nadirlik, nadir şey|That's a *rarity*, however.
+self-worth|n|self wɝːθ|öz değer|Build your sense of *self-worth* from the inside.
+elitist|n|eɪˈliːtɪst|seçkinci|I'm anything but an *elitist*.
+bubbly|adj|ˈbʌbli|neşeli, hayat dolu|She's such a *bubbly* little girl.
+dither|v|ˈdɪðɚ|kararsız kalmak, bocalamak|She tends to *dither* when faced with choices.
+profoundly|adv|proʊˈfaʊndli|derinden|This book *profoundly* impressed me.
+climax|n|ˈklaɪˌmæks|doruk noktası|The audience sobbed throughout the *climax* of the movie.
+stylistic|adj|staɪˈlɪstɪk|üslupla ilgili|That's a *stylistic* error.
+candidly|adv|ˈkændɪdli|açık yüreklilikle|She told the story as *candidly* as possible.
+scornful|adj|ˈskɔːrnfəl|küçümseyen|He was *scornful* of the danger.
+notwithstanding|prep|ˌnɑːtwɪθˈstændɪŋ|-e rağmen|*Notwithstanding* the rain, the match went on.
+rapport|n|ræˈpɔːr|uyumlu ilişki|The new teacher developed a *rapport* with the pupils straight away.
+refurbish|v|riˈfɝːbɪʃ|yenilemek, tadilat yapmak|I want you to *refurbish* the house.
+lethargic|adj|ləˈθɑːrdʒɪk|uyuşuk|On hot days like this, I feel really *lethargic*.
+revere|v|rɪˈvɪr|derin saygı duymak|I *revere* this book.
+recognizable|adj|ˌrekəɡˈnaɪzəbəl|tanınabilir|The building is easily *recognizable*.
+waterfront|n|ˈwɔːtɚˌfrʌnt|sahil kesimi, rıhtım|We had dinner at a restaurant on the *waterfront*.
+battered|adj|ˈbætɚd|hırpalanmış, eskimiş|We found only a *battered* watering can and nothing else.
+macabre|adj|məˈkɑːbrə|ürkütücü, ölümle ilgili|This *macabre* photo has travelled around the world.
+gusto|n|ˈɡʌˌstoʊ|şevk, zevk|Everyone took part in the work with *gusto*.
+nondescript|adj|ˌnɑːndɪˈskrɪpt|sıradan, belirgin özelliği olmayan|The key was hidden under a *nondescript* stone.
+negligible|adj|ˈneɡlədʒəbəl|önemsiz derecede az|The damage from the flood was *negligible*.
+altruistic|adj|ˌɔːltruːˈɪstɪk|özgecil, fedakâr|She's an *altruistic* person.
+impoverished|adj|ɪmˈpɑːvrɪʃt|yoksullaşmış|The charity helps *impoverished* families.
+cynic|n|ˈsɪnɪk|kinik, insanlara güvenmeyen kişi|You're such a *cynic*.
+reminiscent|adj|ˌreməˈnɪsənt|anımsatan|It's *reminiscent* of war.
+homely|adj|ˈhoʊmli|ev gibi rahat, sade|There's a *homely* atmosphere in this hotel.
+stimuli|n|ˈstɪmjəˌlaɪ|uyaranlar|People tend to require strong *stimuli*.
+somber|adj|ˈsɑːmbɚ|kasvetli|The room was dark and *somber*.
+demolition|n|ˌdeməˈlɪʃən|yıkım|The building was saved from *demolition*.
+integral|adj|ˈɪntəɡrəl|ayrılmaz, temel|The meaning is an *integral* part of the word.
+maneuver|v/n|məˈnuːvɚ|manevra yapmak; manevra|The bat's wings allow it to *maneuver* with agility.
+glean|v|ɡliːn|azar azar toplamak (bilgi)|What can you *glean* from his search history?
+ingenuity|n|ˌɪndʒəˈnuːəˌtiː|yaratıcılık, beceri|I admire their *ingenuity*.
+panoramic|adj|ˌpænəˈræmɪk|panoramik|This castle tower commands a *panoramic* view of the whole city.
+lackluster|adj|ˈlæˌklʌstɚ|sönük|His *lackluster* performance disappointed the audience.
+plaque|n|plæk|diş plağı; plaket|Brushing your teeth removes *plaque*.
+fixture|n|ˈfɪkstʃɚ|demirbaş|The bath and other *fixtures* are new.
+forensic|adj|fəˈrensɪk|adli|The police sent the evidence to a *forensic* laboratory.
+stoke|v|stoʊk|körüklemek, ateşi beslemek|He *stoked* the fire to keep the room warm.
+tact|n|tækt|incelik, diplomatiklik|React to that with *tact*.
+tactful|adj|ˈtæktfəl|ince düşünceli, nazik|You weren't very *tactful*.
+detestable|adj|dɪˈtestəbəl|nefret edilesi|Cruelty to animals is *detestable*.
+poise|n|pɔɪz|özgüvenli duruş, denge|He always reacts with great *poise* in any emergency.
+sequel|n|ˈsiːkwəl|devam (film, kitap)|I'm looking forward to the *sequel* of this film.
+manipulation|n|məˌnɪpjəˈleɪʃən|manipülasyon|Mental *manipulation* tricks just don't work on me.
+deceit|n|dəˈsiːt|hile, aldatma|He won their trust through lies and *deceit*.
+readable|adj|ˈriːdəbəl|okunaklı|The small print was *readable* only with the aid of a magnifying glass.
+methodical|adj|məˈθɑːdəkəl|yöntemli, düzenli|You're very *methodical*, aren't you?
+pleasurable|adj|ˈpleʒərəbəl|zevkli|It was a very *pleasurable* experience.
+fusion|n|ˈfjuːʒən|birleşme, füzyon|The dish is a *fusion* of Turkish and Italian cooking.
+unison|n|ˈjuːnəsən|hep bir ağızdan (in unison)|We all sang in *unison*.
+genome|n|ˈdʒiːˌnoʊm|genom|They tried to alter the human *genome*.
+faction|n|ˈfækʃən|hizip|The two *factions* gang up with each other.
+scrutinize|v|ˈskruːtəˌnaɪz|inceden inceye incelemek|We're going to *scrutinize* everything.
+criteria|n|kraɪˈtɪriə|ölçütler|He judges me based on superficial *criteria*.
+vitality|n|vaɪˈtæləti|yaşam enerjisi|Try to give your writing some *vitality*.
+reassurance|n|riːəˈʃʊrəns|güven verme, rahatlatma|He turns to the internet for *reassurance* but finds mixed messages.
+specification|n|ˌspesɪfɪˈkeɪʃən|şartname, ayrıntılı özellik|Can you give me some *specifications*?
+stately|adj|ˈsteɪtli|görkemli, heybetli|He walks in a *stately* manner.
+conservatory|n|kənˈsɝːvətɔːri|kış bahçesi; konservatuvar|He graduated from the *conservatory* with a degree in composition.
+gourmet|adj/n|ˈɡʊrˌmeɪ|gurme|The chef skillfully prepared a *gourmet* meal.
+compliance|n|kəmˈplaɪəns|uyum, riayet|Thank you for your *compliance*.
+voracious|adj|vɔːˈreɪʃəs|doymak bilmez|She's a *voracious* reader.
+antics|n|ˈæntɪks|maskaralık, tuhaf hareketler|The math teacher knows my *antics*.
+tycoon|n|taɪˈkuːn|iş dünyasının devi|I'm no industrial *tycoon*.
+negligent|adj|ˈneɡlədʒənt|ihmalkâr, dikkatsiz|The court said that the driver was *negligent*.
+cynicism|n|ˈsɪnɪˌsɪzəm|kinizm, alaycı güvensizlik|Your *cynicism* will destroy you one day.
+degradation|n|ˌdeɡrəˈdeɪʃən|bozulma; aşağılama|The report describes the *degradation* of the soil.
+fiddler|n|ˈfɪdəlɚ|kemancı|The *fiddler* played while everyone danced.
+premier|adj/n|preˈmɪr|başbakan; en önde gelen|The *premier* and his cabinet colleagues resigned.
+impervious|adj|ɪmˈpɝːviəs|etkilenmeyen, geçirmez|She seems *impervious* to criticism.
+fiendish|adj|ˈfiːndɪʃ|şeytani|What a *fiendish* plan!
+temperament|n|ˈtemprəmənt|mizaç|Success often depends on one's *temperament*.
+renown|n|rɪˈnaʊn|ün|If you wish to acquire *renown*, leave your bed early.
+ventilate|v|ˈventəˌleɪt|havalandırmak|He opened the window to *ventilate* the room.
+adjustable|adj|əˈdʒʌstəbəl|ayarlanabilir|The height of the chair is *adjustable*.
+carpentry|n|ˈkɑːrpəntri|marangozluk|I'm not good at *carpentry*.
+prohibitive|adj|proʊˈhɪbətɪv|engelleyici, çok pahalı|The cost of entry to some gigs is *prohibitive*.
+munch|v|mʌntʃ|kıtır kıtır yemek|I'm going to find something to *munch* on.
+commercially|adv|kəˈmɝːʃəli|ticari olarak|It's forbidden to use this information *commercially*.
+farce|n|fɑːrs|saçmalık; fars (komedi)|It's all a *farce*.
+elusive|adj|ɪˈluːsɪv|yakalanması zor|Happiness can feel *elusive* in a world of chaos.
+suburban|adj|səˈbɝːbən|banliyö|She lives in a *suburban* town.
+complementary|adj|ˌkɑːmpləˈmentri|tamamlayıcı|Television and newspapers play *complementary* roles.
+organizational|adj|ˌɔːrɡənəˈzeɪʃənəl|örgütsel, kurumsal|She has excellent *organizational* skills.
+constraint|n|kənˈstreɪnt|kısıtlama|We have to work within tight budget *constraints*.
+congregate|v|ˈkɑːŋɡrəˌɡeɪt|toplanmak|Eagles *congregate* here in the spring.
+purity|n|ˈpjʊrəti|saflık|The *purity* of the water is checked every hour.
+endorsement|n|enˈdɔːrsmənt|destek, onay|We didn't start with much money or many *endorsements*.
+claustrophobia|n|ˌklɔːstrəˈfoʊbiə|kapalı yer korkusu|I hope you don't suffer from *claustrophobia*.
+portable|adj/n|ˈpɔːrtəbəl|taşınabilir|I bought a *portable* music player.
+prowl|v|praʊl|sinsice dolaşmak|A cat *prowled* around the garden.
+speculative|adj|ˈspekjələtɪv|varsayıma dayalı|His theory is purely *speculative*.
+extravagance|n|ekˈstrævəɡəns|savurganlık|It's not exactly an *extravagance*.
+pertinent|adj|ˈpɝːtɪnɪnt|yerinde, konuyla ilgili|That's a very *pertinent* question.
+acidic|adj|əˈsɪdɪk|asitli|Seas are warming, rising, and becoming more *acidic*.
+harassment|n|həˈræsmənt|taciz|In general, that's *harassment*.
+persecution|n|ˌpɝːsəˈkjuːʃən|zulüm|They left their country to escape *persecution*.
+ferocious|adj|fəˈroʊʃəs|vahşi, şiddetli|The general launched a *ferocious* attack.
+closeness|n|ˈkloʊsnɪs|yakınlık|I don't fear the *closeness* between different peoples.
+flashback|n|ˈflæʃˌbæk|geçmişe dönüş|This brought *flashbacks* from that day.
+lapse|n/v|læps|dalgınlık, kusur; kaymak|Every time we talk about this, you *lapse* into silence.
+clammy|adj|ˈklæmi|soğuk ve nemli|As I stepped outside, the air felt *clammy*.
+diverge|v|dɪˈvɝːdʒ|ayrılmak, farklılaşmak|After school, their lives *diverged*.
+woo|v|wuː|gönlünü kazanmaya çalışmak|I tried to *woo* his sister, but she didn't want me.
+abstraction|n|æbˈstrækʃən|soyutlama|Numbers are *abstractions*.
+fatality|n|fəˈtælɪti|ölüm (kaza, savaş)|There were no *fatalities*.
+profess|v|prəˈfes|iddia etmek, açıkça söylemek|He *professed* to know nothing about it.
+estimation|n|ˌestəˈmeɪʃən|kanı, tahmin|In my *estimation*, the work will take a month.
+structural|adj|ˈstrʌktʃərəl|yapısal|There's no sign of *structural* damage.
+impersonate|v|ɪmˈpɝːsəˌneɪt|taklidini yapmak, kılığına girmek|I'm not *impersonating* you.
+buzzer|n|ˈbʌzɚ|zil (vızıltılı)|The teacher also demonstrated with a stopwatch and a *buzzer*.
+glum|adj|ɡlʌm|asık suratlı, üzgün|It wouldn't hurt you to try not looking so *glum* all the time.
+allege|v|əˈledʒ|iddia etmek|The newspaper *alleged* his involvement in the crime.
+exuberant|adj|ɪɡˈzuːbərənt|coşkun, hayat dolu|They become *exuberant* as well.
+linear|adj|ˈlɪniɚ|doğrusal|The path is *linear*.
+domination|n|ˌdɑːməˈneɪʃən|egemenlik|The film is about a plan for world *domination*.
+gushing|adj|ˈɡʌʃɪŋ|fışkıran; aşırı övgülü|Water was *gushing* out from the sand slope.
+impediment|n|ɪmˈpedəmənt|engel, kusur (konuşma)|It's not nice to make fun of people with speech *impediments*.
+taut|adj|tɔːt|gergin|She shot off like an arrow from a *taut* bow.
+startling|adj|ˈstɑːrtlɪŋ|ürkütücü derecede şaşırtıcı|What a *startling* coincidence!
+preacher|n|ˈpriːtʃɚ|vaiz|Don't embarrass me in front of the *preacher*.
+justly|adv|ˈdʒʌstli|haklı olarak|She is *justly* proud of her success.
+duration|n|dʊˈreɪʃən|süre|Gradually increase the *duration* of your workouts.
+naivety|n|naɪˈiːvəti|saflık, toyluk|His *naivety* made him easy to trick.
+occupational|adj|ɑːkjəˈpeɪʃənəl|mesleki|He's seeing an *occupational* therapist to help him deal with trauma.
+ventilation|n|ˌventəˈleɪʃən|havalandırma|The machine features some *ventilation* slots.
+suspension|n|səˈspenʃən|askıya alma; süspansiyon|I heard about your *suspension*.
+anthropologist|n|ˌænθrəˈpɑːlədʒəst|antropolog|The *anthropologist* delivered a lecture on primitive cultures.
+squander|v|ˈskwɑːndɚ|çarçur etmek|Don't *squander* your newly earned money!
+adjoining|adj|əˈdʒɔɪnɪŋ|bitişik|We could hear people talking in the *adjoining* room.
+seedling|n|ˈsiːdlɪŋ|fide|When's the right time to plant pepper *seedlings*?
+expedite|v|ˈekspɪˌdaɪt|hızlandırmak|Would you like to *expedite* this order?
+debut|n/v|deɪˈbjuː|ilk çıkış, ilk gösteri|Tonight, a local composer will *debut* a symphony of his own.
+undaunted|adj|ʌnˈdɔːntɪd|yılmayan|Your *undaunted* spirit will carry you through.
+somersault|n/v|ˈsʌmɚˌsɔːlt|takla|He turned a *somersault*.
+panorama|n|ˌpænəˈræmə|panorama, geniş manzara|The hill commands the *panorama* of the city.
+benign|adj|bɪˈnaɪn|iyi huylu, zararsız|The tumor seems to be *benign*.
+enviable|adj|ˈenviəbəl|imrenilecek|She is in the *enviable* position of loving her job.
+clinical|adj|ˈklɪnəkəl|klinik|The doctor applied the *clinical* guidelines for the treatment.
+corps|n|kɔːr|kolordu, birlik|I served in the intelligence *corps*.
+juvenile|n/adj|ˈdʒuːvənəl|çocuksu; genç, ergen|Isn't that a little *juvenile*?
+jurisdiction|n|ˌdʒʊrəsˈdɪkʃən|yargı yetkisi|Our *jurisdiction* doesn't reach there.
+enormously|adv|ɪˈnɔːrməsli|son derece|I enjoyed myself *enormously*, believe me.
+slob|n|slɑːb|pasaklı|I'm a little bit of a *slob*.
+wayside|n|ˈweɪˌsaɪd|yol kenarı|They stopped at a small inn by the *wayside*.
+exploitation|n|ˌeksplɔɪˈteɪʃən|sömürü|I fought against the *exploitation* of the people.
+insightful|adj|ˈɪnˌsaɪtfəl|derin kavrayışlı|Thank you for your *insightful* comments.
+indefinite|adj|ɪnˈdefənət|belirsiz|The union went out on a strike for an *indefinite* period.
+stamina|n|ˈstæmənə|dayanma gücü|You've got no *stamina*.
+overalls|n|ˈoʊvəˌrɔːlz|tulum (iş kıyafeti)|Where can I buy *overalls*?
+pendulum|n|ˈpendʒələm|sarkaç|He reached into the case and stopped the *pendulum*.
+descent|n|dɪˈsent|iniş; soy|I met them during my *descent* from the peak.
+aesthetic|adj|esˈθetɪk|estetik|I look at it from an *aesthetic* point of view.
+innovate|v|ˈɪnəˌveɪt|yenilik yapmak|She explores new ways to *innovate*.
+wooded|adj|ˈwʊdɪd|ağaçlık|Giraffes prefer *wooded* areas.
+haggle|v|ˈhæɡəl|sıkı pazarlık etmek|Don't *haggle* over a small sum of money.
+advisory|adj|ædˈvaɪzəri|danışma niteliğinde|The committee can only act in an *advisory* capacity.
+contractor|n|ˈkɑːnˌtræktɚ|müteahhit, yüklenici|Right on schedule, that *contractor* came around today, begging for more time.
+commend|v|kəˈmend|övmek|We *commend* the past, but live the present.
+inclusive|adj|ɪnˈkluːsɪv|kapsayıcı, dahil|The atmosphere in that workplace is not very *inclusive*.
+manicure|n/v|ˈmænɪkjɚ|manikür|She gets a *manicure* every month.
+jersey|n/adj|ˈdʒɝːzi|forma, kazak|I think that *jersey* suits you.
+untangle|v|ʌnˈtæŋɡəl|çözmek (dolaşık şeyi)|I can't *untangle* my hair.
+perceptive|adj|pɚˈseptɪv|sezgisi güçlü|You're a very *perceptive* person.
+detrimental|adj|ˌdetrəˈmentəl|zararlı|He's *detrimental* to the health of the company.
+domesticate|v|dəˈmestəˌkeɪt|evcilleştirmek|Humans *domesticated* dogs thousands of years ago.
+render|v|ˈrendɚ|kılmak, hâle getirmek|The shock *rendered* him speechless.
+hibernation|n|ˌhaɪbɚˈneɪʃən|kış uykusu|The bears came out of *hibernation*.
+snooze|v|snuːz|kestirmek|I think I'll *snooze* for a while.
+intuitive|adj|ɪnˈtuːətɪv|sezgisel|I'm a very *intuitive* person.
+ludicrous|adj|ˈluːdəkrəs|gülünç, saçma|Please keep your *ludicrous* accusations to yourself in future.
+docile|adj|ˈdɑːsəl|uysal|The once wild horse became *docile* after months of training.
+temperamental|adj|ˌtemprəˈmentəl|değişken mizaçlı, kaprisli|He's very *temperamental*, isn't he?
+occupant|n|ˈɑːkjəpənt|oturan, içinde bulunan kişi|Some of the *occupants* aren't paying.
+bureaucratic|adj|ˌbjʊrəˈkrætɪk|bürokratik|I hope we don't run into any *bureaucratic* red tape.
+firewall|n|ˈfaɪrwɑːl|güvenlik duvarı|A *firewall* guarantees your security on the internet.
+demo|n|ˈdemoʊ|tanıtım kaydı, demo|The *demo* sounds better than the original.
+antiquity|n|ænˈtɪkwəti|antik çağ|The museum exhibits sculptures from *antiquity*.
+charter|v/n|ˈtʃɑːrtɚ|kiralamak (tekne, uçak)|I would like to *charter* a yacht.
+midwife|n|ˈmɪˌdwaɪf|ebe|The *midwife* quickly began to unfold the diapers.
+convoluted|adj|ˈkɑːnvəˌluːtəd|karmakarışık, dolambaçlı|The plot of the film is too *convoluted*.
+elude|v|ɪˈluːd|kaçıp kurtulmak, atlatmak|She managed to *elude* the embarrassing situation that she found herself in.
+bulky|adj|ˈbʌlki|hantal, büyük|The box is too *bulky* to carry.
+complimentary|adj|ˌkɑːmpləˈmentəri|ücretsiz; övgü dolu|Please enjoy our *complimentary* towels.
+testament|n|ˈtestəmənt|kanıt; vasiyet|The barricade stood firm, a *testament* to their teamwork.
+peninsula|n|pəˈnɪnsələ|yarımada|It's not an island, but a *peninsula*.
+specimen|n|ˈspesəmən|örnek, numune|He would pay a million dollars for such a *specimen*.
+ordinarily|adv|ˌɔːrdəˈnerəli|normalde, genellikle|I *ordinarily* get up at seven.
+brainwash|v|ˈbreɪnˌwɑːʃ|beynini yıkamak|The cult *brainwashed* its members.
+hence|adv|hens|bundan dolayı; bundan sonra|The roads were icy, *hence* the delay.
+repel|v|rɪˈpel|püskürtmek, itmek|The people could *repel* the invasion.
+citation|n|saɪˈteɪʃən|alıntı, kaynak gösterme|Could you please provide a *citation*?
+favorably|adv|ˈfeɪvərəbli|olumlu biçimde|I think he doesn't look upon you *favorably*.
+dismal|adj|ˈdɪzməl|kasvetli, berbat|The house looked very *dismal*.
+predecessor|n|ˈpredəˌsesɚ|öncül, selef|We didn't value the writings of our *predecessors*.
+spontaneously|adv|spɑːnˈteɪniəsli|kendiliğinden|It occurred to me *spontaneously*.
+provocative|adj|proʊˈvɑːkətɪv|kışkırtıcı|That's a really *provocative* question.
+mountaineer|n|ˈmaʊntɪˌnɪr|dağcı|The *mountaineer* set out for the summit.
+lavatory|n|ˈlævəˌtɔːri|tuvalet|The *lavatory* is at the end of the corridor.
+drawback|n|ˈdrɔːˌbæk|dezavantaj, sakınca|The first *drawbacks* concern the changing rooms and the gym equipment.
+gape|v|ɡeɪp|ağzı açık bakmak, açılmak|Holes *gaped* open in the streets after the earthquake.
+plumbing|n|ˈplʌmɪŋ|su tesisatı|Who can I call to fix my *plumbing*?
+inclusion|n|ɪnˈkluːʒən|dahil etme, kapsayıcılık|The school supports the *inclusion* of all students.
+sauna|n|ˈsɔːnə|sauna|She likes to go to the *sauna*.
+interject|v|ˌɪntɚˈdʒekt|araya girip söylemek|"That's not true," he *interjected*.
+sketchbook|n|ˈsketʃˌbʊk|eskiz defteri|I saw your *sketchbook*.
+personalize|v|ˈpɝːsənəˌlaɪz|kişiselleştirmek|Could you show me how to *personalize* my desktop?
+bypass|v|ˈbaɪˌpæs|etrafından dolaşmak|It's no good trying to *bypass* the problem.
+amid|prep|əˈmɪd|ortasında|Their house lay *amid* a small stand of trees.
+intuitively|adv|ɪnˈtuːɪtɪvli|sezgisel olarak|He *intuitively* absorbs those ideas.
+concerto|n|kənˈtʃertoʊ|konçerto|Not many people know he wrote a *concerto*.
+transfix|v|trænsˈfɪks|donakaltmak, büyülemek|She stared at the painting, *transfixed*.
+screenplay|n|ˈskriːnˌpleɪ|film senaryosu|He's come up with a new *screenplay*.
+antiquated|adj|ˈæntəˌkweɪtɪd|modası geçmiş, köhne|I mean, it really looks *antiquated*.
+terrain|n|təˈreɪn|arazi|There's some green grass on the *terrain*.
+credential|n|krɪˈdenʃəl|kimlik bilgisi, yeterlik belgesi|I'm going to need to see your *credentials*.
+anthropology|n|ˌænθrəˈpɑːlədʒi|antropoloji|This book deals with *anthropology*.
+turmoil|n|ˈtɝːˌmɔɪl|karışıklık, kargaşa|The economy is in *turmoil* once again.
+deprivation|n|ˌdeprəˈveɪʃən|yoksunluk|Sleep *deprivation* increases risk of heart attacks.
+chisel|n|ˈtʃɪzəl|keski|The *chisel* slipped, and I cut my hand.
+elongate|v|ɪˈlɔːŋɡeɪt|uzatmak|Stretching out the rubber band will *elongate* it considerably.
+niche|n|nɪtʃ|kendine uygun yer, niş|He's trying to find his *niche*.
+inexcusable|adj|ˌɪnɪkˈskjuːzəbəl|affedilemez|Your behavior last night was *inexcusable*.
+wares|n|werz|satılık mallar|The merchants displayed their *wares*.
+billiards|n|ˈbɪljɚdz|bilardo|I don't want you to play *billiards*.
+traumatic|adj|trɔːˈmætɪk|travmatik|It's a very *traumatic* thing.
+assertion|n|əˈsɝːʃən|iddia|It's not a question, but rather an *assertion*.
+individuality|n|ˌɪnˌdɪvɪdʒuːˈælɪti|bireysellik|Within his marriage, he must keep his *individuality* and freedom of action.
+shambles|n|ˈʃæmbəlz|darmadağınlık, karmaşa|After the party, the house was a *shambles*.
+saloon|n|səˈluːn|bar, salon|The outlaw left a note in the *saloon*.
+collaborative|adj|kəˈlæbəˌreɪtɪv|ortaklaşa yapılan|They believe in the power of *collaborative* art.
+parasite|n|ˈperəˌsaɪt|asalak, parazit|We don't want any *parasites* here.
+customary|adj|ˈkʌstəˌmeri|alışılmış, geleneksel|She dressed in her *customary* fashion.
+suitor|n|ˈsuːtɚ|talip|The princess rejected every *suitor*.
+alienate|v|ˈeɪljəˌneɪt|uzaklaştırmak, yabancılaştırmak|With that attitude, you will *alienate* all of your potential allies.
+cleverness|n|ˈklevɚnəs|zekilik|I'm astonished by her *cleverness*.
+conscientious|adj|ˌkɑːnʃiˈenʃəs|vicdanlı, titiz|He's very *conscientious*, isn't he?
+atmospheric|adj|ˌætməsˈferɪk|atmosferik; etkileyici havası olan|I found the film very *atmospheric*.
+trampoline|n|ˌtræmpəˈliːn|trambolin|The kids jumped on the *trampoline*.
+unoccupied|adj|ʌˈnɑːkjəˌpaɪd|boş, kullanılmayan|The boats looked *unoccupied*.
+unconvincing|adj|ˌʌnkənˈvɪnsɪŋ|inandırıcı olmayan|That's a very *unconvincing* argument.
+staggering|adj|ˈstæɡəˌrɪŋ|şaşkınlık verici|It's *staggering* to me to hear this again.
+impede|v|ɪmˈpiːd|engellemek|I hope it doesn't *impede* my online classes.
+heroine|n|ˈheroʊən|kadın kahraman|She played the *heroine* better than I.
+salvation|n|sælˈveɪʃən|kurtuluş|The *salvation* of the human race starts with the family.
+pathos|n|ˈpeɪθɑːs|acıma uyandıran nitelik|The last scene of the play is full of *pathos*.
+paternal|adj|pəˈtɝːnəl|babaya ait, baba tarafından|They're my father's parents, so they're my *paternal* grandparents.
+provisions|n|prəˈvɪʒənz|erzak; hükümler|It's time to stock up on *provisions*.
+degrading|adj|dɪˈɡreɪdɪŋ|aşağılayıcı|We can't submit to these *degrading* orders.
+muscular|adj|ˈmʌskjəlɚ|kaslı|The swimmer has *muscular* arms.
+mutually|adv|ˈmjuːtʃuːəli|karşılıklı olarak|The two things aren't necessarily *mutually* exclusive.
+transit|n|ˈtrænzɪt|geçiş, transit; toplu taşıma|The goods were damaged in *transit*.
+sap|n|sæp|bitki özsuyu|*Sap* ran down the trunk of the tree.
+monotony|n|məˈnɑːtəni|tekdüzelik|Art breaks the *monotony* of our life.
+staple|n|ˈsteɪpəl|temel gıda; zımba teli|Rice is a *staple* in many countries.
+exterior|n|ɪkˈstɪriɚ|dış görünüş, dış|The *exterior* of the house needs painting.
+cloak|n|kloʊk|pelerin|The traveler wore a long black *cloak*.
+concur|v|kənˈkɝː|aynı fikirde olmak|I *concur* fully with his text.
+uneventful|adj|ˌʌniˈventfəl|olaysız|The night shift was *uneventful* most of the time.
+resonate|v|ˈrezəˌneɪt|yankı uyandırmak, çınlamak|Her words *resonated* with the audience.
+smug|adj|smʌɡ|kendini beğenmiş|I recognize that *smug* face!
+privileged|adj|ˈprɪvlədʒd|ayrıcalıklı|You're a very *privileged* person.
+settee|n|seˈtiː|kanepe|She lost it down the back of the *settee*.
+bliss|n|blɪs|büyük mutluluk|I just want to enjoy this moment of *bliss*.
+acre|n|ˈeɪkɚ|akre (arazi ölçüsü)|They sell land by the *acre*.
+professionalism|n|prəˈfeʃənəˌlɪzəm|profesyonellik|I admire your *professionalism*.
+twitch|v/n|twɪtʃ|seğirmek; seğirme|He looked relaxed, but a *twitch* of the finger betrayed his nervousness.
+physique|n|fəˈziːk|vücut yapısı|His charm lies not in his *physique* but in his character.
+connoisseur|n|ˌkɑːnəˈsɝː|uzman, ehil (sanat, yemek)|I'm not a *connoisseur*.
+scorn|n|skɔːrn|küçümseme|His face and attitude showed the *scorn* he felt.
+succession|n|səkˈseʃən|art arda gelme, silsile|After a *succession* of warm days, the weather became cold.
+loom|v|luːm|belirmek (tehdit gibi)|A storm *loomed* on the horizon.
+quarry|n|ˈkwɔːri|taş ocağı|He works in the *quarry*, breaking up rocks.
+dissect|v|daɪˈsekt|parçalara ayırıp incelemek|We *dissected* frogs in our biology class today.
+flicker|n|ˈflɪkɚ|titrek ışık, kıpırtı|I noticed a *flicker* of hesitation in their eyes.
+creamy|adj|ˈkriːmi|kremalı, krema kıvamında|I love thick, *creamy* mushroom soup.
+sedate|v/adj|sɪˈdeɪt|sakinleştirici vermek; sakin|They *sedated* the giraffe and covered its eyes.
+anchored|adj|ˈæŋkɚd|demirlemiş|The ship is *anchored* in the bay.
+sentimental|adj|ˌsentəˈmentəl|duygusal, hisli|She's so *sentimental*, she'll never change.
+engross|v|ɪnˈɡroʊs|tüm dikkatini çekmek|We know how completely *engrossed* children become in games.
+itinerary|n|aɪˈtɪnəˌreri|gezi planı|It's the end point of our *itinerary*.
+whilst|conj|waɪlst|-iken, sırasında|She smiled at me, *whilst* she sang.
+exhilarating|adj|ɪɡˈzɪləˌreɪtɪŋ|canlandırıcı, heyecan verici|He took an *exhilarating* walk.
+bequeath|v|bɪˈkwiːθ|miras bırakmak|He *bequeathed* a considerable fortune to his son.
+elastic|n/adj|ɪˈlæstɪk|esnek; lastik|I've got lots of *elastic* bands.
+unconventional|adj|ˌʌnkənˈvenʃənəl|alışılmışın dışında|His *unconventional* lifestyle surprised his conservative family.
+hostess|n|ˈhoʊstəs|ev sahibesi|The *hostess* treated us very well.
+claustrophobic|adj|ˌklɔːstrəˈfoʊbɪk|kapalı yerden korkan|He's very *claustrophobic*, isn't he?
+speculation|n|ˌspekjəˈleɪʃən|spekülasyon, tahmin|He lost the greater part of his fortune in *speculation*.
+confinement|n|kənˈfaɪnmənt|hapis, kapatılma|The prisoner spent a month in solitary *confinement*.
+inexplicable|adj|ˌɪnəkˈsplɪsəbəl|açıklanamaz|The plane disappeared for some *inexplicable* reason.
+ruthless|adj|ˈruːθləs|acımasız|He's got a reputation for being really *ruthless*.
+clan|n|klæn|klan, boy|A *clan* of fairies lives under there.
+indefinitely|adv|ɪnˈdefənətli|süresiz olarak|Will the universe expand *indefinitely*?
+adversary|n|ˈædvɚˌseri|hasım, rakip|He defeated his old *adversary* in the final.
+inherently|adv|ɪnˈhɪrəntli|doğası gereği|Revolutions aren't *inherently* good.
+quest|n|kwest|arayış|We hope you will join us in our *quest*.
+bribery|n|ˈbraɪbəri|rüşvetçilik|The *bribery* scandal cast doubts on the government.
+gush|v/n|ɡʌʃ|fışkırmak; coşkuyla övmek|He always *gushes* and doesn't finish his sentences.
+classy|adj|ˈklæsi|şık, kaliteli|They had dinner at a *classy* restaurant.
+daunting|adj|ˈdɔːntɪŋ|göz korkutan|I can't face such a *daunting* task.
+mingle|v|ˈmɪŋɡəl|karışmak, kaynaşmak|He doesn't *mingle* with the villagers.
+prophetic|adj|prəˈfetɪk|geleceği bildiren|Wasn't it a *prophetic* dream?
+restoration|n|ˌrestəˈreɪʃən|restorasyon, onarım|The *restoration* of this historic building took five years.
+adjoin|v|əˈdʒɔɪn|bitişik olmak|The two villages *adjoin* each other.
+graft|v|ɡræft|aşılamak (bitki); nakletmek|I *grafted* a wild fruit tree.
+subordinate|n|səˈbɔːrdənət|ast, alt düzey|He's only a *subordinate*.
+pounce|v|paʊns|üstüne atılmak|That cat looks ready to *pounce*!
+marvel|v|ˈmɑːrvəl|hayret etmek|I *marvel* how you could agree to the proposal.
+quirk|n|kwɝːk|tuhaf huy|That's just a *quirk* of his.
+vegetation|n|ˌvedʒəˈteɪʃən|bitki örtüsü|The island has thick *vegetation*.
+respite|n|ˈrespɪt|kısa dinlenme, soluklanma|I never give my brain some *respite*.
+vertical|adj|ˈvɝːtɪkəl|dikey|He drew some *vertical* lines on the paper.
+hostility|n|hɑːˈstɪləti|düşmanlık|I'm sensing a lot of *hostility*.
+apprehensive|adj|ˌæprɪˈhensɪv|endişeli, kaygılı|An *apprehensive* silence filled the room.
+forfeit|v|ˈfɔːrfɪt|hakkını kaybetmek|The team *forfeited* the game because they arrived late.
+otter|n|ˈɑːtɚ|su samuru|I saw an *otter*.
+candid|adj|ˈkændəd|açık sözlü, samimi|Listen to his *candid* opinion.
+fiercely|adv|ˈfɪrsli|şiddetle|To make matters worse, it began to thunder *fiercely*.
+sentient|adj|ˈsenʃənt|duyguları olan, hisseden|It's a *sentient* being, just like you.
+silhouette|n|ˌsɪləˈwet|silüet|I like the *silhouette* these clothes give me.
+voluntary|adj|ˈvɑːlənteri|gönüllü|He made a *voluntary* contribution to the school.
+discourse|n|ˈdɪskɔːrs|söylem, konuşma|The book is about political *discourse*.
+hibernate|v|ˈhaɪbɚˌneɪt|kış uykusuna yatmak|I just want to *hibernate*.
+scoff|v|skɔːf|alay etmek, dudak bükmek|They *scoffed* at his idea.
+phenomenal|adj|fəˈnɑːmənəl|olağanüstü|He lifted the car with his *phenomenal* strength.
+portray|v|pɔːrˈtreɪ|tasvir etmek|I still can't work out what the artist intended to *portray*.
+exhilarate|v|ɪɡˈzɪləˌreɪt|coşturmak|He went skiing and felt *exhilarated* after each run.
+suffice|v|səˈfaɪs|yetmek|A yes or a no would *suffice*.
+gem|n|dʒem|değerli taş, mücevher|She stumbled upon a hidden *gem* of a book.
+advantageous|adj|ˌædvənˈteɪdʒəs|avantajlı|This marriage will be *advantageous* to his career.
+depict|v|dɪˈpɪkt|betimlemek, resmetmek|Reality isn't as you *depict* it.
+robust|adj|roʊˈbʌst|sağlam, güçlü|A more *robust* approach is certainly possible.
+remotely|adv|riˈmoʊtli|azıcık, uzaktan|For the record, I'm not *remotely* interested.
+victorious|adj|vɪkˈtɔːriəs|galip, muzaffer|The *victorious* army withdrew from the country.
+consultation|n|ˌkɑːnsəlˈteɪʃən|danışma, görüşme|With these words, she ended the *consultation*.
+frosty|adj|ˈfrɔːsti|dondurucu, soğuk|It's very *frosty* outside.
+outset|n|ˈaʊtˌset|başlangıç|There isn't anyone who knows everything from the *outset*.
+fiddle|v/n|ˈfɪdəl|keman; kurcalamak|He plays the *fiddle* in a folk band.
+fanatic|n/adj|fəˈnætɪk|fanatik|He is a football *fanatic*.
+compromised|adj|ˈkɑːmprəˌmaɪzd|uzlaşmış; tehlikeye girmiş|The security of the site was *compromised*.
+daunt|v|dɔːnt|gözünü korkutmak|I won't let any personal defeat *daunt* me.
+circulate|v|ˈsɝːkjəˌleɪt|dolaşmak, dolaştırmak|He *circulated* from table to table at the reception.
+appalling|adj|əˈpɔːlɪŋ|korkunç, dehşet verici|There's an *appalling* shortage of phone booths in this area.
+tranquil|adj|ˈtræŋkwəl|sakin, huzurlu|She became more *tranquil*.
+tranquility|n|træŋˈkwɪlɪti|huzur, sükûnet|Walk like the lion, and you will find *tranquility*.
+psychiatric|adj|ˌsaɪkiˈætrɪk|psikiyatrik|She works in a *psychiatric* hospital.
+norms|n|nɔːrmz|normlar, kurallar|The community established some *norms*.
+plaster|n/v|ˈplæstɚ|alçı, sıva; yara bandı|How should I care for my *plaster* cast?
+mechanism|n|ˈmekəˌnɪzəm|mekanizma|Its *mechanism* will cease to work.
+persecute|v|ˈpɝːsəˌkjuːt|zulmetmek|He *persecuted* people for their religion.
+evoke|v|ɪˈvoʊk|uyandırmak (duygu), çağrıştırmak|They performed a ritual to *evoke* the gods.
+instinctively|adv|ɪnˈstɪŋktɪvˌliː|içgüdüsel olarak|Children *instinctively* know what goes on between their parents.
+goose|n|ɡuːs|kaz|Can you tell a duck from a *goose*?
+tantrum|n|ˈtæntrəm|öfke nöbeti (çocuk)|I can't explain the reason for your *tantrum*.
+elevate|v|ˈeləˌveɪt|yükseltmek|Try to *elevate* your injured leg.
+insensitive|adj|ɪnˈsensətɪv|duyarsız|I don't want to seem *insensitive*.
+dominant|adj|ˈdɑːmənənt|baskın|Red is the *dominant* color in the painting.
+sentiment|n|ˈsentəmənt|duygu, görüş|I agree with your *sentiment*.
+degrade|v|dɪˈɡreɪd|alçaltmak, bozulmak|Pollution *degrades* the soil.
+versatile|adj|ˈvɝːsətəl|çok yönlü|He's the most *versatile* player in our team.
+invoice|n|ˈɪnvɔɪs|fatura|We attached the *invoice* concerning the payment.
+gig|n|ɡɪɡ|konser; geçici iş|I just sort of fell into this *gig*.
+credibility|n|ˌkredəˈbɪlɪti|güvenilirlik|Try to establish some *credibility* through your work.
+hypocritical|adj|ˌhɪpəˈkrɪtɪkəl|ikiyüzlü|He's very *hypocritical*, isn't he?
+gnaw|v|nɔː|kemirmek|My dog likes to *gnaw* on bones.
+ingenious|adj|ɪnˈdʒiːnjəs|dahice, yaratıcı|Despite adversity, the *ingenious* man achieved worldwide fame.
+avid|adj|ˈævəd|hevesli, tutkun|He's an *avid* reader of mystery novels.
+self-conscious|adj|self ˈkɑːnʃəs|çekingen, kendinin fazla farkında|I didn't feel *self-conscious* at all.
+protagonist|n|proʊˈtæɡənəst|başkahraman|So what happens to the *protagonist* at the end?
+flask|n|flæsk|termos, matara|He filled the *flask* with hot tea.
+premises|n|ˈpreməsəz|bina ve çevresi, işletme alanı|The principal asked the teacher to leave the *premises*.
+apprentice|n/v|əˈprentəs|çırak|He worked as an *apprentice* for three years.
+crude|adj|kruːd|kaba, ham|He's a *crude* man.
+durable|adj/n|ˈdʊrəbəl|dayanıklı|It's not very *durable*.
+churn|v|tʃɝːn|çalkalamak, durmadan üretmek|The machine *churns* the milk into butter.
+retrace|v|riˈtreɪs|izini geriye sürmek|It's better to *retrace* your steps than get lost.
+unsettling|adj|ʌnˈsetəlɪŋ|tedirgin edici|This game gets more *unsettling* as it gets more realistic.
+sprawl|n/v|sprɔːl|yayılıp uzanmak|He *sprawled* out on the sofa next to me.
+synthetic|adj|sɪnˈθetɪk|yapay, sentetik|They want to create a *synthetic* life form.
+revealing|adj|rɪˈviːlɪŋ|açığa vuran; dekolte|The interview was very *revealing*.
+offspring|n|ˈɔːfˌsprɪŋ|yavru, çocuk|Parents can pass many diseases on to their *offspring*.
+align|v|əˈlaɪn|hizalamak|*Align* the text to the left.
+dismay|v/n|dɪˈsmeɪ|dehşet, üzüntü|He shook his head in *dismay*.
+dispense|v|dɪˈspens|dağıtmak; vazgeçmek (with)|I can't *dispense* with coffee at breakfast.
+immensely|adv|ɪˈmensli|son derece|Despite our differences, we respect each other *immensely*.
+salvage|v|ˈsælvədʒ|kurtarmak (enkazdan)|I hope that we can *salvage* the situation.
+carpenter|n|ˈkɑːrpəntɚ|marangoz|I got a job as a *carpenter*.
+legacy|n|ˈleɡəsi|miras|He wanted a piece of the family's *legacy*.
+cite|v|saɪt|alıntı yapmak, örnek vermek|Can you *cite* a couple of examples?
+flourish|n/v|ˈflɝːɪʃ|gelişmek, serpilmek|Our work began to *flourish*.
+unwavering|adj|ʌnˈweɪvərɪŋ|sarsılmaz|I'm inspired by their *unwavering* patience.
+radiator|n|ˈreɪdiˌeɪtɚ|radyatör|I must add water to the *radiator*.
+magnetic|adj|mæɡˈnetɪk|manyetik|An electric current can generate a *magnetic* field.
+turn to|v|tɝːn tuː|başvurmak, yönelmek|I don't know who else to *turn to*.
+compel|v|kəmˈpel|zorlamak|Shall we *compel* you to accept it?
+malfunction|v|mælˈfʌŋkʃən|arızalanmak|In case the refrigerator *malfunctions*, please read the operating instructions.
+agreeable|adj|əˈɡriːəbəl|hoş; razı|We spent an *agreeable* evening together.
+intellect|n|ˈɪntəˌlekt|akıl, zekâ|She is a woman of great *intellect*.
+adrenaline|n|əˈdrenələn|adrenalin|Whenever we talk, he gets my *adrenaline* going.
+grapefruit|n|ˈɡreɪpˌfruːt|greyfurt|I ate a *grapefruit* last night.
+voluntarily|adv|ˌvɑːlənˈterəli|gönüllü olarak|He works for this open source project *voluntarily*.
+nocturnal|adj|nɑːkˈtɝːnəl|gececi, geceleri etkin|Owls are *nocturnal* animals.
+acoustics|n|əˈkuːstɪks|akustik (ses düzeni)|The *acoustics* in the basement aren't very good.
+astray|adv|əˈstreɪ|yoldan sapmış (go astray)|The letter went *astray* in the post.
+eccentric|adj/n|ɪkˈsentrɪk|eksantrik, tuhaf|Nobody can help laughing at his *eccentric* behavior.
+wary|adj|ˈweri|ihtiyatlı, temkinli|I'm always *wary* of such people.
+isolate|v|ˈaɪsəˌleɪt|yalıtmak, ayırmak|Don't *isolate* yourself from family and friends.
+comprise|v|kəmˈpraɪz|-den oluşmak, içermek|How many days *comprise* a leap year?
+exert|v|ɪɡˈzɝːt|çaba harcamak, uygulamak (güç)|You should *exert* yourself to get better results.
+daydream|n/v|ˈdeɪˌdriːm|hayal kurmak; hayal|They call me a crazy person because I *daydream*.
+stuffy|adj|ˈstʌfi|havasız, bunaltıcı|The air in this room's very *stuffy*.
+bribe|v/n|braɪb|rüşvet; rüşvet vermek|He isn't a man to take a *bribe*.
+ethical|adj|ˈeθɪkəl|etik, ahlaki|This also raises an *ethical* question.
+limitless|adj|ˈlɪmətləs|sınırsız|Think of the *limitless* potential of tomorrow.
+strap|n/v|stræp|kayış, askı|Please hold on to the *strap*.
+acoustic|adj|əˈkuːstɪk|akustik|He plays the *acoustic* guitar with great mastery.
+credible|adj|ˈkredəbəl|inanılır, güvenilir|We're looking for a more *credible* information source.
+cavity|n|ˈkævəti|diş çürüğü; oyuk|The dentist took out my *cavity*.
+appall|v|əˈpɔːl|dehşete düşürmek|I'm *appalled* at how badly those children behave.
+unplug|v|ʌnˈplʌɡ|fişini çekmek|I'll *unplug* the computer just in case.
+oblige|v|əˈblaɪdʒ|mecbur etmek; iyilik etmek|The law *obliges* drivers to wear a seat belt.
+craving|n|ˈkreɪvɪŋ|aşerme, şiddetli istek|I got a *craving* for cherries.
+fraction|n|ˈfrækʃən|küçük parça, kesir|He hesitated for a *fraction* of a second too long.
+elevation|n|ˌeləˈveɪʃən|yükseklik, rakım|As *elevation* increases, air pressure decreases.
+formality|n|fɔːrˈmæləti|formalite|It's just a *formality*.
+posture|n|ˈpɑːstʃɚ|duruş|Change your *posture* and the confidence will come.
+removed|adj|riˈmuːvd|uzak, kopuk|The story is far *removed* from reality.
+precision|n|priˈsɪʒən|kesinlik, hassasiyet|He copied his friend's notebook with *precision*.
+sarcasm|n|ˈsɑːrˌkæzəm|iğneleme, alaycılık|Everyone hates him for his *sarcasm*.
+conform|v|kənˈfɔːrm|uymak|We should *conform* to the customs of society.
+gadget|n|ˈɡædʒət|küçük alet, aygıt|Can this *gadget* replace a human heart?
+detest|v|dɪˈtest|nefret etmek|I *detest* everyone, and everyone detests me.
+facial|adj/n|ˈfeɪʃəl|yüzle ilgili|She stared at him without any *facial* expression.
+prop|v/n|prɑːp|desteklemek; destek|I'm afraid to fall, please *prop* me up.
+sustainable|adj|səˈsteɪnəbəl|sürdürülebilir|This doesn't really fit in with our *sustainable* development plans.
+misplace|v|mɪˈspleɪs|yanlış yere koymak, kaybetmek|You *misplaced* the keys and caused a delay.
+convict|n|ˈkɑːnvɪkt|hükümlü; suçlu bulmak|The *convict* escaped from prison.
+likelihood|n|ˈlaɪkliˌhʊd|olasılık|What's the *likelihood* of you getting the sack?
+prophet|n|ˈprɑːfət|peygamber, kâhin|He started studying the life of our *prophet*.
+rotate|v|ˈroʊˌteɪt|döndürmek, dönmek|They *rotated* the tires on my car.
+monotonous|adj|məˈnɑːtənəs|tekdüze|I'm tired of the *monotonous* life.
+collaboration|n|kəˌlæbəˈreɪʃən|iş birliği|I'd like to thank you for your *collaboration*.
+irony|n|ˈaɪrəni|ironi|Can you see the *irony* in this situation?
+aimlessly|adv|ˈeɪmləsli|amaçsızca|I walked about *aimlessly* on the street.
+clench|v|klentʃ|sıkmak (diş, yumruk)|Please *clench* your teeth.
+pioneer|v/n|paɪəˈnɪr|öncü; öncülük etmek|I don't feel like a *pioneer*.
+conserve|v|kənˈsɝːv|korumak, idareli kullanmak|We must try to *conserve* our natural resources.
+spacious|adj|ˈspeɪʃəs|geniş, ferah|Father made our living room more *spacious*.
+maternal|adj|məˈtɝːnəl|anneye ait, anne tarafından|It's my *maternal* uncle who buys from him.
+clutter|n/v|ˈklʌtɚ|dağınıklık|Who left all this *clutter* on the floor?
+circulation|n|ˈsɝːkjəˌleɪʃən|dolaşım; tiraj|Let's ask at the *circulation* desk.
+sprout|v/n|spraʊt|filizlenmek; filiz|In order to *sprout*, seeds need air and water.
+hypocrisy|n|hɪˈpɑːkrəsi|ikiyüzlülük|I'm sick of the *hypocrisy*.
+knowledgeable|adj|ˈnɑːlədʒəbəl|bilgili|He believes he's more *knowledgeable* than everyone else.
+carrier|n|ˈkæriɚ|taşıyıcı|The airline is the country's largest *carrier*.
+pigeon|n|ˈpɪdʒən|güvercin|She freaked out when a *pigeon* flew in.
+swap|v/n|swɑːp|değiş tokuş etmek|He wishes he could *swap* places with her.
+discard|v|dɪˈskɑːrd|atmak, elden çıkarmak|It's not easy to *discard* a bad habit.
+flattery|n|ˈflætəri|dalkavukluk, iltifat|You won't fool me with your *flattery*.
+obscure|v/adj|əbˈskjʊr|belirsiz, az bilinen; gizlemek|It's quite *obscure* what this sentence means.
+wrench|v|rentʃ|çekip koparmak, burkmak|He *wrenched* the letter from my hand.
+orchard|n|ˈɔːrtʃɚd|meyve bahçesi|I caught him stealing pears in the *orchard*.
+embark|v|emˈbɑːrk|gemiye binmek; başlamak (on)|They *embarked* on a long journey.
+unsettle|v|ʌnˈsetəl|huzursuz etmek|We shouldn't leave the matter *unsettled*.
+stretching|n|ˈstretʃɪŋ|esneme hareketi|*Stretching* before running is important.
+recharge|v|riˈtʃɑːrdʒ|yeniden şarj etmek|I forgot to *recharge* my mobile phone.
+tangled|adj|ˈtæŋɡəld|dolaşmış, karışmış|I've become *tangled* up in a web of lies.
+cynical|adj|ˈsɪnɪkəl|alaycı, insanlara güvenmeyen|People grow more *cynical* with age.
+recess|n|ˈriːses|ara, teneffüs|The judge called for a *recess* of two hours.
+expire|v|ɪkˈspaɪr|süresi dolmak|My driver's license will *expire* next week.
+tedious|adj|ˈtiːdiəs|sıkıcı, bıktırıcı|I find this kind of work very *tedious*.
+peacock|n|ˈpiːˌkɑːk|tavus kuşu|He's as proud as a *peacock*.
+ewe|n|juː|dişi koyun|The *ewe* likes to hide in the barn.
+flatter|v|ˈflætɚ|pohpohlamak|You don't need to *flatter* your boss.
+flick|v|flɪk|hafifçe vurmak, sallamak|I saw you *flick* your tail.
+clutch|v/n|klʌtʃ|sıkıca tutmak; debriyaj|A drowning man will *clutch* at a straw.
+batter|n|ˈbætɚ|hırpalamak; sulu hamur|Mix the eggs into the *batter*.
+fatigue|n|fəˈtiːɡ|yorgunluk|Despite his *fatigue*, he studied late into the night.
+bulk|n|bʌlk|hacim, büyük kısım|He finished the *bulk* of his work before dinner.
+fossil|n|ˈfɑːsəl|fosil|They found the *fossil* of a dinosaur.
+ego|n|ˈiːɡoʊ|benlik, ego|He knows how to destroy a person's *ego*.
+premise|n|ˈpremɪs|önerme, varsayım|I don't see anything wrong with your *premise*.
+violet|adj|ˈvaɪəlɪt|mor, menekşe rengi|Who knows the difference between purple and *violet*?
+scenario|n|sɪˈnerioʊ|senaryo, olası durum|Plan for the *scenario* where things don't work out.
+intuition|n|ˌɪntuːˈɪʃən|sezgi|We put too much faith in our *intuition*.
+sacrifice|n/v|ˈsækrəˌfaɪs|fedakârlık; feda etmek|Parents often make *sacrifices* for their children.
+crumb|n|krʌm|kırıntı|He only extracted a *crumb* from it.
+snail|n|sneɪl|salyangoz|The taxi seemed to go as slowly as a *snail*.
+insecure|adj|ˈɪnsəkjɚ|kendine güvensiz|She felt *insecure* about her children's future.
+preach|v|priːtʃ|vaaz vermek|Stop smoking, doctor, and practice what you *preach*.
+psychiatrist|n|səˈkaɪətrəst|psikiyatrist|The *psychiatrist* helped her with her anxiety.
+appliance|n|əˈplaɪəns|ev aleti|I can't fix the *appliances*.
+peasant|n|ˈpezənt|köylü, rençper|But the *peasant* smiled at him.
+harass|v|həˈræs|taciz etmek, rahat vermemek|I don't want you to *harass* them.
+resilience|n|rɪˈzɪliəns|dayanıklılık, toparlanma gücü|Your *resilience* serves as an inspiration to many.
+trauma|n|ˈtrɔːmə|travma|Mark talked about his *trauma* in detail.
+blister|n/v|ˈblɪstɚ|su toplama, kabarcık|My *blister* hurts when I close my hand.
+collaborate|v|kəˈlæbəˌreɪt|birlikte çalışmak|It isn't true that you like to *collaborate*.
+fuse|n|fjuːz|sigorta; kaynaştırmak|I can't find our box of *fuses*.
+inheritance|n|ɪnˈherətəns|miras|The oldest son succeeded in doubling his *inheritance*.
+vicious|adj|ˈvɪʃəs|vahşi, kötü niyetli; kısır (döngü)|The answer leads us to a *vicious* circle.
+aquarium|n|əˈkweriəm|akvaryum|I needed to add water to my *aquarium*.
+resent|v|rɪˈzent|içerlemek, gücenmek|I *resent* the dentist who hurt my teeth.
+honk|v/n|hɑːŋk|korna çalmak|He *honked* his horn as she drove by.
+calorie|n|ˈkæləri|kalori|It's important to watch one's *calories*.
+reap|v|riːp|biçmek, meyvesini toplamak|You will *reap* the fruits of your actions.
+timid|adj|ˈtɪmɪd|ürkek, çekingen|She's a very *timid* girl.
+con|v/n|kɑːn|dolandırmak; dolandırıcılık|I'm not a *con* artist.
+rumble|v/n|ˈrʌmbəl|gümbürdemek; gümbürtü|The ground began to *rumble*.
+confide|v|kənˈfaɪd|sırrını açmak|You're the only person in whom I *confide*.
+tangle|v/n|ˈtæŋɡəl|dolaştırmak; düğüm|Don't pull, or you'll *tangle* the threads.
+hypocrite|n|ˈhɪpəˌkrɪt|ikiyüzlü kişi|He is a *hypocrite* who never does what he says.
+amateur|n/adj|ˈæməˌtɝː|amatör|She gave an *amateur* performance on the piano.
+simplicity|n|sɪmˈplɪsəti|sadelik|I like the *simplicity* of her dress.
+reminisce|v|ˌreməˈnɪs|eski günleri anmak|My grandfather loves to *reminisce* about his youth.
+rustle|v/n|ˈrʌsəl|hışırdamak; hışırtı|He heard the *rustle* of a bush.
+hostile|adj|ˈhɑːstəl|düşmanca|I don't feel *hostile* toward you.
+grumble|v|ˈɡrʌmbəl|söylenmek, homurdanmak|She began to *grumble* and then to weep.
+slack|adj|slæk|gevşek; durgun (iş)|The rope was too *slack*.
+canoe|n|kəˈnuː|kano|A big wave turned over his *canoe*.
+abound|v|əˈbaʊnd|bol olmak|Fish *abound* in this lake.
+remorse|n|rɪˈmɔːrs|pişmanlık|He didn't show any *remorse* for his actions.
+beforehand|adv|bɪˈfɔːrˌhænd|önceden|Unfortunately I forgot to charge my camera *beforehand*.
+crave|v|kreɪv|çok istemek, can atmak|You'll eventually get the attention you *crave*.
+plunge|v/n|plʌndʒ|dalmak, atılmak|She tends to *plunge* into new challenges head first.
+crumble|v|ˈkrʌmbəl|ufalamak, ufalanmak|Can you *crumble* cheese on the salad?
+tailor|n/v|ˈteɪlɚ|terzi; uyarlamak|That *tailor* always uses very good material.
+utensil|n|juːˈtensəl|mutfak gereci|I eat using a *utensil*.
+immense|adj|ɪˈmens|muazzam|He left an *immense* fortune to his children.
+trying|adj|ˈtraɪɪŋ|zorlayıcı, sabır isteyen|Just like you, I haven't slept in these *trying* days.
+sarcastic|adj|sɑːrˈkæstɪk|iğneleyici, alaycı|He's very *sarcastic*, isn't he?
+resin|n|ˈrezən|reçine|Professionals use a *resin* very similar to this.
+reassure|v|riːəˈʃʊr|içini rahatlatmak|I'll call your mother to *reassure* her.
+bouquet|n|buːˈkeɪ|buket|He presented me with a *bouquet* of flowers.
+grounds|n|ɡraʊndz|gerekçe; arazi|He resigned on the *grounds* of ill health.
+naive|adj|naɪˈiːv|saf, toy|You're even more *naive* than I thought.
+verdict|n|ˈvɝːdɪkt|jüri kararı, hüküm|The jury finally came back with a *verdict*.
+hack|v/n|hæk|izinsiz girmek (bilgisayar), kırmak|I don't know how to *hack* computers.
+meaningless|adj|ˈmiːnɪŋləs|anlamsız|The days go by, but life feels *meaningless*.
+wicked|adj|ˈwɪkəd|kötü kalpli|The *wicked* witch lived in the forest.
+diversity|n|dɪˈvɝːsɪti|çeşitlilik|Labels often limit our understanding of nature's *diversity*.
+refreshing|adj|rɪˈfreʃɪŋ|ferahlatıcı|I find that very *refreshing*.
+injustice|n|ɪnˈdʒʌstɪs|adaletsizlik|How can we put a stop to this *injustice*?
+torment|v/n|tɔːrˈment|eziyet etmek; eziyet|Bad children love to *torment* animals.
+chill|n/v|tʃɪl|rahatlamak; soğukluk|There was a *chill* in the air.
+reluctantly|adv|rɪˈlʌktəntli|isteksizce|He *reluctantly* agreed that he wouldn't tell her.
+apt to|v|æpt tuː|-meye eğilimli|He's *apt to* forget things.
+stray|v/adj|streɪ|yoldan sapmak; başıboş|I will never *stray* from my path.
+conviction|n|kənˈvɪkʃən|kanaat, inanç; mahkûmiyet|His *conviction* overshadows all his previous achievements.
+accustomed|adj|əˈkʌstəmd|alışkın|They soon became quite *accustomed* to each other.
+apt|adj|æpt|uygun, yerinde|You've found a very *apt* translation.
+provoke|v|prəˈvoʊk|kışkırtmak|The cat will scratch you if you *provoke* it.
+hedgehog|n|ˈhedʒˌhɑːɡ|kirpi|You really need to keep your *hedgehog* warm.
+numb|adj/v|nʌm|uyuşmuş; uyuşturmak|My fingers were *numb* with cold.
+isolated|adj|ˈaɪsəˌleɪtəd|yalıtılmış, ıssız|I feel very *isolated* here.
+chilly|adj|ˈtʃɪli|serin, soğuk|It's too *chilly* for us to sit here.

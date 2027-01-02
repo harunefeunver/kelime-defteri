@@ -1,0 +1,811 @@
+norms|normlar, kurallar
+notable|dikkate değer
+notwithstanding|-e rağmen
+numb|uyuşmuş; uyuşturmak
+oblige|mecbur etmek; iyilik etmek
+obscure|belirsiz, az bilinen; gizlemek
+obscurely|anlaşılmaz biçimde
+occupant|oturan, içinde bulunan kişi
+occupational|mesleki
+oddity|tuhaflık
+offspring|yavru, çocuk
+orchard|meyve bahçesi
+ordinarily|normalde, genellikle
+organizational|örgütsel, kurumsal
+otter|su samuru
+outset|başlangıç
+overalls|tulum (iş kıyafeti)
+overdraft|eksi bakiye, kredili hesap
+oversee|denetlemek, yönetmek
+panorama|panorama, geniş manzara
+panoramic|panoramik
+parasite|asalak, parazit
+paternal|babaya ait, baba tarafından
+paternalistic|aşırı korumacı, ataerkil tavırlı
+pathos|acıma uyandıran nitelik
+paywall|ücretli erişim duvarı
+peacock|tavus kuşu
+peasant|köylü, rençper
+pedicure|pedikür
+pendulum|sarkaç
+peninsula|yarımada
+perceptive|sezgisi güçlü
+perpetuate|sürdürmek, kalıcı kılmak
+persecute|zulmetmek
+persecution|zulüm
+personalize|kişiselleştirmek
+pertain to|ilgili olmak
+pertinent|yerinde, konuyla ilgili
+phenomenal|olağanüstü
+physicality|fizikselliğe dayanma
+physique|vücut yapısı
+pigeon|güvercin
+pinnacle|doruk
+pioneer|öncü; öncülük etmek
+placid|sakin, durgun
+plaque|diş plağı; plaket
+plaster|alçı, sıva; yara bandı
+plausibility|akla yatkınlık
+pleasurable|zevkli
+ploy|oyun, hile
+plumbing|su tesisatı
+plummet|hızla düşmek
+plunge|dalmak, atılmak
+poetess|kadın şair
+poise|özgüvenli duruş, denge
+portable|taşınabilir
+portray|tasvir etmek
+possessor|sahip
+posture|duruş
+pounce|üstüne atılmak
+preach|vaaz vermek
+preacher|vaiz
+precision|kesinlik, hassasiyet
+predecessor|öncül, selef
+premier|başbakan; en önde gelen
+premise|önerme, varsayım
+premises|bina ve çevresi, işletme alanı
+privileged|ayrıcalıklı
+profess|iddia etmek, açıkça söylemek
+professionalism|profesyonellik
+profoundly|derinden
+prohibitive|engelleyici, çok pahalı
+prop|desteklemek; destek
+prophet|peygamber, kâhin
+prophetic|geleceği bildiren
+prospective|olası, müstakbel
+protagonist|başkahraman
+provisions|erzak; hükümler
+provocative|kışkırtıcı
+provoke|kışkırtmak
+prowl|sinsice dolaşmak
+psyche|ruh, zihin|The book explores the human *psyche*.
+psychiatric|psikiyatrik
+psychiatrist|psikiyatrist
+purity|saflık
+quarry|taş ocağı
+quest|arayış
+quip|nükteli söz
+quirk|tuhaf huy
+quirky|kendine özgü, ilginç biçimde tuhaf
+radiator|radyatör
+rapport|uyumlu ilişki
+rarity|nadirlik, nadir şey
+readable|okunaklı
+realism|gerçekçilik
+realist|gerçekçi kişi
+reap|biçmek, meyvesini toplamak
+reassurance|güven verme, rahatlatma
+reassure|içini rahatlatmak
+recess|ara, teneffüs
+recharge|yeniden şarj etmek
+recognizable|tanınabilir
+rediscover|yeniden keşfetmek
+refreshing|ferahlatıcı
+refurbish|yenilemek, tadilat yapmak
+relapse|nüksetmek; nüks
+relinquish|vazgeçmek, bırakmak
+reluctantly|isteksizce
+remedial|telafi edici, destek (dersi)
+reminisce|eski günleri anmak
+reminiscent|anımsatan
+remorse|pişmanlık
+remotely|azıcık, uzaktan
+removed|uzak, kopuk|The story is far *removed* from reality.
+render|kılmak, hâle getirmek
+rendering|yorum, çizim
+renown|ün
+repel|püskürtmek, itmek
+repellant|kovucu (sinek vb.)
+repute|ün, nam|He is a scientist of international *repute*.||n
+resent|içerlemek, gücenmek
+resilience|dayanıklılık, toparlanma gücü
+resin|reçine
+resonate|yankı uyandırmak, çınlamak
+respite|kısa dinlenme, soluklanma
+restoration|restorasyon, onarım
+restorative|onarıcı, güçlendirici
+retention|akılda tutma, elde tutma
+retrace|izini geriye sürmek
+revealing|açığa vuran; dekolte|The interview was very *revealing*.
+revere|derin saygı duymak
+riveting|sürükleyici
+robust|sağlam, güçlü
+rotate|döndürmek, dönmek
+roundup|özet, toparlama
+rudimentary|ilkel, temel düzeyde
+rumble|gümbürdemek; gümbürtü
+rustle|hışırdamak; hışırtı
+ruthless|acımasız
+sacrifice|fedakârlık; feda etmek
+salivate|ağzı sulanmak
+saloon|bar, salon
+salvage|kurtarmak (enkazdan)
+salvation|kurtuluş
+salve|merhem
+sanctity|kutsallık
+sap|bitki özsuyu
+sarcasm|iğneleme, alaycılık
+sarcastic|iğneleyici, alaycı
+sauna|sauna
+scathing|çok sert, yerici
+scenario|senaryo, olası durum
+scoff|alay etmek, dudak bükmek|They *scoffed* at his idea.
+scorn|küçümseme
+scornful|küçümseyen
+scornfully|küçümseyerek
+screenplay|film senaryosu
+screenwriter|senarist
+scrutinize|inceden inceye incelemek
+sedate|sakinleştirici vermek; sakin
+sedentary|hareketsiz, oturarak geçen
+seedling|fide
+self-conscious|çekingen, kendinin fazla farkında
+self-worth|öz değer
+sentient|duyguları olan, hisseden
+sentiment|duygu, görüş
+sentimental|duygusal, hisli
+sequel|devam (film, kitap)
+settee|kanepe
+shambles|darmadağınlık, karmaşa
+shortlist|son aday listesi
+showy|gösterişli
+silhouette|silüet
+simplicity|sadelik
+sketchbook|eskiz defteri
+slack|gevşeklik; gevşemek
+slob|pasaklı
+smug|kendini beğenmiş
+snail|salyangoz
+snooze|kestirmek
+socialization|sosyalleşme
+somber|kasvetli
+somersault|takla
+spacious|geniş, ferah
+specification|şartname, ayrıntılı özellik
+specimen|örnek, numune
+speculation|spekülasyon, tahmin
+speculative|varsayıma dayalı
+spontaneously|kendiliğinden
+sprawl|yayılıp uzanmak
+sprout|filizlenmek; filiz
+squander|çarçur etmek
+staggering|şaşkınlık verici
+stamina|dayanma gücü
+staple|temel gıda; zımba teli|Rice is a *staple* in many countries.
+startling|ürkütücü derecede şaşırtıcı
+stately|görkemli, heybetli
+stiffen|sertleşmek, gerilmek
+stimuli|uyaranlar
+stoke|körüklemek, ateşi beslemek
+strap|kayış, askı
+strapping|iri yapılı, güçlü kuvvetli
+stray|yoldan sapmak; başıboş
+stretching|esneme hareketi|*Stretching* before running is important.
+structural|yapısal
+structurally|yapısal olarak
+stuffy|havasız, bunaltıcı
+stylistic|üslupla ilgili
+subordinate|ast, alt düzey
+suburban|banliyö
+succession|art arda gelme, silsile
+succulent|sulu; sukulent
+suds|sabun köpüğü
+suffice|yetmek
+suitor|talip
+superficially|yüzeysel olarak
+supple|esnek, yumuşak
+suspension|askıya alma; süspansiyon
+sustainable|sürdürülebilir
+swap|değiş tokuş etmek
+symptomatic|belirti gösteren
+synopsis|özet
+synthetic|yapay, sentetik
+tact|incelik, diplomatiklik
+tactful|ince düşünceli, nazik
+tactfully|incelikle
+tailor|terzi; uyarlamak
+tangle|dolaştırmak; düğüm
+tangled|dolaşmış, karışmış
+tantamount|eş değer (to)
+tantrum|öfke nöbeti (çocuk)
+taut|gergin
+tedious|sıkıcı, bıktırıcı
+telltale|ele veren
+temperament|mizaç
+temperamental|değişken mizaçlı, kaprisli
+terrain|arazi
+testament|kanıt; vasiyet
+timid|ürkek, çekingen
+torment|eziyet etmek; eziyet
+toughness|sertlik, dayanıklılık
+tract|geniş arazi; sistem (beden)
+trampoline|trambolin
+tranquil|sakin, huzurlu
+tranquility|huzur, sükûnet
+transatlantic|Atlantik ötesi
+transfix|donakaltmak, büyülemek
+transit|geçiş, transit; toplu taşıma
+trauma|travma
+traumatic|travmatik
+trying|zorlayıcı, sabır isteyen
+turmoil|karışıklık, kargaşa
+turn to|başvurmak, yönelmek
+twitch|seğirmek; seğirme
+tycoon|iş dünyasının devi
+unconventional|alışılmışın dışında
+unconvincing|inandırıcı olmayan
+undaunted|yılmayan
+uneventful|olaysız
+uninspiring|ilham vermeyen, sönük
+unison|hep bir ağızdan (in unison)
+unmanageable|başa çıkılamaz
+unoccupied|boş, kullanılmayan
+unplug|fişini çekmek
+unsettle|huzursuz etmek
+unsettling|tedirgin edici
+unsustainable|sürdürülemez
+untangle|çözmek (dolaşık şeyi)
+unwavering|sarsılmaz
+upheaval|büyük değişim, altüst oluş
+utensil|mutfak gereci
+vegetation|bitki örtüsü
+ventilate|havalandırmak
+ventilation|havalandırma
+verandah|veranda
+verdict|jüri kararı, hüküm
+versatile|çok yönlü
+versatility|çok yönlülük
+vertical|dikey
+verve|canlılık, coşku
+vicious|vahşi, kötü niyetli; kısır (döngü)
+viciously|vahşice
+victorious|galip, muzaffer
+victoriously|zaferle
+violet|mor, menekşe rengi
+vitality|yaşam enerjisi
+voluntarily|gönüllü olarak
+voluntary|gönüllü
+voracious|doymak bilmez
+wares|satılık mallar
+wary|ihtiyatlı, temkinli
+washtub|çamaşır leğeni
+waterfront|sahil kesimi, rıhtım
+wayside|yol kenarı
+whilst|-iken, sırasında
+wicked|kötü kalpli
+wickedly|kötü niyetle, hınzırca
+wizened|kırış kırış, buruşuk
+woo|gönlünü kazanmaya çalışmak
+wooded|ağaçlık
+wrangle|çekişme, ağız dalaşı|||n
+wrench|çekip koparmak, burkmak
+zany|çılgınca komik
+aberration|sapma, anormallik
+abhor|nefret etmek, tiksinmek
+abhorrent|iğrenç, tiksindirici
+abject|sefil, çok kötü
+abundantly|bol bol, fazlasıyla
+accountability|hesap verebilirlik
+accrue|birikmek
+acreage|arazi alanı
+acrobatic|akrobatik
+acrobatics|akrobasi
+ad-lib|doğaçlama yapmak
+additive|katkı maddesi
+adept|usta, becerikli
+adhere|bağlı kalmak; yapışmak
+adulterate|hile katmak, saflığını bozmak
+affectation|yapmacıklık
+aghast|dehşete kapılmış
+agile|çevik
+agility|çeviklik
+allegorical|alegorik
+allegory|alegori
+allot|pay etmek, ayırmak
+allotment|pay, tahsis
+allude|üstü kapalı değinmek
+allusion|gönderme, ima
+amorphous|biçimsiz
+anarchic|anarşik, kuralsız
+angst|kaygı, iç sıkıntısı
+angular|köşeli
+annex|ek bina; ilhak etmek
+anonymity|anonimlik
+anthology|antoloji, seçki
+antidote|panzehir
+antithetical|taban tabana zıt
+apostle|havari
+apprehend|kavramak; tutuklamak
+aptitude|yatkınlık, yetenek
+ardor|coşku, şevk
+arduous|çetin, yorucu
+armory|silah deposu
+artifact|insan yapımı tarihî eser
+artifice|kurnazlık, hile
+assimilate|özümsemek
+astringent|cilt sıkılaştırıcı
+attrition|yıpratma, aşınma
+austerity|kemer sıkma, sadelik
+authenticity|özgünlük, gerçeklik
+automate|otomatikleştirmek
+autonomous|özerk, otonom
+autopilot|otomatik pilot
+averse|isteksiz, karşı
+axiomatic|apaçık, kanıt gerektirmeyen
+babble|anlaşılmaz konuşmak
+banish|sürgün etmek, kovmak
+baroque|barok
+belligerent|kavgacı, saldırgan
+bereft|yoksun
+besiege|kuşatmak
+blight|bitki hastalığı; mahvetmek
+blitz|yoğun kampanya, ani saldırı
+blurb|tanıtım yazısı (kitap)
+bout|nöbet, kısa süre; raunt
+brandish|tehditkârca sallamak
+breadwinner|evi geçindiren kişi
+brevity|kısalık, özlülük
+brim|ağzına kadar dolu olmak
+brimstone|kükürt (eski kullanım)
+brink|eşik, kenar
+brood|kara kara düşünmek
+buzzard|şahin (kuş)
+caffeinate|-
+calamity|felaket
+callous|katı yürekli
+callously|duygusuzca
+calorific|kalorili
+capacious|geniş, hacimli
+centralized|merkezî, merkezileştirilmiş
+choreography|koreografi
+chrysalis|krizalit, kelebek kozası
+circumnavigation|çevresini dolaşma (dünya)
+clinch|garantilemek, sonuca bağlamak
+cloister|manastır avlusu
+coax|tatlılıkla ikna etmek
+cocoon|koza|||n
+cogent|ikna edici, güçlü (sav)
+cognitive|bilişsel
+collide|çarpışmak
+colloquial|konuşma diline ait
+colloquially|konuşma dilinde
+combustion|yanma
+commensurate|orantılı, denk
+commodity|emtia, ticari mal
+compellingly|ikna edici biçimde
+computerize|bilgisayara geçirmek
+conciliation|uzlaştırma
+condone|göz yummak
+confection|şekerleme
+conglomerate|holding, şirketler topluluğu|The *conglomerate* owns over fifty companies.
+conjecture|tahmin, varsayım
+connotation|çağrışım, yan anlam
+consign|terk etmek, göndermek
+consignment|sevkiyat; konsinye
+consternation|şaşkınlık ve korku
+constrained|kısıtlanmış, zorunda hisseden
+contemptuous|küçümseyen
+contemptuously|aşağılayarak
+contractual|sözleşmeye dayalı
+contraption|acayip alet
+contrive|bir yolunu bulmak, tertiplemek
+cordon|kordon, güvenlik çemberi|||n
+corpse|-
+corpus|derlem, külliyat
+correlation|bağıntı, korelasyon
+cosmic|kozmik
+counsel|öğüt, danışma
+counterproductive|ters etki yapan
+crippling|felç edici, çok ağır
+crony|ahbap, yandaş
+crystallization|kristalleşme
+cull|-
+curate|sergi düzenlemek, seçip derlemek
+dampen|azaltmak, hevesini kırmak; nemlendirmek
+deaden|köreltmek, hafifletmek
+deficient|eksik, yetersiz
+delicatessen|şarküteri
+demystify|gizemini gidermek
+denounce|açıkça kınamak
+denunciation|kınama
+depraved|-
+derisive|alaycı
+deterrent|caydırıcı şey
+detract|değerini azaltmak (from)
+deviant|sapkın, normdan sapan
+diffuse|dağınık; yatıştırmak, yaymak|The light in the room was soft and *diffuse*.||adj
+diligently|özenle, çalışkanca
+diminish|azaltmak, azalmak
+disdainful|küçümseyen
+disparage|kötülemek, yermek
+disparaging|küçültücü
+disperse|dağıtmak, dağılmak
+dissemble|gerçek duygularını gizlemek|He tried to *dissemble* his anger.
+disseminate|yaymak
+dissemination|yayma, yayılma
+dissension|görüş ayrılığı, ihtilaf
+distill|damıtmak
+dribble|top sürmek; damlamak
+drudgery|angarya
+ebb|çekilmek (gelgit), azalmak
+eccentricity|tuhaflık
+echo|yankı; yankılanmak
+echolocation|yankıyla yer belirleme
+economize|tasarruf etmek
+ecotourism|ekoturizm
+edify|zihnen ve ahlaken geliştirmek
+elasticity|esneklik
+elated|çok sevinçli
+elation|büyük sevinç
+electrode|elektrot
+embodiment|somut örnek, vücut bulmuş hâl
+embody|somutlaştırmak, temsil etmek
+eminence|saygınlık, yücelik
+eminent|seçkin, tanınmış
+emulate|örnek alıp benzemeye çalışmak
+emulsifier|emülgatör
+emulsify|emülsiyon hâline getirmek
+encompass|kapsamak, çevrelemek
+encumber|yük olmak, engellemek
+engender|doğurmak, yol açmak
+ephemeral|geçici, kısa ömürlü
+equable|dengeli, ılımlı
+equilibrium|denge
+etch|kazımak, oymak
+etching|gravür
+ethos|bir topluluğun değerleri, anlayışı
+euphemism|örtmece, yumuşatılmış ifade
+euphoria|aşırı mutluluk
+euphoric|coşkulu, aşırı mutlu
+exalted|yüce, yüksek
+exorcism|şeytan çıkarma
+exorcist|şeytan çıkaran kişi
+extracurricular|ders dışı
+exude|saçmak, yaymak (güven vb.)
+fabricate|uydurmak; imal etmek
+fabrication|uydurma; imalat
+facsimile|tıpkıbasım
+fallacy|yanılgı, safsata
+feign|-miş gibi yapmak
+ferocity|vahşilik, şiddet
+fete|şenlik
+figuratively|mecazi olarak
+flagging|zayıflayan, gerileyen
+flighty|havai, maymun iştahlı
+flit|uçuşmak, bir görünüp kaybolmak
+fluctuation|dalgalanma
+frolic|hoplayıp oynamak
+fruition|gerçekleşme, meyvesini verme
+gale|şiddetli rüzgâr
+glitzy|şatafatlı
+gout|gut hastalığı
+gravitate|yönelmek, çekilmek
+gravitational|kütle çekimsel
+grievance|şikâyet, yakınma
+habitation|ikamet, oturma
+hamper|engellemek, zorlaştırmak
+haphazard|gelişigüzel
+hapless|talihsiz
+happenstance|rastlantı
+haughty|kibirli
+hauntingly|akıldan çıkmayacak biçimde
+headmistress|kadın okul müdürü
+helm|dümen; yönetim
+herald|müjdelemek, haber vermek
+hermetic|sızdırmaz, dışa kapalı
+hermit|münzevi, inzivada yaşayan
+hindrance|engel
+hindsight|olaydan sonra anlama
+histrionic|aşırı teatral
+hitch|otostop çekmek; aksaklık
+hoist|yukarı çekmek, kaldırmak
+hotelier|otelci
+huddle|birbirine sokulmak
+hull|gemi gövdesi
+hypothesize|varsayımda bulunmak
+hypothetical|varsayımsal
+hysteria|histeri, toplu çılgınlık
+hysterical|isterik; çok komik
+hysterically|isterik biçimde
+idiosyncratic|kendine özgü
+impeccable|kusursuz
+impeccably|kusursuzca
+imperceptible|fark edilemez
+imposition|dayatma, yük
+impresario|gösteri organizatörü
+incipient|yeni başlayan
+incumbent|görevdeki; yükümlülüğü olan|The *incumbent* president lost the election.
+indignant|haksızlığa öfkelenmiş
+indiscretion|patavatsızlık, düşüncesizlik
+individualism|bireycilik
+indolence|tembellik
+indolent|tembel
+induce|ikna etmek, yol açmak
+indulgence|hoşgörü; düşkünlük
+inexorably|önlenemez biçimde
+infallible|yanılmaz
+infernal|cehennemî; lanet
+infernally|cehennem gibi, dayanılmaz derecede
+informant|muhbir, bilgi veren
+ingratiate|yaranmak
+innuendo|imalı söz
+inscrutable|anlaşılmaz, esrarengiz
+instantaneous|anlık
+insular|dar görüşlü, dışa kapalı
+integration|bütünleşme
+intermediary|aracı
+interrogate|sorguya çekmek
+interrogation|sorgulama
+intersperse|aralarına serpiştirmek
+interweave|iç içe örmek
+intrinsic|özünde olan, içsel
+ironic|ironik
+irrelevancy|konu dışılık
+irrevocably|geri dönülmez biçimde
+jargon|jargon, meslek dili
+jarring|uyumsuz, rahatsız edici
+knack|el yatkınlığı, püf noktası
+lament|yakınmak, yasını tutmak
+lassitude|bitkinlik, isteksizlik
+liaise|irtibat kurmak
+locomotion|hareket etme, yer değiştirme
+locomotive|lokomotif
+loiter|boş boş oyalanmak
+lurid|ürkütücü, çarpıcı renkli
+lyrical|lirik, şiirsel
+lyricist|şarkı sözü yazarı
+maelstrom|girdap, keşmekeş
+maggot|kurtçuk
+magnanimous|yüce gönüllü
+magnate|iş dünyasının devi, kodaman
+magpie|saksağan
+malice|kötü niyet, kin
+malicious|kötü niyetli
+malleable|kolay şekil alan
+mangle|-
+materialism|maddecilik
+materialistic|maddiyatçı
+materialize|gerçekleşmek, ortaya çıkmak
+maverick|bağımsız, aykırı kişi
+meager|yetersiz, kıt
+mediate|arabuluculuk yapmak
+mediation|arabuluculuk
+mediocrity|vasatlık
+melancholy|hüzün; hüzünlü
+melodious|ahenkli
+menace|tehdit, tehlike
+menacing|tehditkâr
+mercenary|paralı asker
+merit|değer, erdem; hak etmek
+mesh|ağ örgüsü; birbirine uymak|The window is covered with a fine *mesh*.||n
+meteorological|meteorolojik
+methodological|yöntembilimsel
+methodology|yöntem bilimi
+meticulous|titiz
+meticulously|titizlikle
+minefield|mayın tarlası
+misdemeanor|hafif suç
+monastic|manastıra ait
+moor|kır, fundalık arazi
+moribund|can çekişen, ölmekte olan
+mull over|enine boyuna düşünmek
+myriad|sayısız
+mystique|gizemli hava
+neophyte|acemi, çaylak
+nigh|yakın (eski kullanım)
+nonchalantly|umursamazca
+nostalgia|geçmişe özlem
+nostalgic|geçmişi özleyen
+nostalgically|özlemle
+notoriously|adı çıkmış biçimde
+opacity|saydam olmama, donukluk
+opaque|saydam olmayan, mat
+opulence|zenginlik, şatafat
+ordain|buyurmak; papazlığa atamak
+ore|cevher
+ornate|çok süslü
+outmoded|modası geçmiş
+painstaking|özenli, zahmetli
+painstakingly|büyük özenle
+palate|damak; damak tadı
+parable|kıssa
+paradoxical|paradoksal, çelişkili
+parameter|parametre
+parasitic|asalak
+parochial|dar görüşlü; cemaate ait
+patronize|tepeden bakmak
+patronizing|tepeden bakan
+pedestal|kaide
+perch|tünemek|The bird *perched* on the fence.||v
+pervasive|her yere yayılan
+perverse|aksi, ters
+philanthropist|hayırsever
+plumage|tüyler (kuş)
+plume|iri tüy, sorguç
+plutocrat|gücünü parasından alan kişi
+polysyllabic|çok heceli
+ponderous|ağır, hantal
+ponderously|ağır ağır, hantalca
+posterity|gelecek kuşaklar
+posturing|gösteriş, poz kesme
+practitioner|uygulayıcı, pratisyen
+precocious|erken gelişmiş (çocuk)
+preconception|ön yargı, peşin fikir
+predilection|özel düşkünlük
+preeminent|en üstün, seçkin
+preoccupation|zihni meşgul eden şey
+pressurize|baskı yapmak; basınçlandırmak
+presuppose|önceden varsaymak
+primeval|ilk çağlara ait
+prise|zorlayarak açmak
+prissy|fazla kuralcı, kılı kırk yaran
+procedural|işleyişle ilgili, usule ait
+profitability|kârlılık
+proliferation|hızla çoğalma
+prolong|uzatmak
+promenade|gezinti; sahil yolu
+prone|yatkın, eğilimli
+proportional|orantılı
+proportionally|orantılı olarak
+proposition|önerme, teklif
+proprietary|tescilli, özel mülkiyetli
+prostrate|yüzükoyun yatan; yere kapanmak
+protrude|dışarı çıkmak, fırlamak
+protrusion|çıkıntı
+provincial|taşraya ait
+provocation|kışkırtma
+punitive|cezalandırıcı
+qualitative|nitel
+qualm|vicdan azabı, endişe
+quiver|titremek
+ravish|-
+rebound|geri sekmek; ribaunt
+rebuke|azarlamak; azar
+recitation|ezbere okuma
+recluse|münzevi
+reconciliation|barışma, uzlaşma
+recourse|başvuru yolu, çare
+recuperate|iyileşmek, toparlanmak
+redundancy|gereksiz fazlalık; işten çıkarma
+reissue|yeniden çıkarmak, basmak
+relegate|alt sıraya indirmek
+remit|havale etmek, göndermek
+remonstrate|itiraz etmek, sitem etmek
+remorseful|pişman
+repose|dinlenmek; huzur
+reproach|sitem etmek, kınamak
+residual|artık, kalan
+residue|kalıntı, tortu
+resound|çınlamak, yankılanmak
+resounding|çınlayan; kesin (başarı)
+resuscitate|hayata döndürmek
+resuscitation|hayata döndürme
+retrospective|geçmişe dönük
+reverb|yankı efekti
+reverberate|yankılanmak
+revile|sövüp saymak
+revulsion|tiksinti
+rhetoric|söz sanatı, retorik
+rhetorical|retorik
+rickety|çürük, sallanan
+rift|çatlak; ara bozukluğu
+romp|hoplayıp zıplayarak oynamak
+ruminant|geviş getiren
+ruminate|derin derin düşünmek
+rumination|derin düşünme; geviş getirme
+scavenger|çöp karıştıran; leşçil
+scholarly|akademik, bilimsel
+scroll|kaydırmak (ekran)|||v
+secular|laik, din dışı
+seismic|sismik, depremle ilgili
+shamble|ayak sürüyerek yürümek|The old man *shambled* down the street.
+shimmer|parıldamak
+shoal|sığlık; balık sürüsü
+singe|hafifçe yakmak, ütülemek|She *singed* her hair on a candle.
+skew|çarpıtmak
+slab|kalın dilim, levha
+slither|kayarak ilerlemek (yılan)
+snippet|küçük parça (bilgi)
+solipsism|tekbencilik
+solitary|tek başına, yalnız
+solitude|yalnızlık
+spatial|uzamsal
+spire|sivri kule tepesi
+splinter|kıymık|He had a *splinter* in his finger.||n
+spontaneity|kendiliğindenlik
+squint|gözlerini kısarak bakmak
+squirm|kıvranmak
+stabilize|dengelemek, sabitlemek
+standing|saygınlık, konum; ayakta|He is a lawyer of high *standing*.
+stipulate|şart koşmak
+stratosphere|stratosfer
+stringent|sıkı, katı
+subsidize|para yardımıyla desteklemek
+subsidy|devlet desteği, sübvansiyon
+subsist|geçinmek, hayatta kalmak
+subsistence|geçim
+substantiate|kanıtlamak, doğrulamak
+succumb|yenik düşmek
+sulphur|kükürt
+summarily|hemen, sorgusuz
+superfluous|gereksiz, fazladan
+surrealist|gerçeküstücü
+surreptitious|gizli, kaçamak
+surreptitiously|gizlice
+swivel|kendi ekseninde dönmek
+synthesis|sentez
+tactic|taktik
+tactical|taktiksel
+tantalize|ağzını sulandırmak, umutlandırmak
+teem|kaynamak, dolup taşmak
+tenacious|azimli, inatçı
+tenacity|azim, kararlılık
+thicket|çalılık
+topple|devrilmek, devirmek
+torrential|sağanak hâlinde
+tranquilize|sakinleştirici vermek
+transmitter|verici
+treacherous|hain; tehlikeli
+treacherously|haince, tehlikeli biçimde
+treachery|hainlik
+trifle|önemsiz şey
+truism|herkesin bildiği gerçek
+turret|küçük kule
+unadulterated|katıksız, saf
+uncanny|tekinsiz, esrarengiz
+unequivocal|kesin, açık
+unequivocally|kesin bir dille
+unfeasible|uygulanamaz
+unnerve|sinirini bozmak, cesaretini kırmak
+unnerving|sinir bozucu, ürkütücü
+unobtrusive|göze batmayan
+unpromising|umut vermeyen
+unravel|çözmek, çözülmek
+utilitarian|faydacı, işlevsel
+utilization|kullanım, yararlanma
+vandal|kamu malına zarar veren
+vandalize|tahrip etmek
+venomous|zehirli (hayvan)
+verily|gerçekten (eski kullanım)
+veritable|gerçek, tam anlamıyla
+vermin|haşarat
+vicinity|civar
+vindicate|haklı çıkarmak
+vindication|haklı çıkma
+virtuosity|ustalık, virtüözlük
+virtuoso|virtüöz
+vocational|mesleki
+vortex|girdap
+wallow|yuvarlanmak, kendini kaptırmak
+wane|azalmak, zayıflamak
+wayward|söz dinlemez, asi
+wheeze|hırıltıyla solumak
+whir|vızıldamak (pervane gibi)
+whirlwind|kasırga, hortum
+wholly|tamamen
+wistful|özlemli, hüzünlü
+wistfully|özlemle, dalgın dalgın
+wordsmith|söz ustası
+wrack|zorlamak (beynini), yıpratmak
+zoology|zooloji, hayvan bilimi

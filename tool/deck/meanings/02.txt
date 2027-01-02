@@ -1,0 +1,1150 @@
+period|dönem, süre|It was a happy *period* of my life.
+person|kişi, insan|She is a very kind *person*.
+personal|kişisel, özel|Can I ask a *personal* question?
+pet|evcil hayvan|Do you have a *pet*?
+phone|telefon; telefon etmek|
+photo|fotoğraf|
+piano|piyano|
+pick|seçmek; koparmak|*Pick* a card from the box.
+picnic|piknik|
+picture|resim; fotoğraf|
+piece|parça|
+pig|domuz|There are ten *pigs* on the farm.
+pink|pembe|She is wearing a *pink* dress.
+pizza|pizza|We ate *pizza* last night.
+place|yer|This is a quiet *place*.
+plane|uçak|The *plane* leaves at six.
+play|oynamak; çalmak; oyun|The children are *playing* in the garden.
+player|oyuncu|He is the best *player* in the team.
+please|lütfen|
+pleasure|zevk, memnuniyet|It's a *pleasure* to meet you.
+pocket|cep|
+poem|şiir|I wrote a *poem* for my mother.
+point|nokta; puan|Our team won by two *points*.
+pollution|kirlilik|
+pool|havuz|
+poor|fakir, yoksul|
+pop|pop müzik|
+post|posta|
+poster|afiş, poster|
+potato|patates|
+practice|pratik; alıştırma yapmak|You need more *practice*.
+pray|dua etmek|
+present|hediye|I bought a *present* for my sister.
+pretty|güzel, hoş|
+price|fiyat|What is the *price* of this bag?
+prince|prens|
+princess|prenses|
+problem|problem, sorun|
+program|program|
+purple|mor|
+push|itmek|
+put|koymak|*Put* the book on the table.
+quarter|çeyrek|It's a *quarter* past two.
+question|soru|
+quickly|hızla, çabucak|He ran *quickly* to the door.
+rabbit|tavşan|
+radio|radyo|I listen to the *radio* in the car.
+rain|yağmur; yağmur yağmak|
+rainy|yağmurlu|
+rat|sıçan|
+read|okumak|I *read* a book every week.
+reader|okur, okuyucu|The book has many young *readers*.
+reading|okuma|
+ready|hazır|Dinner is *ready*.
+real|gerçek|Is this a *real* diamond?
+really|gerçekten|
+red|kırmızı|
+reporter|muhabir|
+restaurant|restoran|
+review|değerlendirme, yorum|
+ribbon|kurdele|
+rice|pirinç, pilav|We eat *rice* with chicken.
+rich|zengin|
+ride|binmek; yolculuk|
+right|doğru; sağ|That's the *right* answer.
+ring|çalmak (zil, telefon)|
+river|nehir, ırmak|
+role|rol|
+room|oda|
+row|sıra|We sat in the front *row*.
+rude|kaba|
+rule|kural|You must follow the *rules*.
+ruler|cetvel|I drew a line with a *ruler*.
+run|koşmak|
+sad|üzgün|Why are you so *sad*?
+sailor|denizci|
+salad|salata|
+sale|satış; indirim|This house is for *sale*.
+same|aynı|
+sandwich|sandviç|I had a cheese *sandwich* for lunch.
+say|söylemek, demek|
+school|okul|
+science|bilim, fen|
+scientist|bilim insanı|
+sea|deniz|
+seat|koltuk, oturacak yer|Is this *seat* free?
+second|ikinci|
+section|bölüm|
+see|görmek|
+self|kendi, benlik|She is happy again, back to her old *self*.
+sell|satmak|
+sentence|cümle|
+set|kurmak, ayarlamak|I *set* the alarm for six.
+seven|yedi|
+seventeen|on yedi|
+seventy|yetmiş|
+shake|sallamak|*Shake* the bottle before you open it.||v
+she|o (kadın)|*She* is my sister.
+sheep|koyun|
+shelf|raf|
+ship|gemi|
+shirt|gömlek|
+shoe|ayakkabı|
+shop|dükkân, mağaza|
+shopping|alışveriş|We go *shopping* on Saturdays.
+short|kısa|
+should|-meli (tavsiye)|
+shoulder|omuz|
+shower|duş|I take a *shower* every morning.
+shy|utangaç|
+sick|hasta|
+side|taraf, yan|The bank is on the other *side* of the street.
+sight|görüş; görülecek yer|We want to see the *sights* of the city.
+sign|işaret, tabela|The *sign* says "No parking".
+sing|şarkı söylemek|
+singer|şarkıcı|
+sir|efendim, beyefendi|
+sister|kız kardeş|
+sit|oturmak|
+site|yer; site|
+six|altı|
+sixteen|on altı|
+sixty|altmış|
+size|beden, boyut|What *size* are your shoes?
+skirt|etek|
+sky|gökyüzü|
+sleep|uyumak|
+slow|yavaş|This bus is very *slow*.
+small|küçük|
+smart|akıllı; şık|She is a *smart* student.
+smell|koku|What's that *smell*?
+smile|gülümseme|
+smith|demirci|
+smoke|duman|
+smoking|sigara içme|*Smoking* is bad for your health.
+snake|yılan|
+snow|kar|
+snowy|karlı|It was a cold, *snowy* day.
+so|bu yüzden; çok|It was late, *so* we went home.
+soccer|futbol|
+social|sosyal, toplumsal|
+sofa|kanepe|
+some|biraz, bazı|
+someone|biri, birisi|
+something|bir şey|
+son|oğul, erkek evlat|
+song|şarkı|
+soon|yakında, birazdan|
+sorry|üzgün; özür dilerim|I'm *sorry* I'm late.
+soup|çorba|
+special|özel|Today is a *special* day.
+speech|konuşma, nutuk|He gave a short *speech*.
+spell|harf harf söylemek|How do you *spell* your name?||v
+sport|spor|What's your favourite *sport*?
+spot|leke; yer|There's a *spot* on your shirt.
+spring|ilkbahar|Flowers open in *spring*.
+spy|casus|
+stage|sahne|The singer walked onto the *stage*.
+stand|ayakta durmak|Please *stand* up.||v
+star|yıldız|I can see many *stars* in the sky.
+station|istasyon|
+stay|kalmak|
+step|adım; adım atmak|The baby took her first *step*.||n/v
+stone|taş|
+stop|durmak; durak|
+store|mağaza, dükkân|
+story|hikâye|
+straight|düz, dosdoğru|Go *straight* and turn left.
+strange|garip, tuhaf|
+street|sokak, cadde|
+strong|güçlü|My brother is very *strong*.
+student|öğrenci|
+study|ders çalışmak|
+subject|konu; ders|My favourite *subject* is history.
+subway|metro|
+successful|başarılı|She is a *successful* lawyer.
+sugar|şeker|
+suggestion|öneri|
+sum|toplam, tutar|
+summer|yaz|
+sun|güneş|
+Sunday|pazar|We visit my grandmother on *Sunday*.
+sunny|güneşli|It's a *sunny* day today.
+sunshine|güneş ışığı|
+super|süper, harika|We had a *super* holiday.
+supermarket|süpermarket|
+sure|emin|Are you *sure*?
+surf|sörf yapmak|He likes to *surf* in summer.||v
+surprise|sürpriz|
+survey|anket|
+sweet|tatlı|This apple is very *sweet*.
+swim|yüzmek|
+swimming|yüzme|*Swimming* is good exercise.
+swimming pool|yüzme havuzu|
+t-shirt|tişört|
+table|masa|
+take|almak, götürmek|*Take* an umbrella with you.
+talk|konuşmak|
+tall|uzun (boy)|My brother is very *tall*.
+taxi|taksi|
+tea|çay|
+teach|öğretmek|
+teacher|öğretmen|
+team|takım, ekip|
+technology|teknoloji|
+telephone|telefon|
+television|televizyon|
+temple|tapınak|
+ten|on|
+tennis|tenis|
+terrible|berbat, korkunç|The weather was *terrible*.
+test|test, sınav|We have a maths *test* tomorrow.
+than|-den, -dan (karşılaştırma)|She is taller *than* me.
+thank|teşekkür etmek|
+thanks|teşekkürler|*Thanks* for your help.
+that|şu, o|Who is *that* man?
+the|belirli tanımlık (o, bilinen)|Close *the* door, please.
+theater|tiyatro|
+their|onların|*Their* car is new.
+them|onları, onlara|
+then|sonra; o zaman|We ate dinner and *then* watched a film.
+there|orada, oraya|Your keys are over *there*.
+these|bunlar, bu|*These* shoes are too small.
+they|onlar|*They* are my friends.
+thick|kalın|This is a very *thick* book.
+thin|ince; zayıf|The cat is very *thin*.
+thing|şey|What is that *thing* on the table?
+think|düşünmek|
+thirteen|on üç|
+thirty|otuz|
+this|bu|
+those|şunlar, o|Who are *those* people?
+three|üç|
+Thursday|perşembe|See you on *Thursday*.
+ticket|bilet|
+tiger|kaplan|
+tight|dar, sıkı|These trousers are too *tight*.
+time|zaman; saat|What *time* is it?
+tired|yorgun|
+to|-e, -a|I'm going *to* the market.
+today|bugün|
+toilet|tuvalet|
+tomato|domates|
+tomorrow|yarın|
+tonight|bu akşam, bu gece|
+too|çok fazla; de/da|The coffee is *too* hot.
+tool|alet, araç|
+tooth|diş|
+top|üst, tepe|We climbed to the *top* of the hill.
+topic|konu|
+touch|dokunmak|Don't *touch* that, it's hot!||v
+towel|havlu|I need a clean *towel*.
+tower|kule|
+town|kasaba, şehir|
+toy|oyuncak|
+travel|seyahat etmek|
+tree|ağaç|
+trip|gezi, yolculuk|
+trousers|pantolon|These *trousers* are too long.
+truck|kamyon|
+true|doğru, gerçek|Is that story *true*?
+try|denemek|*Try* this cake, it's delicious.||v
+tube|tüp; metro (Londra)|
+turkey|hindi|
+turn|dönmek; sıra|*Turn* left at the corner.
+tv|televizyon|
+twelve|on iki|The shop closes at *twelve*.
+twenty|yirmi|
+two|iki|
+type|tür, tip|What *type* of music do you like?
+ugly|çirkin|It's an *ugly* building.
+umbrella|şemsiye|
+uncle|amca, dayı|
+under|altında|The cat is *under* the bed.
+underline|altını çizmek|||v
+up|yukarı|We walked *up* the hill.
+us|bizi, bize|
+use|kullanmak|
+usually|genellikle|I *usually* walk to school.
+vacation|tatil|
+vase|vazo|
+vegetable|sebze|
+very|çok|
+video|video|
+volleyball|voleybol|
+vote|oy|
+waiter|garson (erkek)|
+waitress|garson (kadın)|
+wake|uyanmak, uyandırmak|I *wake* up at seven.||v
+walk|yürümek; yürüyüş|
+wall|duvar|There is a picture on the *wall*.
+want|istemek|I *want* a glass of water.
+war|savaş|
+warm|ılık, sıcak|
+wash|yıkamak|
+watch|izlemek; kol saati|
+water|su|
+way|yol; biçim|Can you tell me the *way* to the station?
+we|biz|*We* live in a small town.
+wear|giymek, takmak|She often *wears* a hat.
+week|hafta|There are seven days in a *week*.
+weekend|hafta sonu|
+welcome|hoş geldiniz|*Welcome* to our home!
+well|iyi, iyice|You speak English *well*.
+what|ne|*What* is your job?
+wheel|tekerlek|A bicycle has two *wheels*.
+when|ne zaman; -dığında|*When* is your birthday?
+where|nerede, nereye|*Where* do you live?
+which|hangi|*Which* bag is yours?
+white|beyaz|
+who|kim|*Who* is that girl?
+whose|kimin|*Whose* coat is this?
+why|neden, niçin|*Why* are you late?
+wife|eş, karı|
+will|-ecek, -acak|I *will* help you tomorrow.
+wind|rüzgâr|The *wind* is very strong today.
+window|pencere|
+winter|kış|
+wish|dilek|
+with|ile, birlikte|
+woman|kadın|That *woman* is my aunt.
+wonderful|harika|
+word|kelime, sözcük|What does this *word* mean?
+work|çalışmak; iş|
+worker|işçi, çalışan|
+world|dünya|She wants to travel the *world*.
+would|-erdi, ister (kibar istek)|*Would* you like some tea?
+write|yazmak|
+writer|yazar|
+yard|avlu, bahçe|The children are playing in the *yard*.
+year|yıl, yaş|
+yellow|sarı|
+yes|evet|*Yes*, I can help you.
+yesterday|dün|
+yogurt|yoğurt|
+you|sen, siz; seni, sizi|
+young|genç|
+your|senin, sizin|Is this *your* phone?
+yours|seninki, sizinki|
+yourself|kendin, kendine|Don't hurt *yourself* with that knife.
+zoo|hayvanat bahçesi|
+ability|yetenek, beceri|
+abroad|yurt dışında, yurt dışına|
+accept|kabul etmek|
+acceptable|kabul edilebilir|
+account|hesap|I opened a bank *account* yesterday.
+across|karşısına, bir yandan öbürüne|
+act|davranmak, hareket etmek|You must *act* quickly.||v
+addition|ek, ilave|
+additional|ek, ilave|
+adjective|sıfat|
+admire|hayran olmak|
+adult|yetişkin|
+advanced|ileri, gelişmiş|This book is for *advanced* students.
+advantage|avantaj|
+adventure|macera|
+advertisement|reklam, ilan|
+advertising|reklamcılık|
+advise|tavsiye etmek|
+affair|mesele, olay|
+against|karşı|Everyone was *against* the plan.
+aged|yaşlı; yaşında|He has two children *aged* five and seven.
+agency|ajans, acente|
+agent|temsilci, acente|
+ahead|ileride, önde|
+air|hava|
+aisle|koridor (uçak, market)|I'd like a seat on the *aisle*.
+alarm|alarm|
+alarm clock|çalar saat|
+alive|canlı, hayatta|
+alright|iyi, tamam|
+ambition|hırs, büyük istek|
+among|arasında (ikiden çok)|
+amused|eğlenmiş, keyiflenmiş|
+amusement|eğlence|
+ancestor|ata|
+ancient|çok eski, antik|
+angel|melek|
+angrily|öfkeyle|
+ankle|ayak bileği|
+anniversary|yıl dönümü|
+annoy|sinirlendirmek|
+annoying|sinir bozucu|
+anxious|endişeli|
+anymore|artık (olumsuz)|
+anyway|yine de, zaten|
+anywhere|herhangi bir yer, hiçbir yer|
+apart|ayrı, parçalara|
+apartment|apartman dairesi|
+apparently|görünüşe göre|
+appearance|görünüş|
+architecture|mimarlık, mimari|
+area|bölge, alan|
+argument|tartışma|
+armchair|koltuk|
+armed|silahlı|
+artificial|yapay|
+asleep|uykuda|The baby is *asleep*.
+assistant|yardımcı, asistan|My *assistant* will help you.||n
+association|ilişki; dernek|
+astronaut|astronot|
+athlete|atlet, sporcu|
+atom|atom|
+attack|saldırı; saldırmak|
+attention|dikkat|
+attractive|çekici|
+audience|seyirci, dinleyici|
+audio|ses, işitsel|
+author|yazar|
+automatic|otomatik|
+automatically|otomatik olarak|
+award|ödül|
+awful|berbat|
+background|arka plan|
+badly|kötü bir şekilde; çok|
+badminton|badminton|
+bake|fırında pişirmek|
+balcony|balkon|
+balloon|balon|
+banking|bankacılık|
+barbecue|mangal, barbekü|
+barber|berber|
+bargain|kelepir; pazarlık, anlaşma|
+basic|temel|
+basically|temelde, aslında|
+basket|sepet|
+batch|parti, bir seferlik miktar|
+battery|pil, akü|
+bay|koy, körfez|
+beauty|güzellik|
+beer|bira|
+beg|yalvarmak|
+beginner|yeni başlayan|
+beginning|başlangıç|
+behavior|davranış|
+being|varlık|Every human *being* needs love.
+belly|karın, göbek|
+belt|kemer|
+bench|bank, sıra|
+bend|bükmek, eğmek|
+besides|ayrıca, üstelik|
+beyond|ötesinde|
+bill|hesap, fatura|Could we have the *bill*, please?
+bite|ısırık, lokma|
+blackboard|kara tahta|
+blanket|battaniye|
+blonde|sarışın, sarı|
+bloom|çiçek açmak|||v
+board game|kutu oyunu|
+boil|kaynatmak, haşlamak|
+boiled|haşlanmış|
+bonus|ikramiye, prim|
+bookcase|kitaplık|
+bookshelf|kitap rafı|
+bookshop|kitapçı|
+bored|sıkılmış|
+boss|patron, şef|
+bra|sutyen|
+brainstorm|beyin fırtınası yapmak|||v
+brake|fren|
+branch|dal; şube|
+brand|marka|Which *brand* of coffee do you buy?
+brave|cesur|
+breeze|esinti, hafif rüzgâr|
+bride|gelin|
+brilliant|çok parlak, harika|
+budget|bütçe|
+bug|böcek; yazılım hatası|
+bulb|ampul|
+burn|yakmak, yanmak|||v
+bury|gömmek|
+bus station|otogar|
+bus stop|otobüs durağı|
+bush|çalı|
+businessman|iş adamı|
+businesswoman|iş kadını|
+cab|taksi|
+cafeteria|kafeterya|
+calendar|takvim|
+camping|kamp yapma|
+campus|kampüs|
+capital|başkent|
+capital letter|büyük harf|
+captain|kaptan|
+car park|otopark|
+carrot|havuç|
+cash|nakit para|
+cassette|kaset|
+castle|kale, şato|
+cent|sent|
+center|merkez|
+centimeter|santimetre|
+century|yüzyıl|
+cereal|tahıl gevreği|
+certain|emin, kesin|
+certainly|kesinlikle, elbette|
+chain|zincir|
+chairman|başkan|
+champagne|şampanya|
+championship|şampiyona, şampiyonluk|
+chapter|bölüm (kitap)|
+chart|grafik, çizelge|
+chat|sohbet etmek|
+cheek|yanak|
+cheer|neşelendirmek; tezahürat yapmak|
+chef|şef, aşçı|
+chemical|kimyasal|
+cheque|çek|
+chess|satranç|
+chest|göğüs; sandık|
+childhood|çocukluk|
+chili|acı biber|
+chimpanzee|şempanze|
+chin|çene|
+chirp|cıvıldamak|||v
+choice|seçim, seçenek|
+cigarette|sigara|
+citizen|vatandaş|
+classic|klasik|
+classical music|klasik müzik|
+cleaner|temizlikçi|The *cleaner* comes twice a week.
+clear|açık, net|
+clearly|açıkça|
+clerk|memur, tezgâhtar|
+click|tıklamak|*Click* on the picture to open it.
+climbing|tırmanma, tırmanış|
+clone|klonlamak|
+clown|palyaço|
+clue|ipucu|
+coast|kıyı, sahil|
+coin|madeni para|
+cola|kola|
+colorful|renkli, rengârenk|
+column|sütun|
+comb|tarak|
+comic|çizgi roman; komik|
+commitment|bağlılık; verilmiş söz|
+committee|komite, kurul|
+communication|iletişim|
+company|şirket|
+comparative|göreceli, karşılaştırmalı|He lives in *comparative* ease.||adj
+competition|yarışma, rekabet|
+complaint|şikâyet|
+complete|tam, eksiksiz|
+composer|besteci|
+confused|kafası karışmış|
+consist|oluşmak, ibaret olmak (of)|
+contact|iletişim; iletişim kurmak|
+container|kap, kutu|
+context|bağlam|
+continent|kıta|
+contrast|zıtlık, karşıtlık|
+control|kontrol|
+convenience|uygunluk, kolaylık|
+cooker|ocak, fırın|
+cooking|yemek pişirme|
+cooler|soğutucu|
+correctly|doğru biçimde|
+cost|maliyet; -e mal olmak|
+count|saymak|
+country|ülke|
+countryside|kırsal, kır|
+couple|çift; birkaç|
+court|mahkeme; kort|
+crazy|deli, çılgın|
+creative|yaratıcı|
+creativity|yaratıcılık|
+creature|yaratık, canlı|
+credit|kredi|
+cricket|kriket|
+crime|suç|
+crisp|cips|He ate a whole bag of *crisps*.
+criticize|eleştirmek|
+cross|karşıya geçmek; çarpı|
+crowd|kalabalık|
+crowded|kalabalık|
+crown|taç|
+cruise|gemi yolculuğu|
+cupboard|dolap|
+curry|köri|
+curse|lanet; küfür|
+custom|gelenek|
+cycling|bisiklete binme|
+daily|günlük, her gün|
+dam|baraj|
+dancer|dansçı|
+danger|tehlike|
+dangerous|tehlikeli|
+daylight|gün ışığı|
+death|ölüm|
+debate|tartışma, münazara|
+deep|derin|
+deeply|derinden|
+degree|derece; diploma|
+dentist|diş hekimi|
+department store|büyük mağaza|
+description|tarif, betimleme|
+desert|çöl|Camels can live in the *desert*.
+dessert|tatlı|
+destroy|yok etmek|
+detail|ayrıntı|
+developed|gelişmiş|
+diamond|elmas|
+diary|günlük (defter)|
+diet|diyet, beslenme|
+differently|farklı biçimde|
+difficulty|zorluk|
+digital camera|dijital fotoğraf makinesi|
+dinosaur|dinozor|
+direct|doğrudan; açık sözlü|
+direction|yön|
+director|müdür; yönetmen|
+disadvantage|dezavantaj|
+disagree|aynı fikirde olmamak|
+disappointing|hayal kırıklığı yaratan|
+disco|disko|
+discussion|tartışma, görüşme|
+dishonest|dürüst olmayan|
+dislike|sevmemek, hoşlanmamak|I *dislike* getting up early.||v
+display|sergileme, gösteri|
+disturb|rahatsız etmek|
+divide|bölmek, paylaştırmak|
+dizzy|başı dönen|
+double|çift, iki kişilik|
+download|indirmek (internetten)|
+downstairs|alt kata, alt katta|
+downtown|şehir merkezine, merkezde|
+drawer|çekmece|
+drawing|çizim|
+dressed|giyinmiş|
+drill|matkap|
+driver's license|ehliyet|
+drug|ilaç; uyuşturucu|
+drugstore|eczane, kozmetik mağazası|
+duck|ördek|
+during|sırasında, boyunca|
+dust|toz|
+earring|küpe|
+earth|dünya; toprak|
+earthquake|deprem|
+easily|kolayca|
+east|doğu|
+editor|editör|
+education|eğitim|
+educational|eğitici|
+elderly|yaşlı|
+electric|elektrikli|
+elephant|fil|
+elevator|asansör|
+elsewhere|başka yerde, başka yere|
+embarrassing|utandırıcı|
+emergency|acil durum|
+empty|boş|
+endangered|nesli tehlikede|
+ending|son, bitiş|
+energetic|enerjik|
+enormous|kocaman, devasa|
+entertainment|eğlence|
+entrance|giriş|
+envelope|zarf|
+envy|kıskançlık, imrenme|
+episode|bölüm (dizi)|
+error|hata|
+escalator|yürüyen merdiven|
+essay|deneme, kompozisyon|
+euro|avro|
+ever|hiç, şimdiye dek|
+exactly|tam olarak|
+exam|sınav|
+except|hariç, dışında|
+exchange|değişim, takas|
+exhibition|sergi|
+expert|uzman|
+explanation|açıklama|
+explore|keşfetmek|
+expression|ifade|
+extra|ekstra, fazladan|
+extremely|son derece|
+fact|gerçek, olgu|
+fairly|oldukça|
+fancy|gösterişli, süslü|We had dinner at a *fancy* restaurant.
+fantastic|harika|
+far|uzak, uzağa|
+fare|yol ücreti|
+fascinating|büyüleyici|
+fashion|moda|
+fast food|hazır yemek|
+favor|iyilik|
+fear|korku|
+feather|tüy|
+feature|özellik|
+fee|ücret|
+female|dişi, kadın|
+fence|çit|
+few|az, birkaç|
+fiction|kurgu, edebi eser|
+fighter|dövüşçü, savaşçı|
+figure|rakam; anlamak (figure out)|
+film|film|
+final|son, nihai|
+finally|sonunda|
+first name|ad, ilk isim|
+fisherman|balıkçı|
+fit|formda; uygun|
+flea|pire|
+flight|uçuş|
+float|yüzmek, su üstünde durmak|Wood *floats* on water.||v
+flood|sel|
+flour|un|
+fog|sis|
+folder|klasör, dosya|
+fool|aptal, budala|
+footballer|futbolcu|
+forbid|yasaklamak|
+forest|orman|
+forever|sonsuza dek|
+fork|çatal|
+fortunately|neyse ki, iyi ki|
+fortune|servet; şans|
+forward|ileriye, ileri|
+frame|çerçeve|
+frank|açık sözlü, dürüst|
+freedom|özgürlük|
+freeze|dondurmak, donmak|
+fresh|taze; dinç|
+fridge|buzdolabı|
+fried|kızarmış|
+friendship|arkadaşlık, dostluk|
+frighten|korkutmak|
+frightened|korkmuş|
+frightening|korkutucu|It was a *frightening* dream.
+fry|patates kızartması (çoğul)|
+fully|tamamen|
+function|işlev görmek, çalışmak|
+furniture|mobilya|
+further|daha fazla, ek|
+gallery|galeri|
+garage|garaj|
+garlic|sarımsak|
+gas|benzin; gaz|
+gate|kapı (bahçe, havaalanı)|
+gather|toplamak, toplanmak|They *gathered* around the fire.
+gender|cinsiyet|
+generation|kuşak, nesil|
+gentle|nazik, yumuşak|
+globe|yerküre, dünya|
+glove|eldiven|
+golden|altın|
+golf|golf|
+good-looking|yakışıklı, güzel|
+government|hükümet|
+grace|zarafet|
+graduate|mezun olmak|
+gram|gram|
+grandchild|torun|
+granddaughter|kız torun|
+grandson|erkek torun|
+granny|nine, büyükanne|
+grateful|minnettar|
+greatly|büyük ölçüde, çok|
+greedy|açgözlü|
+grilled|ızgara|
+grocery store|bakkal, market|
+guard|bekçi, koruma|
+guidebook|rehber kitap|
+gun|silah, tabanca|
+half-price|yarı fiyatına|
+ham|jambon|
+handbag|el çantası|
+handicapped|-
+happily|mutlulukla|
+happiness|mutluluk|
+harmful|zararlı|
+harmony|uyum|
+harvest|hasat|
+hate|nefret etmek|
+headphone|kulaklık|
+headteacher|okul müdürü|
+heat|ısı, sıcaklık|
+heating|ısıtma, kalorifer|
+heavily|ağır biçimde, çok|
+helpful|yardımsever, faydalı|
+hero|kahraman|
+herself|kendisi, kendini (kadın)|
+hey|hey, baksana|
+high school|lise|
+highway|otoyol|
+hike|doğa yürüyüşü|
+hiking|doğa yürüyüşü yapma|
+himself|kendisi, kendini (erkek)|
+hit|vurmak|He *hit* the ball very hard.
+hockey|hokey|
+honey|bal|
+honor|onur, şeref|
+horror|korku, dehşet|
+host|ev sahibi|
+hug|sarılmak|
+human|insan, insana ait|
+hundred|yüz (100)|
+hunter|avcı|
+ID|kimlik|Can I see your *ID*, please?
+ill|hasta|
+illegal|yasa dışı|
+image|imaj, görüntü|
+imagination|hayal gücü|
+impatient|sabırsız|
+importance|önem|
+importantly|önemli olarak, önemlisi|
+impossible|imkânsız|
+inch|inç (2,54 cm)|
+indeed|gerçekten, hakikaten|
+independence|bağımsızlık|
+indicate|göstermek, belirtmek|
+indoor|kapalı alanda, iç mekân|
+inexpensive|ucuz|
+inner|iç, içteki|
+insect|böcek|
+inspiration|ilham|
+instant|anlık, hemen olan|
+instrument|çalgı; alet|
+intelligence|zekâ|
+intelligent|zeki|
+interest|ilgi|
+international|uluslararası|
+invade|işgal etmek|
+invent|icat etmek|
+invention|icat, buluş|
+itself|kendisi, kendini (nesne)|
+jam|reçel|
+jelly|jöle|
+joke|şaka, fıkra|
+journey|yolculuk|
+joy|neşe, sevinç|
+junior|küçük, alt sınıf|
+junk|çöp, ıvır zıvır|
+killer|-
+kilo|kilo|
+kilogram|kilogram|
+kilometer|kilometre|
+kindly|nazikçe|She *kindly* helped me with my bags.||adv
+kingdom|krallık|
+kit|takım, set|
+knock|kapı vurma sesi|
+knowledge|bilgi|
+labor|emek, iş gücü|
+lake|göl|
+lamp|lamba|
+land|inmek (uçak)|
+landscape|manzara, arazi|
+lane|şerit; dar yol|
+last|son; geçen|I saw him *last* week.
+latest|en son, en yeni|
+latter|ikincisi, sonraki|
+law|kanun, yasa|
+lawyer|avukat|
+laziness|tembellik|
+lead|önderlik; öncülük|
+learner|öğrenen kişi|
+least|en az|
+leather|deri (malzeme)|
+leisure|boş zaman|
+lemon|limon|
+lemonade|limonata|
+less|daha az|
+level|seviye, düzey|
+liberty|özgürlük|
+license|ruhsat, ehliyet|You need a *license* to drive.||n
+lifestyle|yaşam tarzı|
+lip|dudak|
+liter|litre|
+lively|canlı, hareketli|
+load|yük|
+local|yerel|
+lock|kilit|
+logical|mantıklı|
+loose|bol; gevşek|
+loudly|yüksek sesle|
+lover|sever, tutkun; sevgili|
+low|alçak, düşük|
+luckily|neyse ki, şansına|
+lunchtime|öğle vakti|
+lyric|şarkı sözü (çoğul)|||n
+mad|kızgın; deli|
+magic|sihir; sihirli|
+main course|ana yemek|
+mainly|başlıca, çoğunlukla|
+major|büyük, önemli|
+make-up|makyaj|
+maker|yapımcı, üretici|He is a *maker* of fine furniture.
+male|erkek|
+mall|alışveriş merkezi|
+manager|yönetici, müdür|
+manner|tarz, biçim|
+mark|işaret; not|The teacher gave me a good *mark*.
+market|pazar, piyasa|
+married|evli|
+marry|evlenmek|
+marvelous|olağanüstü|
+material|malzeme, kumaş|
+max|en fazla, maksimum|
+meaning|anlam|
+medal|madalya|
+medical|tıbbi|
+melon|kavun|
+member|üye|
+menu|menü|
+metal|metal|
+meter|metre; sayaç|
+method|yöntem|
+midday|öğle vakti|
+midnight|gece yarısı|
+might|-ebilir (olasılık)|It *might* rain tomorrow.
+military|askerî|
+million|milyon|
+mineral water|maden suyu|
+mirror|ayna|
+missing|kayıp, eksik|
+mix|karıştırmak|
+model|model|
+modern|modern, çağdaş|
+mosque|cami|
+mostly|çoğunlukla|
+motorway|otoyol|
+mug|kupa, büyük bardak|
+murder|-
+museum|müze|
+mushroom|mantar|
+musical|müzikal, müzikle ilgili|
+myself|kendim, kendimi|
+mysterious|gizemli|
+mystery|gizem|
+napkin|peçete|
+nation|ulus, millet|
+national|ulusal, millî|
+native|yerli, ana (dil)|
+natural|doğal|
+nature|doğa|We should protect *nature*.
+nearly|neredeyse|
+negative|olumsuz|
+net|ağ; internet|The fish were caught in a *net*.||n
+next|sonraki, gelecek|
+next to|yanında, bitişiğinde|
+no one|hiç kimse|
+nobody|hiç kimse|
+noisy|gürültülü|
+noon|öğle|
+normal|normal|
+north|kuzey|
+noun|isim (dil bilgisi)|
+novel|roman|
+nowadays|bugünlerde, günümüzde|
+oak|meşe|
+occupation|meslek|
+official|resmî|
+oil|yağ; petrol|
+olive oil|zeytinyağı|
+Olympic|olimpik|
+omelet|omlet|
+onion|soğan|
+online|çevrim içi, internette|
+operate|işletmek, çalıştırmak|
+opinion|görüş, fikir|
+oppose|karşı çıkmak|
+opposite|karşıt, ters|
+organize|düzenlemek|
+organized|düzenli|
+original|özgün, orijinal|
+orphan|yetim, öksüz|
+ourselves|kendimiz, kendimizi|
+out of|-den dışarı; dışında|
+oven|fırın|
+overseas|denizaşırı, yurt dışında|
+overweight|fazla kilolu|
+painter|ressam; boyacı|
+pal|arkadaş, dost|
+pan|tava|
+panic|panik|
+part|bölüm, parça|
+partly|kısmen|
+pass|geçmek|
+passage|parça (metin); geçit|
+passenger|yolcu|
+pasta|makarna|
+path|patika, yol|
+pea|bezelye|
+peaceful|huzurlu, barışçıl|
+pear|armut|
+pence|peni (çoğul)|
+penfriend|mektup arkadaşı|
+pepper|biber, karabiber|
+perfect|mükemmel, kusursuz|
+perfectly|mükemmel biçimde|
+perform|yapmak; sahnelemek|
+performance|performans, gösteri|
+perfume|parfüm|
+perhaps|belki|
+permission|izin|
+personality|kişilik|
+petrol|benzin|
+petrol station|benzin istasyonu|
+photograph|fotoğraf|
+photographer|fotoğrafçı|
+photography|fotoğrafçılık|
+physical|fiziksel|*Physical* exercise is good for you.
+physically|fiziksel olarak|
+pile|yığın|
+pilgrim|hacı|
+pill|hap|
+pilot|pilot|
+pity|yazık; acıma|
+planet|gezegen|
+plant|bitki|
+plastic|plastik|
+plate|tabak|
+playful|oyuncu, şakacı|
+playground|oyun alanı|
+pleasant|hoş, keyifli|
+pleased|memnun|
+pleasing|hoşa giden|
+plural|çoğul|
+plus|artı|
+police|polis|
+police officer|polis memuru|
+police station|karakol|
+policeman|polis (erkek)|
+policewoman|polis (kadın)|
+political|siyasi|
+pollute|kirletmek|
+popular|popüler, sevilen|
+population|nüfus|
+portrait|portre|
+position|konum, pozisyon|
+possible|mümkün, olası|
+possibly|belki, muhtemelen|
+post office|postane|
+pour|dökmek, doldurmak (içecek)|
+power|güç; elektrik|
+powerful|güçlü|
+prediction|tahmin|
+pride|gurur|
+principal|okul müdürü|||n
+print|yazdırmak, basmak|
+printer|yazıcı|
+private|özel, kişisel|
+pro|profesyonel, usta|
+product|ürün|
+production|üretim|
+professional|profesyonel|
+progressive|ilerici|
+pronounce|telaffuz etmek|How do you *pronounce* this word?
+pronunciation|telaffuz|
+proper|uygun, düzgün|
+psychologist|psikolog|
+public|halk, kamu|
+publish|yayımlamak|
+pull|çekmek|
+punctuation|noktalama|
+queen|kraliçe|
+quick|hızlı, çabuk|
+quietly|sessizce|
+quiz|kısa sınav, bilgi yarışması|
+racket|raket|
+raincoat|yağmurluk|
+range|çeşit; aralık|The shop has a wide *range* of shoes.
+rap|rap müzik|My son listens to *rap* all day.
+rate|oran; ücret|
+rating|puan, derecelendirme|
+raw|çiğ, ham|Don't eat *raw* chicken.
+ray|ışın|
+receipt|fiş, makbuz|
+recently|son zamanlarda|
+receptionist|resepsiyonist|
+record|kaydetmek|
+recycle|geri dönüştürmek|
+refrigerator|buzdolabı|
+regular|düzenli|
+regularly|düzenli olarak|
+relaxed|rahat, gevşemiş|
+remote|uzak, ücra|
+rent|kira; kiralamak|
+repair|tamir; tamir etmek|
+reply|cevap, yanıt|
+report|rapor, haber|
+represent|temsil etmek|
+request|rica, istek|
+response|yanıt, tepki|
+retire|emekli olmak|
+retired|emekli|
+return|geri dönmek, iade etmek|
+reunion|yeniden buluşma|
+rhythm|ritim|
+road|yol|
+roast|fırında kızartmak, kavurmak|
+rob|soymak|
+robbery|soygun|
+robin|kızılgerdan|
+rock|kaya|
+roll|yuvarlamak, yuvarlanmak|The ball *rolled* under the car.||v
+romance|aşk, romantizm|
+romantic|romantik|
+roof|çatı|
+root|kök|The *roots* of this tree are very deep.
+rope|ip, halat|
+roughly|yaklaşık, aşağı yukarı|The trip takes *roughly* two hours.
+round|yuvarlak|We sat at a *round* table.||adj
+roundabout|döner kavşak|Turn left at the *roundabout*.
+royal|kraliyete ait|
+rugby|ragbi|
+ruin|mahvetmek|
+rumor|söylenti|
+runner|koşucu|
+running|koşma, koşu|*Running* keeps me fit.
+rush|acele, telaş|
+sadly|üzgün bir şekilde, ne yazık ki|
+safe|güvenli, güvende|
+sailing|yelken sporu|
+sake|hatır, uğur|
+salt|tuz|
+sample|örnek, numune|
+sandy|kumlu|We walked along the *sandy* beach.
+satisfy|tatmin etmek|
+sauce|sos|
+sausage|sosis|
+scale|ölçek; tartı|
+scarf|atkı, eşarp|
+scene|sahne|
+scenery|manzara|
+schedule|program, çizelge|
+schoolwork|okul ödevi, ders|
+scientific|bilimsel|
+scissors|makas|
+scream|çığlık|
+screen|ekran|
+screw|vida|We need a longer *screw*.
+script|senaryo, metin|
+seafood|deniz ürünleri|
+seaside|deniz kıyısı|
+secret|sır|
+secretary|sekreter|
+seed|tohum|
+seek|aramak|
+semester|dönem, yarıyıl|
+senior|kıdemli, büyük|
+sense|anlam; duyu|
+seriously|ciddi biçimde|
+serve|hizmet etmek, servis yapmak|
+sew|dikmek (dikiş)|
+shade|gölge (serinlik)|
+shadow|gölge|
+shall|-elim mi, -ecek|*Shall* we go now?

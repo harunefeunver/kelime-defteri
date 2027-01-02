@@ -1,0 +1,1329 @@
+shampoo|şampuan
+shape|şekil, biçim
+shell|kabuk; deniz kabuğu|We collected *shells* on the beach.
+shine|parlamak
+shock|şok
+shoot|ateş etmek; şut atmak|He tried to *shoot* the ball into the goal.
+shop assistant|tezgâhtar
+shore|kıyı
+shout|bağırmak|Don't *shout* at me!||v
+shut|kapatmak
+sightseeing|gezip görme, turistik gezi
+silence|sessizlik
+silently|sessizce
+silly|aptalca, saçma
+silver|gümüş
+simple|basit
+simply|basitçe, sadece
+singing|şarkı söyleme|Her *singing* is beautiful.
+single|tek; bekâr
+singular|tekil
+sink|lavabo
+sitting room|oturma odası
+skate|paten
+skateboarding|kaykay yapma
+skating|paten kayma|We went *skating* on the lake.
+ski|kayak
+skiing|kayak yapma|*Skiing* is my favourite winter sport.
+slave|-
+sleepless|uykusuz
+sleepy|uykulu
+slice|dilim
+slide|kaydırak; kayma
+slim|ince, zayıf
+slowly|yavaşça
+smooth|pürüzsüz
+smoothly|sorunsuzca
+snack|atıştırmalık
+snowboarding|snowboard yapma
+soap|sabun|Wash your hands with *soap*.
+society|toplum|We live in a modern *society*.
+sock|çorap
+soda|gazoz, soda
+soft|yumuşak
+soft drink|alkolsüz içecek, meşrubat
+softly|yavaşça, yumuşakça
+software|yazılım
+soldier|asker
+solution|çözüm
+somebody|biri, birisi
+someday|bir gün, günün birinde
+somewhere|bir yerde, bir yere
+sound|ses
+source|kaynak
+south|güney
+space|boşluk, yer; uzay
+spaceship|uzay gemisi
+spaghetti|spagetti
+speaker|konuşmacı; hoparlör
+speed|hız
+spill|dökmek (kazayla)
+splash|su sıçratmak
+split|bölmek, ayrılmak|We *split* the bill.||v
+spoon|kaşık
+spread|yaymak, sermek|||v
+square|kare; meydan
+stadium|stadyum
+staff|personel
+stair|merdiven basamağı
+stamp|pul; damga
+state|durum; devlet
+statement|ifade, açıklama
+statue|heykel
+steak|biftek
+stomach|mide
+stomachache|karın ağrısı
+storm|fırtına
+stove|ocak, soba
+stranger|yabancı
+strategy|strateji
+strength|güç, kuvvet
+strike|grev|The workers are on *strike*.
+string|ip; tel
+strongly|güçlü biçimde
+structure|yapı
+stuff|şeyler, eşya
+style|stil, tarz
+success|başarı
+successfully|başarıyla
+such|böyle, öylesine
+sudden|ani
+suitable|uygun
+suitcase|bavul
+summary|özet
+sunflower|ayçiçeği
+sunglasses|güneş gözlüğü
+sunlight|güneş ışığı
+supper|akşam yemeği
+surfing|sörf
+surname|soyadı
+surprised|şaşırmış
+surprising|şaşırtıcı
+survive|hayatta kalmak
+swallow|yutmak|I can't *swallow* this big pill.
+sweat|terlemek
+sweater|kazak
+sweetheart|sevgili, canım
+swimming costume|mayo
+swimsuit|mayo
+symbol|sembol, simge
+symphony|senfoni
+system|sistem
+table tennis|masa tenisi
+tablespoon|yemek kaşığı
+talent|yetenek
+tap|musluk
+tape|bant
+target|hedef
+task|görev
+tear|gözyaşı
+teenage|ergen, genç
+teenager|ergen, genç
+temperature|sıcaklık, ateş
+terrify|dehşete düşürmek
+text|metin; mesaj atmak
+text message|kısa mesaj
+textbook|ders kitabı
+theirs|onlarınki
+themselves|kendileri, kendilerini
+thief|hırsız
+third|üçüncü
+thirsty|susamış
+though|gerçi, -e rağmen
+thousand|bin
+thunderstorm|gök gürültülü fırtına
+tidy|toplamak; derli toplu
+tie|kravat
+tights|külotlu çorap
+till|-e kadar
+timetable|ders programı, tarife
+tip|uç; bahşiş; ipucu
+title|başlık, unvan
+toast|kızarmış ekmek|I had *toast* and eggs for breakfast.
+toe|ayak parmağı
+tone|ses tonu
+toothache|diş ağrısı
+toothbrush|diş fırçası
+tour|tur, gezi
+tour guide|tur rehberi
+tourist|turist
+toward|-e doğru
+track|iz; parça (müzik)
+trade|ticaret, meslek
+tradition|gelenek
+traditional|geleneksel
+traffic|trafik
+traffic light|trafik ışığı
+training|eğitim, antrenman
+tram|tramvay
+trap|tuzak
+traveler|gezgin, yolcu
+treasure|hazine
+trick|numara, hile
+trouble|sorun, dert
+truly|gerçekten, içtenlikle
+truth|gerçek, doğru
+tune|melodi, ezgi
+twice|iki kez
+uncertain|belirsiz
+uncomfortable|rahatsız
+underwater|su altı
+uneasy|huzursuz
+unfair|adaletsiz, haksız
+unforgettable|unutulmaz
+unfortunately|ne yazık ki, maalesef
+unhappy|mutsuz
+unhealthy|sağlıksız
+uniform|üniforma
+unimportant|önemsiz
+unit|birim, ünite
+university|üniversite
+unknown|bilinmeyen
+unlike|farklı, -e benzemeyen
+unnecessary|gereksiz
+unpleasant|hoş olmayan
+unusual|alışılmadık
+upon|üzerine
+upset|üzgün, keyfi kaçmış
+upstairs|üst kata, üst katta
+used|alışkın (used to); kullanılmış
+usual|her zamanki
+valley|vadi
+value|değer
+verb|fiil
+video game|video oyunu
+view|manzara; görüş
+village|köy
+violent|şiddetli, şiddet içeren
+violin|keman
+visitor|ziyaretçi
+vocabulary|kelime bilgisi, sözcük dağarcığı
+voice|ses (insan)
+walking|yürüyüş, yürüme|*Walking* is good for your health.
+wallet|cüzdan
+wander|dolaşmak, gezinmek
+washing machine|çamaşır makinesi
+washing-up|bulaşık yıkama
+wave|dalga
+weak|zayıf, güçsüz
+wealth|zenginlik, servet
+web|ağ, internet
+web page|web sayfası
+website|internet sitesi
+wedding|düğün
+weekday|hafta içi günü
+weekly|haftalık
+weep|ağlamak|||v
+weigh|tartmak, ağırlığında olmak
+weight|ağırlık, kilo
+well-known|tanınmış
+west|batı
+wet|ıslak
+whatever|her ne, ne olursa
+wheelchair|tekerlekli sandalye
+while|-ken, sırasında
+whole|bütün, tam
+whom|kimi, kime
+wide|geniş
+widely|geniş ölçüde, yaygın
+wild|vahşi, yabani
+windy|rüzgârlı
+wine|şarap
+winner|kazanan
+wisdom|bilgelik
+wise|bilge, akıllı
+within|içinde (süre, sınır)
+wood|odun, tahta
+wooden|ahşap
+wool|yün
+worldwide|dünya çapında
+worried|endişeli
+writing|yazı, yazma
+yeah|evet (gündelik)
+youth|gençlik
+zone|bölge
+able|yapabilen, yetenekli|Will you be *able* to come tomorrow?
+abnormal|anormal
+aboard|gemide, uçakta
+absence|yokluk, bulunmama
+absent|yok, devamsız|Two students are *absent* today.
+absolute|mutlak, tam
+absolutely|kesinlikle, tamamen
+abundance|bolluk
+abundant|bol
+academic|akademik
+academy|akademi
+accent|aksan; vurgu
+acceptance|kabul
+access|erişim|Do you have *access* to the internet?
+accessible|erişilebilir, kolay anlaşılır
+accessory|aksesuar
+accidental|kazara olan
+accidentally|kazara, yanlışlıkla
+accompany|eşlik etmek
+according to|-e göre
+accountant|muhasebeci
+accuracy|doğruluk, kesinlik
+accurately|doğru biçimde
+accuse|suçlamak
+accustom|alıştırmak
+ache|ağrı, sızı
+achievement|başarı
+acknowledgment|onay, teslim alındı bildirimi
+acquaintance|tanıdık
+active|aktif, hareketli
+actress|kadın oyuncu
+ad|reklam
+administration|yönetim
+admiration|hayranlık
+admission|giriş, kabul
+adopt|benimsemek; evlat edinmek
+adorable|çok sevimli
+advance|ilerlemek
+adverb|zarf (dil bilgisi)
+adverbial|zarf niteliğinde
+advert|reklam, ilan
+advertise|reklamını yapmak
+adviser|danışman
+aerobics|aerobik
+affection|sevgi, şefkat
+afterward|sonradan
+afterwards|sonradan, daha sonra
+agenda|gündem
+aggressive|saldırgan
+agreement|anlaşma
+agricultural|tarımsal
+agriculture|tarım
+aid|yardım; yardım etmek
+air conditioning|klima
+air force|hava kuvvetleri
+airline|hava yolu
+alcohol|alkol
+alcoholic|alkollü; alkolik
+alike|benzer
+allergic|alerjik
+allowance|ödenek; harçlık
+aloud|yüksek sesle
+alphabet|alfabe
+alternative|alternatif, seçenek
+altogether|toplam, tamamen
+amazed|hayrete düşmüş|We were *amazed* at his memory.
+amazing|şaşırtıcı, harika
+ambulance|ambulans
+amusing|eğlenceli, komik
+analysis|analiz, çözümleme
+analyze|analiz etmek
+anger|öfke
+angle|açı
+animated|canlı, hararetli
+animation|animasyon
+announcement|duyuru
+annoyance|sıkıntı, rahatsızlık
+annoyed|sinirlenmiş
+annual|yıllık
+annually|her yıl
+ant|karınca
+antique|antika
+antonym|zıt anlamlı kelime
+anxiety|kaygı
+anxiously|endişeyle
+anyhow|her neyse, yine de
+ape|maymun (kuyruksuz)
+apology|özür
+appeal|çekicilik; başvuru
+appetite|iştah
+applaud|alkışlamak
+applause|alkış
+application|başvuru; uygulama
+appoint|atamak
+appreciation|takdir, minnettarlık
+approval|onay
+approve|onaylamak
+approximately|yaklaşık olarak
+architect|mimar
+arise|ortaya çıkmak
+arithmetic|aritmetik
+army|ordu
+arrangement|düzenleme, ayarlama
+arrest|tutuklamak; tutuklama
+arrival|varış
+arrow|ok
+artist|sanatçı
+artistic|sanatsal
+ashamed|utanmış
+aside|kenara, bir yana
+aspect|yön, açı
+aspirin|aspirin
+assignment|ödev, görev
+assist|yardım etmek
+assistance|yardım
+associate|ilişkilendirmek; görüşmek (with)
+astronomer|gök bilimci
+athletic|atletik
+atmosphere|atmosfer, ortam
+atomic|atomik
+attach|iliştirmek, eklemek|Please *attach* a photo to the form.
+attachment|ek (e-posta)
+attain|ulaşmak, erişmek
+attraction|çekicilik; ilgi çeken yer
+authority|yetki, otorite
+auxiliary|yardımcı
+avenue|cadde, bulvar
+awareness|farkındalık
+awesome|müthiş, harika
+awkward|sıkıntılı, sakar
+babysit|çocuk bakmak
+babysitter|çocuk bakıcısı
+backache|sırt ağrısı
+backpack|sırt çantası
+backpacking|sırt çantasıyla gezme
+bacon|domuz pastırması
+baggage|bagaj
+baker|fırıncı
+bakery|fırın, pastane
+bald|kel
+bandage|bandaj, sargı
+bang|patlama, gürültü|The door closed with a *bang*.||n
+bank account|banka hesabı
+bare|çıplak, açık
+bark|havlamak|||v
+barman|barmen
+barrel|fıçı, varil
+basement|bodrum
+basin|leğen, lavabo
+basis|temel, dayanak
+bathe|yıkanmak, suya girmek
+battle|savaş, muharebe
+beard|sakal
+beast|canavar, hayvan
+beat|yenmek; vurmak|They *beat* us three to one.
+beautifully|güzel bir şekilde
+beaver|kunduz
+because of|yüzünden, nedeniyle
+bedside|yatak başı
+behalf|adına (on behalf of)
+belief|inanç
+beloved|çok sevilen
+beneath|altında
+bet|bahse girmek
+bilingual|iki dilli
+bin|çöp kutusu
+biochemistry|biyokimya
+biography|biyografi
+biology|biyoloji
+bishop|piskopos
+bitter|acı; kırgın
+bleed|kanamak
+blend|karıştırmak, uyum sağlamak
+bless|kutsamak
+blessing|nimet, hayır dua
+blind|kör, görme engelli
+blog|blog
+blogger|blog yazarı
+blush|yüzü kızarmak|||v
+boast|övünmek
+bold|cesur
+boldly|cesurca
+bomb|bomba; bombalamak
+bond|bağ
+booking|rezervasyon
+boot|bot, çizme; bagaj (araba)
+border|sınır
+boredom|can sıkıntısı
+bounce|zıplamak, sekmek
+bow|papyon; yay; fiyonk
+boxing|boks
+bracelet|bilezik
+brand-new|yepyeni
+brass|pirinç (metal)
+bravely|cesurca
+breakthrough|büyük atılım, çığır açan buluş
+breath|nefes
+breathless|nefes nefese
+breed|üremek; yetiştirmek
+breeding|üreme, yetiştirme
+brick|tuğla
+briefly|kısaca
+brightly|parlak bir şekilde
+broad|geniş
+broadcast|yayın
+broccoli|brokoli
+bronze|bronz
+brotherhood|kardeşlik
+bubble|baloncuk, kabarcık
+buddy|arkadaş, kanka
+builder|inşaatçı, yapı ustası
+bull|boğa
+bullet|mermi
+bulletin|bülten, duyuru
+bump|çarpmak, toslamak
+bunch|demet, grup
+bureau|büro, daire
+burglar|hırsız (eve giren)
+burning|yanan
+burst|patlamak
+bust|-
+butcher|kasap
+buyer|alıcı
+cabbage|lahana
+cabin|kulübe; kabin
+cage|kafes
+calculate|hesaplamak
+calculation|hesaplama
+calculator|hesap makinesi
+calf|buzağı; baldır
+caller|arayan kişi
+calmness|sakinlik
+camel|deve
+campsite|kamp alanı
+canal|kanal
+cancer|kanser
+candle|mum
+canned|konserve|We ate *canned* fish for dinner.
+canteen|kantin, yemekhane
+capacity|kapasite
+capsule|kapsül
+capture|yakalamak, ele geçirmek
+career|kariyer
+careless|dikkatsiz
+carelessly|dikkatsizce
+carelessness|dikkatsizlik
+carpet|halı
+carriage|at arabası; vagon
+carton|karton kutu
+cashpoint|bankamatik
+casual|gündelik, rahat
+categorize|sınıflandırmak
+category|kategori
+cattle|sığır
+caution|dikkat, tedbir
+cautious|tedbirli, temkinli
+cave|mağara
+celebrity|ünlü kişi
+cell|hücre|The human body has many *cells*.
+central|merkezî
+central heating|merkezî ısıtma
+ceremony|tören
+certainty|kesinlik
+challenging|zorlu
+champion|şampiyon
+channel|kanal
+chaos|kargaşa, kaos
+characteristic|özellik, karakteristik
+characterize|nitelendirmek
+chariot|savaş arabası, at arabası
+charity|hayır kurumu, yardımseverlik
+charm|çekicilik
+chase|kovalamaca, takip
+checkout|kasa (market)
+cheerful|neşeli
+chemist|eczacı; kimyager
+chemistry|kimya
+cherish|değer vermek, el üstünde tutmak
+chest of drawers|şifonyer
+chewing gum|sakız
+chief|baş, en önemli; şef
+choir|koro
+choke|boğulmak (soluğu tıkanmak)|He *choked* on a piece of bread.
+chronological|kronolojik
+chuckle|kıkırdama
+circular|dairesel
+circus|sirk
+citizenship|vatandaşlık
+civil|sivil; nazik
+civilization|uygarlık, medeniyet
+classical|klasik
+classify|sınıflandırmak
+cliff|uçurum, yar
+climate|iklim
+climber|dağcı, tırmanıcı
+clinic|klinik
+clip|ataş, toka; kısa video
+closely|yakından
+coal|kömür
+coastal|kıyı, sahil
+cod|morina balığı
+coffin|tabut
+collar|yaka; tasma
+combination|birleşim
+combine|birleştirmek
+comedian|komedyen
+comedy|komedi
+comet|kuyruklu yıldız
+comfort|rahatlık, teselli
+comma|virgül
+command|komut, emir
+comment|yorum
+commercial|ticari
+common sense|sağduyu
+commonly|yaygın olarak
+companion|yol arkadaşı, dost
+comparison|karşılaştırma
+compete|yarışmak, rekabet etmek
+competitive|rekabetçi
+competitor|rakip
+complement|tamamlamak|||v
+completely|tamamen
+complex|karmaşık
+complicate|karmaşıklaştırmak
+compliment|iltifat
+compose|bestelemek, oluşturmak
+composition|kompozisyon, beste
+compound|bileşik
+concentration|konsantrasyon
+concept|kavram
+concerned|endişeli, ilgili
+conclude|sonuca varmak
+conclusion|sonuç
+confidence|güven, öz güven
+confirmation|onay, teyit
+confusing|kafa karıştırıcı
+confusion|kafa karışıklığı
+congratulate|tebrik etmek
+connection|bağlantı
+conquer|fethetmek, yenmek
+conscious|bilinçli
+consequently|sonuç olarak
+conservation|koruma
+conservative|tutucu, muhafazakâr
+consideration|düşünme, göz önüne alma
+consonant|ünsüz (harf)
+constitute|oluşturmak
+constitution|anayasa
+construct|inşa etmek
+construction|inşaat
+consumer|tüketici
+consumption|tüketim
+content|içerik|The *content* of the book is excellent.
+continual|sürekli, sık sık olan
+continually|durmadan
+continuous|kesintisiz
+continuously|aralıksız
+contrary|karşıt, aksi
+contribution|katkı
+convey|iletmek, aktarmak
+copyright|telif hakkı
+correction|düzeltme
+cotton|pamuk|This shirt is made of *cotton*.
+cough|öksürmek
+council|konsey, meclis
+counseling|danışmanlık
+counter|-
+countless|sayısız
+county|il, ilçe (idari bölge)
+courage|cesaret
+courageous|cesur
+courgette|kabak
+craft|zanaat
+crash|çarpışma; çarpmak
+creator|yaratıcı
+criminal|suçlu
+crisis|kriz
+critic|eleştirmen
+critical|eleştirel; kritik
+crop|ekin, mahsul
+crossing|geçit, yaya geçidi|Use the *crossing* to get to the other side.
+crossroads|kavşak
+crow|karga
+cruel|acımasız
+crush|platonik aşk, hoşlanma
+cucumber|salatalık
+cultivate|yetiştirmek, geliştirmek
+cultural|kültürel
+cure|tedavi, çare
+curiosity|merak
+curious|meraklı
+curiously|merakla
+curly|kıvırcık
+currency|para birimi, döviz
+current|güncel, şimdiki
+currently|şu anda
+curriculum|müfredat
+curtain|perde
+curve|eğri, kavis, viraj|The road has a dangerous *curve*.
+cushion|minder, yastık
+customs|gümrük|We went through *customs* at the airport.
+cycle|bisiklete binmek; döngü
+daisy|papatya
+damaged|hasarlı
+damp|nemli
+dangerously|tehlikeli biçimde
+dare|cesaret etmek
+darkness|karanlık
+dating|çıkma, flört
+daze|sersemlik, şaşkınlık
+dazzle|göz kamaştırmak|||v
+deadline|son teslim tarihi
+deadly|ölümcül
+deaf|sağır, işitme engelli
+dealer|satıcı, bayi
+debris|enkaz, moloz
+debt|borç
+decision|karar
+declaration|bildiri, beyan
+declare|ilan etmek
+decrease|azalma; azalmak
+dedicate|adamak
+deed|eylem, iş
+defeat|yenmek
+defender|savunucu, defans oyuncusu
+defense|savunma
+define|tanımlamak
+definite|kesin
+definitely|kesinlikle
+definition|tanım
+delete|silmek
+delicate|hassas, narin
+delight|büyük sevinç
+delighted|çok memnun
+delightful|çok hoş
+delivery|teslimat
+democracy|demokrasi
+democratic|demokratik
+demonstration|gösteri; tanıtım
+depart|ayrılmak, kalkmak (araç)
+department|bölüm, departman
+departure|kalkış, ayrılış
+dependent|bağımlı
+deposit|depozito, kapora
+depressed|morali bozuk, depresif
+depressing|iç karartıcı
+depression|depresyon
+deprive|mahrum bırakmak
+depth|derinlik
+derive|elde etmek, türemek
+designer|tasarımcı
+desire|arzu, istek
+despair|umutsuzluk
+despite|-e rağmen
+destination|varış yeri
+destruction|yıkım
+destructive|yıkıcı
+detective|dedektif
+determination|kararlılık
+devastate|harap etmek
+devastating|yıkıcı
+development|gelişme
+device|cihaz, aygıt
+devotion|bağlılık, adanmışlık
+diagram|diyagram, şema
+dial|kadran; numara çevirmek
+dialog|diyalog
+diameter|çap
+diaper|bebek bezi
+differ|farklı olmak
+digital|dijital
+diligence|çalışkanlık
+diligent|çalışkan
+dioxide|dioksit
+directly|doğrudan
+dirt|kir, toprak
+disability|engel, engellilik
+disable|devre dışı bırakmak
+disabled|engelli|There is a parking space for *disabled* people.
+disagreement|anlaşmazlık
+disappoint|hayal kırıklığına uğratmak
+disappointment|hayal kırıklığı
+disaster|felaket
+disastrous|felaket, çok kötü
+discomfort|rahatsızlık
+discount|indirim
+discourage|cesaretini kırmak, vazgeçirmek
+discovery|keşif
+discrimination|ayrımcılık
+disease|hastalık
+disgusting|iğrenç
+dishwasher|bulaşık makinesi
+disk|disk
+dissolve|çözünmek, eritmek
+distance|mesafe, uzaklık
+distant|uzak, mesafeli
+distinction|ayrım, fark
+distinctly|açıkça, belirgin biçimde
+distribute|dağıtmak
+distribution|dağıtım
+district|bölge, semt
+disturbance|kargaşa, rahatsızlık
+dive|dalmak; dalış
+diver|dalgıç
+divine|ilahî, muhteşem|The food at this restaurant is *divine*.
+diving|dalış
+divorced|boşanmış
+doc|-
+document|belge
+documentary|belgesel
+dolphin|yunus
+dot|nokta
+downward|aşağı doğru
+doze|şekerleme, kısa uyku
+dozen|düzine
+drag|sürüklemek
+dramatic|dramatik, çarpıcı
+drown|boğulmak (suda)
+dude|herif, dostum
+dull|sıkıcı, donuk
+dump|çöplük; boşaltmak, atmak|They *dump* their rubbish in the river.||v
+dustbin|çöp kutusu
+dusty|tozlu
+duty|görev
+duty-free|gümrüksüz
+duvet|yorgan
+eagerness|heves, istek
+earache|kulak ağrısı
+earnest|ciddi, içten
+eastern|doğu
+easygoing|uysal, rahat
+ecological|ekolojik
+ecology|ekoloji
+economic|ekonomik
+economics|ekonomi bilimi, iktisat
+economy|ekonomi
+ecosystem|ekosistem
+edition|baskı, sayı
+educate|eğitmek
+effective|etkili
+efficiency|verimlilik
+elbow|dirsek
+election|seçim
+electrical|elektrik, elektrikle ilgili
+electricity|elektrik
+electron|elektron
+electronic|elektronik
+element|öğe, unsur
+embarrass|utandırmak
+embarrassment|utanç, mahcubiyet
+emotion|duygu
+emotional|duygusal
+emotionally|duygusal olarak
+emperor|imparator
+emphasis|vurgu
+empire|imparatorluk
+employment|istihdam, iş
+enclose|ekte göndermek, kuşatmak
+encouragement|teşvik, cesaretlendirme
+encouraging|cesaret verici
+encyclopedia|ansiklopedi
+endanger|tehlikeye atmak
+endless|sonsuz, bitmeyen
+endure|katlanmak, dayanmak
+enemy|düşman
+engage|meşgul olmak, katılmak
+engaged|nişanlı; meşgul
+engine|motor
+engineering|mühendislik
+enjoyable|keyifli
+enjoyment|keyif, zevk
+enrich|zenginleştirmek
+entertain|eğlendirmek, ağırlamak
+entertainer|şovmen, eğlendirici
+enthusiasm|coşku, heves
+enthusiast|meraklı, tutkun
+enthusiastic|hevesli, coşkulu
+entire|bütün, tüm
+entirely|tamamen
+entry|giriş, kayıt
+environmental|çevresel
+environmentalist|çevreci
+equality|eşitlik
+equally|eşit olarak
+equipment|ekipman, donanım
+era|çağ, dönem
+essence|öz, esas
+establishment|kurma, kuruluş
+eternal|sonsuz, ebedî
+eternity|sonsuzluk
+evenly|eşit biçimde
+evident|açık, belli
+examination|muayene; sınav
+examine|incelemek, muayene etmek
+examiner|sınav görevlisi, denetçi
+excellence|mükemmellik|The school is known for its *excellence*.
+excess|fazlalık, aşırılık
+exchange rate|döviz kuru
+excitedly|heyecanla
+excitement|heyecan
+exclusive|özel, seçkin
+existence|varlık, var oluş
+exit|çıkış; çıkmak
+expense|masraf, gider
+experienced|deneyimli
+experiment|deney
+exploration|keşif
+explosion|patlama
+extensively|yaygın biçimde, geniş ölçüde
+extinct|nesli tükenmiş
+extinction|yok olma, soy tükenmesi
+extraordinary|olağanüstü
+extreme|aşırı, uç
+extreme sports|ekstrem sporlar
+eyesight|görme yetisi
+face to face|yüz yüze
+face-to-face|yüz yüze
+facility|tesis
+fade|solmak
+faint|baygın, hafif
+faithful|sadık
+fake|sahte
+fantasy|fantezi, hayal
+faraway|uzak
+farewell|veda
+farming|çiftçilik, tarım
+farther|daha uzağa
+farthest|en uzağa, en uzak
+fascinate|büyülemek
+fashionable|modaya uygun
+fasten|bağlamak, iliklemek
+favorable|elverişli, olumlu
+fax|faks; fakslamak
+feast|ziyafet
+fellow|adam, arkadaş
+ferry|feribot
+festive|şenlikli, bayram havasında
+fetch|gidip getirmek
+fifth|beşinci|||num
+filling|dolgu; iç malzeme
+filter|filtre
+finance|finanse etmek
+financial|finansal, mali
+finding|bulgu
+finger|parmak
+fire station|itfaiye
+firefighter|itfaiyeci
+firework|havai fişek
+firm|firma; sert, sağlam
+firmly|sıkıca, kesin olarak
+first floor|birinci kat
+fitness|zindelik, form
+flash|flaş, parıltı|I saw a *flash* of light.||n
+flavor|lezzet, aroma
+flock|sürü (kuş, koyun)
+flow|akış; akmak
+flu|grip
+fluently|akıcı biçimde
+flunk|sınavda kalmak
+flute|flüt
+fold|katlamak; kat
+folk|halk
+fond|düşkün (fond of)
+fondness|düşkünlük, sevgi
+foolish|aptalca, budala
+foot|ayak
+forbidden|yasak
+forecast|tahmin
+forehead|alın
+forgive|affetmek
+formal|resmî
+formally|resmî olarak
+format|biçim; biçimlendirmek
+formula|formül
+forth|ileri (back and forth)
+fortnight|iki hafta
+fortunate|şanslı
+foundation|temel; vakıf
+fountain|çeşme, fıskiye
+fragment|parça, kırıntı
+freely|serbestçe
+freezer|derin dondurucu
+freezing|dondurucu, çok soğuk
+frequency|sıklık; frekans
+frequent|sık, sık görülen
+freshman|birinci sınıf öğrencisi
+friendliness|cana yakınlık
+fright|korku
+frost|don, kırağı
+frustration|hayal kırıklığı, sinir
+frying pan|kızartma tavası
+fuel|yakıt
+full stop|nokta (noktalama)
+full-time|tam zamanlı
+fund|fon; finanse etmek
+funeral|cenaze töreni
+fur|kürk, post
+furnish|döşemek; sağlamak
+furthermore|üstelik, ayrıca
+furthest|en uzak, en uzağa
+fuss|telaş, gereksiz yaygara
+gain|kazanmak; kazanç
+gall|küstahlık|He had the *gall* to ask for more money.
+gallon|galon
+gap|boşluk, aralık
+gardening|bahçecilik
+garment|giysi
+gee|vay, aman
+gene|gen
+general|genel
+generally|genellikle
+genetic|genetik
+genetically|genetik olarak
+genetics|genetik (bilim)
+gentleman|beyefendi, centilmen
+geographical|coğrafi
+geography|coğrafya
+geology|jeoloji
+gesture|el kol hareketi, jest
+giant|dev, devasa
+gifted|üstün yetenekli
+giggle|kıkırdama; kıkırdamak
+ginger|zencefil
+giraffe|zürafa
+glance|göz atma; göz atmak
+glide|süzülmek|||v
+glimpse|bir anlık görüş
+global|küresel
+glorious|şanlı, muhteşem
+glory|şan, şeref
+goalkeeper|kaleci
+goddess|tanrıça
+golfer|golfçü
+goodness|iyilik; aman
+goods|mal, eşya
+gorgeous|muhteşem, çok güzel
+gorilla|goril
+gossip|dedikodu
+govern|yönetmek
+governor|vali
+gown|uzun elbise, cüppe
+grab|kapmak, yakalamak
+graceful|zarif
+graduation|mezuniyet
+grant|burs, hibe; vermek
+graph|grafik
+graphic|grafik, çizimsel
+graphics|grafikler, görseller
+gratitude|minnettarlık
+grave|mezar
+gravy|et suyu sosu
+greenhouse|sera
+greeting|selamlama
+grill|ızgara; ızgara yapmak
+groom|damat|The bride and *groom* look very happy.
+ground floor|zemin kat
+grouping|gruplandırma, grup
+growth|büyüme
+guidance|rehberlik
+guide|rehber; rehberlik etmek
+guilt|suçluluk
+guilty|suçlu
+guitarist|gitarist
+gym|spor salonu
+gymnastics|jimnastik
+habitat|doğal yaşam alanı
+hairdresser|kuaför
+hairdryer|saç kurutma makinesi
+hammer|çekiç
+handball|hentbol
+handkerchief|mendil
+handshake|el sıkışma
+handwriting|el yazısı
+handy|kullanışlı, elverişli
+hang|asmak; takılmak (hang out)
+hanging|asılı
+harbor|liman
+hard-working|çalışkan
+hardship|zorluk, sıkıntı
+harness|koşum takımı
+hasty|aceleci, aceleyle yapılan
+hatch|yumurtadan çıkmak; kapak|The eggs will *hatch* next week.||v
+hatred|nefret
+haunt|peşini bırakmamak, musallat olmak|The memory still *haunts* me.||v
+haven|sığınak
+hazard|tehlike, risk
+headline|manşet
+heal|iyileşmek, iyileştirmek
+healing|iyileştirici
+hearing|işitme
+heart attack|kalp krizi
+hearty|doyurucu; içten
+heater|ısıtıcı
+heaven|cennet
+heavenly|cennet gibi, harika
+heel|topuk
+height|boy, yükseklik
+helmet|kask, miğfer
+helpless|çaresiz
+herd|sürü
+highly|son derece, çok
+hip|kalça
+hire|kiralamak; işe almak
+historian|tarihçi
+historic|tarihî, tarihsel önemi olan
+historical|tarihsel
+holy|kutsal
+homeless|evsiz
+honestly|dürüstçe, gerçekten
+honesty|dürüstlük
+honeymoon|balayı
+hop|sekmek, zıplamak|The bird *hopped* along the wall.||v
+hopeful|umutlu
+hopefully|umarım, umutla
+hopeless|umutsuz
+horizon|ufuk
+horn|boynuz; korna
+horrible|korkunç, berbat
+horrify|dehşete düşürmek
+hostel|hostel, öğrenci yurdu
+household|ev halkı, hane
+housework|ev işi
+humanity|insanlık
+humid|nemli
+humor|mizah
+humorous|esprili, komik
+hunger|açlık
+hunt|avlamak; av
+hurriedly|aceleyle
+hut|kulübe
+ice hockey|buz hokeyi
+ice skating|buz pateni
+identity|kimlik
+identity card|kimlik kartı
+idiom|deyim
+idol|idol, put
+illegally|yasa dışı olarak
+illness|hastalık
+illuminate|aydınlatmak
+imaginary|hayalî
+imitate|taklit etmek
+immediate|acil, hemen olan
+immigrate|göç etmek (bir ülkeye)
+immigration|göç, göçmenlik
+impair|zayıflatmak, bozmak
+impression|izlenim
+impressive|etkileyici
+improper|uygunsuz, yanlış
+improvement|gelişme, iyileştirme
+incident|olay
+including|dahil
+income|gelir
+inconvenient|uygun olmayan, zahmetli
+incorrect|yanlış
+increasingly|giderek artan biçimde
+incredible|inanılmaz
+incredibly|inanılmaz derecede
+indefinite article|belirsiz tanımlık (a, an)
+independent|bağımsız
+indirect|dolaylı
+indirectly|dolaylı olarak
+individual|bireysel
+indoors|içeride, kapalı yerde
+industrial|endüstriyel, sanayi
+industry|sanayi, sektör
+infection|enfeksiyon
+infinitive|mastar
+informative|bilgilendirici
+ingredient|malzeme, içerik maddesi
+inhabitant|sakin, oturan kişi
+inhale|nefes almak, içine çekmek
+initially|başlangıçta
+inject|enjekte etmek
+injury|yara, sakatlık
+ink|mürekkep
+innermost|en içteki, en gizli
+innocent|masum
+innovator|yenilikçi
+inquiry|soruşturma, sorgu
+insane|deli, çılgın
+inscribe|kazımak, yazmak (taşa, metale)
+inscription|yazıt
+inspection|denetim, inceleme
+inspire|ilham vermek
+install|kurmak, yüklemek
+instance|örnek
+instead of|yerine
+institute|enstitü
+instruction|talimat
+instructor|eğitmen
+insurance|sigorta
+intense|yoğun, şiddetli
+intensive|yoğun
+intention|niyet
+intentionally|kasten, bilerek
+interact|etkileşmek
+interaction|etkileşim
+intermediate|orta düzey
+intermission|ara (film, tiyatro)
+internal|iç, dahilî
+internationally|uluslararası olarak
+interrupt|sözünü kesmek
+interval|ara, aralık
+interviewee|görüşme yapılan kişi
+introduction|giriş; tanıtım
+invasion|işgal, istila
+invest|yatırım yapmak
+investigation|soruşturma
+invitation|davet
+involuntarily|istemeden
+involved|ilgili, dahil
+iron|demir; ütü
+ironing|ütü yapma
+irregular|düzensiz
+irritate|sinirlendirmek
+isolation|yalıtım, yalnızlık
+ivory|fildişi
+jade|yeşim taşı|She wore a *jade* necklace.
+jail|hapishane
+jar|kavanoz
+jazz|caz
+jealous|kıskanç
+jewel|mücevher
+jog|hafif tempoda koşmak
+jogging|hafif tempolu koşu
+joint|ortak|They opened a *joint* account.
+journal|dergi; günlük
+journalist|gazeteci
+judgment|yargı, muhakeme
+jug|sürahi, testi
+juicy|sulu
+jumper|kazak
+jungle|cangıl, balta girmemiş orman
+justice|adalet
+kettle|su ısıtıcısı, çaydanlık
+keyboard|klavye
+kindness|nezaket, iyilik
+kitten|yavru kedi
+knit|örmek
+lab|laboratuvar
+laboratory|laboratuvar
+ladder|merdiven (taşınır)
+lamb|kuzu
+landlord|ev sahibi (kiraya veren)
+largely|büyük ölçüde
+lasting|kalıcı
+latecomer|geç kalan kişi
+lately|son zamanlarda
+laughter|kahkaha, gülüş
+lawful|yasal
+layer|katman, tabaka
+leadership|liderlik
+leading|önde gelen
+league|lig
+lean|eğilmek; yağsız, ince|He *leaned* against the wall.||v
+leap|sıçramak
+lecture|konferans, ders
+legal|yasal, hukuki
+legally|yasal olarak
+length|uzunluk
+lessen|azaltmak
+lettuce|marul
+liar|yalancı
+liberate|özgürleştirmek
+liberation|kurtuluş, özgürleşme
+librarian|kütüphaneci
+lifeguard|cankurtaran
+lifelong|ömür boyu
+lift|kaldırmak; asansör
+lighter|çakmak
+lightly|hafifçe
+lightning|şimşek, yıldırım
+likeness|benzerlik
+limitation|sınırlama, sınır
+limited|sınırlı
+limp|topallamak
+link|bağlantı; bağlamak
+liquid|sıvı
+literary|edebî
+literature|edebiyat
+liver|karaciğer
+loaf|somun (ekmek)
+locate|yerini bulmak
+location|yer, konum
+lodge|kulübe, dağ evi
+log|kütük
+logic|mantık
+logo|logo
+lorry|kamyon
+loss|kayıp
+lottery|piyango
+loud|yüksek sesli, gürültülü
+loudspeaker|hoparlör
+lovingly|sevgiyle
+loyal|sadık
+loyalty|sadakat
+luggage|bagaj
+lung|akciğer
+luxury|lüks
+magical|büyülü
+magician|sihirbaz
+magnificent|görkemli
+mailbox|posta kutusu
+main|ana, temel
+majority|çoğunluk
+management|yönetim
+mankind|insanlık
+maple|akçaağaç
+marble|mermer; misket
+marine|deniz, denizle ilgili
+marked|belirgin, işaretli|There was a *marked* improvement.
+marriage|evlilik
+mash|ezmek (püre yapmak)
+mass|kitlesel, toplu
+massive|devasa
+mathematician|matematikçi
+mathematics|matematik
+maximum|en fazla, azami
+mayor|belediye başkanı
+meaningful|anlamlı
+meanwhile|bu arada
+measurement|ölçüm, ölçü
+mechanic|tamirci
+mechanical|mekanik
+meditate|meditasyon yapmak
+meditation|meditasyon
+medium|orta (boy, düzey)
+melt|erimek, eritmek
+membership|üyelik
+memorable|unutulmaz, akılda kalıcı
+memorize|ezberlemek
+mend|onarmak, yamamak
+mental|zihinsel
+mentally|zihinsel olarak
+merchant|tüccar
+merely|yalnızca, sadece
+mess|dağınıklık, karmaşa
+messy|dağınık
+middle-aged|orta yaşlı
+mild|ılımlı, yumuşak
+mile|mil
+mineral|mineral
+minimize|en aza indirmek
+minimum|en az, asgari
+minor|küçük, önemsiz
+minority|azınlık
+minus|eksi
+miracle|mucize
+mischief|yaramazlık
+miserable|perişan, mutsuz
+misery|sefalet, ıstırap
+mislead|yanıltmak
+mission|görev, misyon
+misty|sisli, puslu
+misunderstanding|yanlış anlama
+mixing bowl|karıştırma kabı
+modem|modem
+moderate|ılımlı, orta
+moisture|nem
+molecule|molekül
+monk|keşiş
+monster|canavar
+monthly|aylık
+monument|anıt
+moral|ahlaki; ders (çıkarılan)
+moreover|üstelik, ayrıca
+mosquito|sivrisinek
+moss|yosun
+motherland|anavatan
+motionless|hareketsiz
+motivate|motive etmek
+motivation|motivasyon
+motive|güdü, neden
+motor|motor
+motorcycle|motosiklet
+mount|binek atı; dağ
+mountaintop|dağ tepesi
+mourn|yas tutmak
+movement|hareket
+mud|çamur
+mule|katır
+murderer|-
+muscle|kas
+mustard|hardal
+myth|mit, efsane

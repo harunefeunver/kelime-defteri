@@ -1,0 +1,20 @@
+Kelime Defteri kelime destesi
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Deste (assets/words altındaki dosyalar) Creative Commons Atıf-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-SA 4.0) lisansıyla sunulur: kaynak göstererek ve aynı lisansla paylaşarak kullanabilir, değiştirebilirsin.
+
+Kaynaklar
+
+The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Kelime seçimi ve A1-B2 seviyeleri.
+https://github.com/openlanguageprofiles/olp-en-cefrj
+
+Octanove Vocabulary Profile C1/C2 (ver 1.0), Octanove Labs, CC BY-SA 4.0. Kelime seçimi ve C1-C2 seviyeleri.
+https://github.com/openlanguageprofiles/olp-en-cefrj
+
+Örnek cümlelerin çoğu Tatoeba'dan alınmıştır (https://tatoeba.org), CC BY 2.0 FR. Cümle numaraları kaynak kodundaki tool/deck/sentences.tsv dosyasındadır; her cümlenin yazarı https://tatoeba.org/sentences/show/NUMARA adresinde görünür. Kalan cümleler bu uygulama için yazılmıştır.
+https://creativecommons.org/licenses/by/2.0/fr/
+
+Okunuşların çoğu The CMU Pronouncing Dictionary'den IPA'ya çevrilmiştir (Carnegie Mellon University).
+http://www.speech.cs.cmu.edu/cgi-bin/cmudict
+
+Yapılan değişiklikler: kelimeler elendi ve birleştirildi, Türkçe anlamlar eklendi, cümlelerde hedef kelime işaretlendi, bazı cümleler değiştirildi.
